@@ -6,7 +6,8 @@
 Uses bitstreams/ursa4_<name>_bram.bit/.xsa and elfs/ursa4_fw_l<lanes>.elf.
 The serial capture and the xsct sequence are the ones of the v3 flow
 (../output-stationary-v3/05_run_board.py), imported from there.
-Writes results/<name>.log and appends one row per timed run to results/v4_runs.csv.
+Writes results/<name>.log and appends one row per timed run to results/v4_board.csv
+(with the clock, WNS, resources and essential bits of the bitstream).
 """
 import argparse, csv, importlib.util, os, re, sys, time
 
@@ -67,18 +68,29 @@ def main():
     verdict = result.group(2) if result else ("TIMEOUT" if "V4 TIMEOUT" in text else "INCOMPLETE")
     images = sum(int(c[1]) for c in checks); mism = sum(int(c[2]) for c in checks)
 
-    out = os.path.join(ROOT, "results", "v4_runs.csv")
+    # build facts from the bitstream summary (03_do_bitstream.sh)
+    info = {}
+    sumfile = os.path.join(ROOT, "bitstreams", name + "_summary.txt")
+    if os.path.exists(sumfile):
+        for line in open(sumfile):
+            k, _, v = line.partition(":")
+            info[k.strip()] = v.strip()
+    extra = [info.get(k, "") for k in ("pl_mhz_act", "wns_ns", "lut", "ff", "dsp", "bram", "essential")]
+
+    out = os.path.join(ROOT, "results", "v4_board.csv")
     new = not os.path.exists(out)
     with open(out, "a", newline="") as f:
         w = csv.writer(f)
         if new:
             w.writerow(["when", "build", "lanes", "pl_mhz", "verdict", "images_checked", "mismatches",
-                        "run", "blocks", "inferences", "ticks", "ticks_per_s", "us", "fps"])
+                        "run", "blocks", "inferences", "ticks", "ticks_per_s", "us", "fps",
+                        "pl_mhz_act", "wns_ns", "lut", "ff", "dsp", "bram", "essential_bits"])
         stamp = time.strftime("%Y-%m-%d %H:%M:%S")
         for t in timing or [("", "", "", "", "", "", "")]:
-            w.writerow([stamp, name, a.lanes, a.mhz, verdict, images, mism] + list(t))
+            w.writerow([stamp, name, a.lanes, a.mhz, verdict, images, mism] + list(t) + extra)
 
-    print(f"{name}: {verdict}, {images} image results checked, {mism} mismatches" + ("" if done else "  (no V4 DONE)"))
+    print(f"{name}: {verdict}, {images} image results checked, {mism} mismatches" + ("" if done else "  (no V4 DONE)")
+          + (f"   [WNS {info['wns_ns']} ns, {info.get('pl_mhz_act', a.mhz)} MHz]" if "wns_ns" in info else ""))
     for t in timing:
         print(f"  run {t[0]}: {t[2]} inferences in {t[5]} us -> {int(t[6]):,} FPS")
     print("log: results/" + name + ".log")

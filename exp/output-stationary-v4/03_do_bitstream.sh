@@ -32,4 +32,17 @@ vivado -mode batch -nojournal -log ${OUT_DIR}/${BUILD}_vivado.log \
        -tclargs ${IP_DIR} ${ROOT_DIR}/tcl/bd_bram.tcl ${OUT_DIR} ${BUILD} ${JOBS} none off
 RC=$?
 [ ${RC} -eq 0 ] || { echo "Bitstream build failed (${RC}). See ${OUT_DIR}/${BUILD}_vivado.log"; exit ${RC}; }
-cat ${OUT_DIR}/${BUILD}_summary.txt
+
+# Actual PL clock and essential bits, read from the Vivado log as in the v3 flow.
+LOG=${OUT_DIR}/${BUILD}_vivado.log; SUM=${OUT_DIR}/${BUILD}_summary.txt
+ACT=$(grep -h "^FCLK0 requested" ${LOG} | tail -1 | sed -n 's/.*actual \([0-9.]*\) MHz.*/\1/p')
+EB_LINE=$(grep -h "essential bits out of" ${LOG} | tail -1)
+EB=$(echo "${EB_LINE}"    | sed -n 's/.*has \([0-9]*\) essential bits.*/\1/p')
+EBTOT=$(echo "${EB_LINE}" | sed -n 's/.*out of \([0-9]*\) total.*/\1/p')
+grep -q "^pl_mhz_act" ${SUM} || {
+    echo "pl_mhz_req : ${PL_MHZ}"   >> ${SUM}
+    echo "pl_mhz_act : ${ACT:-${PL_MHZ}}" >> ${SUM}
+    echo "essential  : ${EB}"       >> ${SUM}
+    echo "cram_total : ${EBTOT}"    >> ${SUM}
+}
+cat ${SUM}
