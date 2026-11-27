@@ -1,0 +1,118 @@
+
+
+================================================================
+== Vitis HLS Report for 'init'
+================================================================
+* Date:           Fri Nov 27 13:27:25 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        ursa4_l2_16x8_8x8_6x4_f123
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.13 ns|  4.911 ns|     2.20 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |       11|       11|  89.430 ns|  89.430 ns|   11|   11|       no|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 3 [2/2] (0.00ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_78_1, i1 %this_li_6_0, i1 %this_ri_6_0, i1 %this_tw_6_0, i1 %this_bw_6_0, i20 %this_acc_6_0_0, i20 %this_acc_6_0_1, i1 %this_li_6_1, i1 %this_ri_6_1, i1 %this_tw_6_1, i1 %this_bw_6_1, i20 %this_acc_6_1_0, i20 %this_acc_6_1_1, i1 %this_li_6_2, i1 %this_ri_6_2, i1 %this_tw_6_2, i1 %this_bw_6_2, i20 %this_acc_6_2_0, i20 %this_acc_6_2_1, i1 %this_li_6_3, i1 %this_ri_6_3, i1 %this_tw_6_3, i1 %this_bw_6_3, i20 %this_acc_6_3_0, i20 %this_acc_6_3_1, i1 %this_li_6_4, i1 %this_ri_6_4, i1 %this_tw_6_4, i1 %this_bw_6_4, i20 %this_acc_6_4_0, i20 %this_acc_6_4_1, i1 %this_li_6_5, i1 %this_ri_6_5, i1 %this_tw_6_5, i1 %this_bw_6_5, i20 %this_acc_6_5_0, i20 %this_acc_6_5_1, i1 %this_li_6_6, i1 %this_ri_6_6, i1 %this_tw_6_6, i1 %this_bw_6_6, i20 %this_acc_6_6_0, i20 %this_acc_6_6_1, i1 %this_li_6_7, i1 %this_ri_6_7, i1 %this_tw_6_7, i1 %this_bw_6_7, i20 %this_acc_6_7_0, i20 %this_acc_6_7_1, i20 %this_acc_7_7_1, i20 %this_acc_7_7_0, i20 %this_acc_7_6_1, i20 %this_acc_7_6_0, i20 %this_acc_7_5_1, i20 %this_acc_7_5_0, i20 %this_acc_7_4_1, i20 %this_acc_7_4_0, i20 %this_acc_7_3_1, i20 %this_acc_7_3_0, i20 %this_acc_7_2_1, i20 %this_acc_7_2_0, i20 %this_acc_7_1_1, i20 %this_acc_7_1_0, i20 %this_acc_7_0_1, i20 %this_acc_7_0_0, i20 %this_acc_5_7_1, i20 %this_acc_5_7_0, i20 %this_acc_5_6_1, i20 %this_acc_5_6_0, i20 %this_acc_5_5_1, i20 %this_acc_5_5_0, i20 %this_acc_5_4_1, i20 %this_acc_5_4_0, i20 %this_acc_5_3_1, i20 %this_acc_5_3_0, i20 %this_acc_5_2_1, i20 %this_acc_5_2_0, i20 %this_acc_5_1_1, i20 %this_acc_5_1_0, i20 %this_acc_5_0_1, i20 %this_acc_5_0_0, i20 %this_acc_4_7_1, i20 %this_acc_4_7_0, i20 %this_acc_4_6_1, i20 %this_acc_4_6_0, i20 %this_acc_4_5_1, i20 %this_acc_4_5_0, i20 %this_acc_4_4_1, i20 %this_acc_4_4_0, i20 %this_acc_4_3_1, i20 %this_acc_4_3_0, i20 %this_acc_4_2_1, i20 %this_acc_4_2_0, i20 %this_acc_4_1_1, i20 %this_acc_4_1_0, i20 %this_acc_4_0_1, i20 %this_acc_4_0_0, i20 %this_acc_3_7_1, i20 %this_acc_3_7_0, i20 %this_acc_3_6_1, i20 %this_acc_3_6_0, i20 %this_acc_3_5_1, i20 %this_acc_3_5_0, i20 %this_acc_3_4_1, i20 %this_acc_3_4_0, i20 %this_acc_3_3_1, i20 %this_acc_3_3_0, i20 %this_acc_3_2_1, i20 %this_acc_3_2_0, i20 %this_acc_3_1_1, i20 %this_acc_3_1_0, i20 %this_acc_3_0_1, i20 %this_acc_3_0_0, i20 %this_acc_2_7_1, i20 %this_acc_2_7_0, i20 %this_acc_2_6_1, i20 %this_acc_2_6_0, i20 %this_acc_2_5_1, i20 %this_acc_2_5_0, i20 %this_acc_2_4_1, i20 %this_acc_2_4_0, i20 %this_acc_2_3_1, i20 %this_acc_2_3_0, i20 %this_acc_2_2_1, i20 %this_acc_2_2_0, i20 %this_acc_2_1_1, i20 %this_acc_2_1_0, i20 %this_acc_2_0_1, i20 %this_acc_2_0_0, i20 %this_acc_1_7_1, i20 %this_acc_1_7_0, i20 %this_acc_1_6_1, i20 %this_acc_1_6_0, i20 %this_acc_1_5_1, i20 %this_acc_1_5_0, i20 %this_acc_1_4_1, i20 %this_acc_1_4_0, i20 %this_acc_1_3_1, i20 %this_acc_1_3_0, i20 %this_acc_1_2_1, i20 %this_acc_1_2_0, i20 %this_acc_1_1_1, i20 %this_acc_1_1_0, i20 %this_acc_1_0_1, i20 %this_acc_1_0_0, i20 %this_acc_0_7_1, i20 %this_acc_0_7_0, i20 %this_acc_0_6_1, i20 %this_acc_0_6_0, i20 %this_acc_0_5_1, i20 %this_acc_0_5_0, i20 %this_acc_0_4_1, i20 %this_acc_0_4_0, i20 %this_acc_0_3_1, i20 %this_acc_0_3_0, i20 %this_acc_0_2_1, i20 %this_acc_0_2_0, i20 %this_acc_0_1_1, i20 %this_acc_0_1_0, i20 %this_acc_0_0_1, i20 %this_acc_0_0_0, i1 %this_bw_7_7, i1 %this_bw_7_6, i1 %this_bw_7_5, i1 %this_bw_7_4, i1 %this_bw_7_3, i1 %this_bw_7_2, i1 %this_bw_7_1, i1 %this_bw_7_0, i1 %this_bw_5_7, i1 %this_bw_5_6, i1 %this_bw_5_5, i1 %this_bw_5_4, i1 %this_bw_5_3, i1 %this_bw_5_2, i1 %this_bw_5_1, i1 %this_bw_5_0, i1 %this_bw_4_7, i1 %this_bw_4_6, i1 %this_bw_4_5, i1 %this_bw_4_4, i1 %this_bw_4_3, i1 %this_bw_4_2, i1 %this_bw_4_1, i1 %this_bw_4_0, i1 %this_bw_3_7, i1 %this_bw_3_6, i1 %this_bw_3_5, i1 %this_bw_3_4, i1 %this_bw_3_3, i1 %this_bw_3_2, i1 %this_bw_3_1, i1 %this_bw_3_0, i1 %this_bw_2_7, i1 %this_bw_2_6, i1 %this_bw_2_5, i1 %this_bw_2_4, i1 %this_bw_2_3, i1 %this_bw_2_2, i1 %this_bw_2_1, i1 %this_bw_2_0, i1 %this_bw_1_7, i1 %this_bw_1_6, i1 %this_bw_1_5, i1 %this_bw_1_4, i1 %this_bw_1_3, i1 %this_bw_1_2, i1 %this_bw_1_1, i1 %this_bw_1_0, i1 %this_bw_0_7, i1 %this_bw_0_6, i1 %this_bw_0_5, i1 %this_bw_0_4, i1 %this_bw_0_3, i1 %this_bw_0_2, i1 %this_bw_0_1, i1 %this_bw_0_0, i1 %this_tw_7_7, i1 %this_tw_7_6, i1 %this_tw_7_5, i1 %this_tw_7_4, i1 %this_tw_7_3, i1 %this_tw_7_2, i1 %this_tw_7_1, i1 %this_tw_7_0, i1 %this_tw_5_7, i1 %this_tw_5_6, i1 %this_tw_5_5, i1 %this_tw_5_4, i1 %this_tw_5_3, i1 %this_tw_5_2, i1 %this_tw_5_1, i1 %this_tw_5_0, i1 %this_tw_4_7, i1 %this_tw_4_6, i1 %this_tw_4_5, i1 %this_tw_4_4, i1 %this_tw_4_3, i1 %this_tw_4_2, i1 %this_tw_4_1, i1 %this_tw_4_0, i1 %this_tw_3_7, i1 %this_tw_3_6, i1 %this_tw_3_5, i1 %this_tw_3_4, i1 %this_tw_3_3, i1 %this_tw_3_2, i1 %this_tw_3_1, i1 %this_tw_3_0, i1 %this_tw_2_7, i1 %this_tw_2_6, i1 %this_tw_2_5, i1 %this_tw_2_4, i1 %this_tw_2_3, i1 %this_tw_2_2, i1 %this_tw_2_1, i1 %this_tw_2_0, i1 %this_tw_1_7, i1 %this_tw_1_6, i1 %this_tw_1_5, i1 %this_tw_1_4, i1 %this_tw_1_3, i1 %this_tw_1_2, i1 %this_tw_1_1, i1 %this_tw_1_0, i1 %this_tw_0_7, i1 %this_tw_0_6, i1 %this_tw_0_5, i1 %this_tw_0_4, i1 %this_tw_0_3, i1 %this_tw_0_2, i1 %this_tw_0_1, i1 %this_tw_0_0, i1 %this_ri_7_7, i1 %this_ri_7_6, i1 %this_ri_7_5, i1 %this_ri_7_4, i1 %this_ri_7_3, i1 %this_ri_7_2, i1 %this_ri_7_1, i1 %this_ri_7_0, i1 %this_ri_5_7, i1 %this_ri_5_6, i1 %this_ri_5_5, i1 %this_ri_5_4, i1 %this_ri_5_3, i1 %this_ri_5_2, i1 %this_ri_5_1, i1 %this_ri_5_0, i1 %this_ri_4_7, i1 %this_ri_4_6, i1 %this_ri_4_5, i1 %this_ri_4_4, i1 %this_ri_4_3, i1 %this_ri_4_2, i1 %this_ri_4_1, i1 %this_ri_4_0, i1 %this_ri_3_7, i1 %this_ri_3_6, i1 %this_ri_3_5, i1 %this_ri_3_4, i1 %this_ri_3_3, i1 %this_ri_3_2, i1 %this_ri_3_1, i1 %this_ri_3_0, i1 %this_ri_2_7, i1 %this_ri_2_6, i1 %this_ri_2_5, i1 %this_ri_2_4, i1 %this_ri_2_3, i1 %this_ri_2_2, i1 %this_ri_2_1, i1 %this_ri_2_0, i1 %this_ri_1_7, i1 %this_ri_1_6, i1 %this_ri_1_5, i1 %this_ri_1_4, i1 %this_ri_1_3, i1 %this_ri_1_2, i1 %this_ri_1_1, i1 %this_ri_1_0, i1 %this_ri_0_7, i1 %this_ri_0_6, i1 %this_ri_0_5, i1 %this_ri_0_4, i1 %this_ri_0_3, i1 %this_ri_0_2, i1 %this_ri_0_1, i1 %this_ri_0_0, i1 %this_li_7_7, i1 %this_li_7_6, i1 %this_li_7_5, i1 %this_li_7_4, i1 %this_li_7_3, i1 %this_li_7_2, i1 %this_li_7_1, i1 %this_li_7_0, i1 %this_li_5_7, i1 %this_li_5_6, i1 %this_li_5_5, i1 %this_li_5_4, i1 %this_li_5_3, i1 %this_li_5_2, i1 %this_li_5_1, i1 %this_li_5_0, i1 %this_li_4_7, i1 %this_li_4_6, i1 %this_li_4_5, i1 %this_li_4_4, i1 %this_li_4_3, i1 %this_li_4_2, i1 %this_li_4_1, i1 %this_li_4_0, i1 %this_li_3_7, i1 %this_li_3_6, i1 %this_li_3_5, i1 %this_li_3_4, i1 %this_li_3_3, i1 %this_li_3_2, i1 %this_li_3_1, i1 %this_li_3_0, i1 %this_li_2_7, i1 %this_li_2_6, i1 %this_li_2_5, i1 %this_li_2_4, i1 %this_li_2_3, i1 %this_li_2_2, i1 %this_li_2_1, i1 %this_li_2_0, i1 %this_li_1_7, i1 %this_li_1_6, i1 %this_li_1_5, i1 %this_li_1_4, i1 %this_li_1_3, i1 %this_li_1_2, i1 %this_li_1_1, i1 %this_li_1_0, i1 %this_li_0_7, i1 %this_li_0_6, i1 %this_li_0_5, i1 %this_li_0_4, i1 %this_li_0_3, i1 %this_li_0_2, i1 %this_li_0_1, i1 %this_li_0_0"   --->   Operation 3 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 4 [2/2] (0.00ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_83_4, i1 %this_dA_0_0, i1 %this_dA_0_1, i1 %this_dA_0_2, i1 %this_dA_0_3, i1 %this_dA_0_4, i1 %this_dA_0_5, i1 %this_dA_0_6, i1 %this_dA_0_7, i1 %this_dA_7_7, i1 %this_dA_7_6, i1 %this_dA_7_5, i1 %this_dA_7_4, i1 %this_dA_7_3, i1 %this_dA_7_2, i1 %this_dA_7_1, i1 %this_dA_7_0, i1 %this_dA_6_7, i1 %this_dA_6_6, i1 %this_dA_6_5, i1 %this_dA_6_4, i1 %this_dA_6_3, i1 %this_dA_6_2, i1 %this_dA_6_1, i1 %this_dA_6_0, i1 %this_dA_5_7, i1 %this_dA_5_6, i1 %this_dA_5_5, i1 %this_dA_5_4, i1 %this_dA_5_3, i1 %this_dA_5_2, i1 %this_dA_5_1, i1 %this_dA_5_0, i1 %this_dA_4_7, i1 %this_dA_4_6, i1 %this_dA_4_5, i1 %this_dA_4_4, i1 %this_dA_4_3, i1 %this_dA_4_2, i1 %this_dA_4_1, i1 %this_dA_4_0, i1 %this_dA_3_7, i1 %this_dA_3_6, i1 %this_dA_3_5, i1 %this_dA_3_4, i1 %this_dA_3_3, i1 %this_dA_3_2, i1 %this_dA_3_1, i1 %this_dA_3_0, i1 %this_dA_2_7, i1 %this_dA_2_6, i1 %this_dA_2_5, i1 %this_dA_2_4, i1 %this_dA_2_3, i1 %this_dA_2_2, i1 %this_dA_2_1, i1 %this_dA_2_0, i1 %this_dA_1_7, i1 %this_dA_1_6, i1 %this_dA_1_5, i1 %this_dA_1_4, i1 %this_dA_1_3, i1 %this_dA_1_2, i1 %this_dA_1_1, i1 %this_dA_1_0"   --->   Operation 4 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 5 [2/2] (0.00ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_86_6, i1 %this_dB_0_0, i1 %this_dB_0_1, i1 %this_dB_0_2, i1 %this_dB_0_3, i1 %this_dB_0_4, i1 %this_dB_0_5, i1 %this_dB_0_6, i1 %this_dB_0_7, i1 %this_dB_7_7, i1 %this_dB_7_6, i1 %this_dB_7_5, i1 %this_dB_7_4, i1 %this_dB_7_3, i1 %this_dB_7_2, i1 %this_dB_7_1, i1 %this_dB_7_0, i1 %this_dB_6_7, i1 %this_dB_6_6, i1 %this_dB_6_5, i1 %this_dB_6_4, i1 %this_dB_6_3, i1 %this_dB_6_2, i1 %this_dB_6_1, i1 %this_dB_6_0, i1 %this_dB_5_7, i1 %this_dB_5_6, i1 %this_dB_5_5, i1 %this_dB_5_4, i1 %this_dB_5_3, i1 %this_dB_5_2, i1 %this_dB_5_1, i1 %this_dB_5_0, i1 %this_dB_4_7, i1 %this_dB_4_6, i1 %this_dB_4_5, i1 %this_dB_4_4, i1 %this_dB_4_3, i1 %this_dB_4_2, i1 %this_dB_4_1, i1 %this_dB_4_0, i1 %this_dB_3_7, i1 %this_dB_3_6, i1 %this_dB_3_5, i1 %this_dB_3_4, i1 %this_dB_3_3, i1 %this_dB_3_2, i1 %this_dB_3_1, i1 %this_dB_3_0, i1 %this_dB_2_7, i1 %this_dB_2_6, i1 %this_dB_2_5, i1 %this_dB_2_4, i1 %this_dB_2_3, i1 %this_dB_2_2, i1 %this_dB_2_1, i1 %this_dB_2_0, i1 %this_dB_1_7, i1 %this_dB_1_6, i1 %this_dB_1_5, i1 %this_dB_1_4, i1 %this_dB_1_3, i1 %this_dB_1_2, i1 %this_dB_1_1, i1 %this_dB_1_0"   --->   Operation 5 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 3.46>
+ST_2 : Operation 6 [1/2] (3.46ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_78_1, i1 %this_li_6_0, i1 %this_ri_6_0, i1 %this_tw_6_0, i1 %this_bw_6_0, i20 %this_acc_6_0_0, i20 %this_acc_6_0_1, i1 %this_li_6_1, i1 %this_ri_6_1, i1 %this_tw_6_1, i1 %this_bw_6_1, i20 %this_acc_6_1_0, i20 %this_acc_6_1_1, i1 %this_li_6_2, i1 %this_ri_6_2, i1 %this_tw_6_2, i1 %this_bw_6_2, i20 %this_acc_6_2_0, i20 %this_acc_6_2_1, i1 %this_li_6_3, i1 %this_ri_6_3, i1 %this_tw_6_3, i1 %this_bw_6_3, i20 %this_acc_6_3_0, i20 %this_acc_6_3_1, i1 %this_li_6_4, i1 %this_ri_6_4, i1 %this_tw_6_4, i1 %this_bw_6_4, i20 %this_acc_6_4_0, i20 %this_acc_6_4_1, i1 %this_li_6_5, i1 %this_ri_6_5, i1 %this_tw_6_5, i1 %this_bw_6_5, i20 %this_acc_6_5_0, i20 %this_acc_6_5_1, i1 %this_li_6_6, i1 %this_ri_6_6, i1 %this_tw_6_6, i1 %this_bw_6_6, i20 %this_acc_6_6_0, i20 %this_acc_6_6_1, i1 %this_li_6_7, i1 %this_ri_6_7, i1 %this_tw_6_7, i1 %this_bw_6_7, i20 %this_acc_6_7_0, i20 %this_acc_6_7_1, i20 %this_acc_7_7_1, i20 %this_acc_7_7_0, i20 %this_acc_7_6_1, i20 %this_acc_7_6_0, i20 %this_acc_7_5_1, i20 %this_acc_7_5_0, i20 %this_acc_7_4_1, i20 %this_acc_7_4_0, i20 %this_acc_7_3_1, i20 %this_acc_7_3_0, i20 %this_acc_7_2_1, i20 %this_acc_7_2_0, i20 %this_acc_7_1_1, i20 %this_acc_7_1_0, i20 %this_acc_7_0_1, i20 %this_acc_7_0_0, i20 %this_acc_5_7_1, i20 %this_acc_5_7_0, i20 %this_acc_5_6_1, i20 %this_acc_5_6_0, i20 %this_acc_5_5_1, i20 %this_acc_5_5_0, i20 %this_acc_5_4_1, i20 %this_acc_5_4_0, i20 %this_acc_5_3_1, i20 %this_acc_5_3_0, i20 %this_acc_5_2_1, i20 %this_acc_5_2_0, i20 %this_acc_5_1_1, i20 %this_acc_5_1_0, i20 %this_acc_5_0_1, i20 %this_acc_5_0_0, i20 %this_acc_4_7_1, i20 %this_acc_4_7_0, i20 %this_acc_4_6_1, i20 %this_acc_4_6_0, i20 %this_acc_4_5_1, i20 %this_acc_4_5_0, i20 %this_acc_4_4_1, i20 %this_acc_4_4_0, i20 %this_acc_4_3_1, i20 %this_acc_4_3_0, i20 %this_acc_4_2_1, i20 %this_acc_4_2_0, i20 %this_acc_4_1_1, i20 %this_acc_4_1_0, i20 %this_acc_4_0_1, i20 %this_acc_4_0_0, i20 %this_acc_3_7_1, i20 %this_acc_3_7_0, i20 %this_acc_3_6_1, i20 %this_acc_3_6_0, i20 %this_acc_3_5_1, i20 %this_acc_3_5_0, i20 %this_acc_3_4_1, i20 %this_acc_3_4_0, i20 %this_acc_3_3_1, i20 %this_acc_3_3_0, i20 %this_acc_3_2_1, i20 %this_acc_3_2_0, i20 %this_acc_3_1_1, i20 %this_acc_3_1_0, i20 %this_acc_3_0_1, i20 %this_acc_3_0_0, i20 %this_acc_2_7_1, i20 %this_acc_2_7_0, i20 %this_acc_2_6_1, i20 %this_acc_2_6_0, i20 %this_acc_2_5_1, i20 %this_acc_2_5_0, i20 %this_acc_2_4_1, i20 %this_acc_2_4_0, i20 %this_acc_2_3_1, i20 %this_acc_2_3_0, i20 %this_acc_2_2_1, i20 %this_acc_2_2_0, i20 %this_acc_2_1_1, i20 %this_acc_2_1_0, i20 %this_acc_2_0_1, i20 %this_acc_2_0_0, i20 %this_acc_1_7_1, i20 %this_acc_1_7_0, i20 %this_acc_1_6_1, i20 %this_acc_1_6_0, i20 %this_acc_1_5_1, i20 %this_acc_1_5_0, i20 %this_acc_1_4_1, i20 %this_acc_1_4_0, i20 %this_acc_1_3_1, i20 %this_acc_1_3_0, i20 %this_acc_1_2_1, i20 %this_acc_1_2_0, i20 %this_acc_1_1_1, i20 %this_acc_1_1_0, i20 %this_acc_1_0_1, i20 %this_acc_1_0_0, i20 %this_acc_0_7_1, i20 %this_acc_0_7_0, i20 %this_acc_0_6_1, i20 %this_acc_0_6_0, i20 %this_acc_0_5_1, i20 %this_acc_0_5_0, i20 %this_acc_0_4_1, i20 %this_acc_0_4_0, i20 %this_acc_0_3_1, i20 %this_acc_0_3_0, i20 %this_acc_0_2_1, i20 %this_acc_0_2_0, i20 %this_acc_0_1_1, i20 %this_acc_0_1_0, i20 %this_acc_0_0_1, i20 %this_acc_0_0_0, i1 %this_bw_7_7, i1 %this_bw_7_6, i1 %this_bw_7_5, i1 %this_bw_7_4, i1 %this_bw_7_3, i1 %this_bw_7_2, i1 %this_bw_7_1, i1 %this_bw_7_0, i1 %this_bw_5_7, i1 %this_bw_5_6, i1 %this_bw_5_5, i1 %this_bw_5_4, i1 %this_bw_5_3, i1 %this_bw_5_2, i1 %this_bw_5_1, i1 %this_bw_5_0, i1 %this_bw_4_7, i1 %this_bw_4_6, i1 %this_bw_4_5, i1 %this_bw_4_4, i1 %this_bw_4_3, i1 %this_bw_4_2, i1 %this_bw_4_1, i1 %this_bw_4_0, i1 %this_bw_3_7, i1 %this_bw_3_6, i1 %this_bw_3_5, i1 %this_bw_3_4, i1 %this_bw_3_3, i1 %this_bw_3_2, i1 %this_bw_3_1, i1 %this_bw_3_0, i1 %this_bw_2_7, i1 %this_bw_2_6, i1 %this_bw_2_5, i1 %this_bw_2_4, i1 %this_bw_2_3, i1 %this_bw_2_2, i1 %this_bw_2_1, i1 %this_bw_2_0, i1 %this_bw_1_7, i1 %this_bw_1_6, i1 %this_bw_1_5, i1 %this_bw_1_4, i1 %this_bw_1_3, i1 %this_bw_1_2, i1 %this_bw_1_1, i1 %this_bw_1_0, i1 %this_bw_0_7, i1 %this_bw_0_6, i1 %this_bw_0_5, i1 %this_bw_0_4, i1 %this_bw_0_3, i1 %this_bw_0_2, i1 %this_bw_0_1, i1 %this_bw_0_0, i1 %this_tw_7_7, i1 %this_tw_7_6, i1 %this_tw_7_5, i1 %this_tw_7_4, i1 %this_tw_7_3, i1 %this_tw_7_2, i1 %this_tw_7_1, i1 %this_tw_7_0, i1 %this_tw_5_7, i1 %this_tw_5_6, i1 %this_tw_5_5, i1 %this_tw_5_4, i1 %this_tw_5_3, i1 %this_tw_5_2, i1 %this_tw_5_1, i1 %this_tw_5_0, i1 %this_tw_4_7, i1 %this_tw_4_6, i1 %this_tw_4_5, i1 %this_tw_4_4, i1 %this_tw_4_3, i1 %this_tw_4_2, i1 %this_tw_4_1, i1 %this_tw_4_0, i1 %this_tw_3_7, i1 %this_tw_3_6, i1 %this_tw_3_5, i1 %this_tw_3_4, i1 %this_tw_3_3, i1 %this_tw_3_2, i1 %this_tw_3_1, i1 %this_tw_3_0, i1 %this_tw_2_7, i1 %this_tw_2_6, i1 %this_tw_2_5, i1 %this_tw_2_4, i1 %this_tw_2_3, i1 %this_tw_2_2, i1 %this_tw_2_1, i1 %this_tw_2_0, i1 %this_tw_1_7, i1 %this_tw_1_6, i1 %this_tw_1_5, i1 %this_tw_1_4, i1 %this_tw_1_3, i1 %this_tw_1_2, i1 %this_tw_1_1, i1 %this_tw_1_0, i1 %this_tw_0_7, i1 %this_tw_0_6, i1 %this_tw_0_5, i1 %this_tw_0_4, i1 %this_tw_0_3, i1 %this_tw_0_2, i1 %this_tw_0_1, i1 %this_tw_0_0, i1 %this_ri_7_7, i1 %this_ri_7_6, i1 %this_ri_7_5, i1 %this_ri_7_4, i1 %this_ri_7_3, i1 %this_ri_7_2, i1 %this_ri_7_1, i1 %this_ri_7_0, i1 %this_ri_5_7, i1 %this_ri_5_6, i1 %this_ri_5_5, i1 %this_ri_5_4, i1 %this_ri_5_3, i1 %this_ri_5_2, i1 %this_ri_5_1, i1 %this_ri_5_0, i1 %this_ri_4_7, i1 %this_ri_4_6, i1 %this_ri_4_5, i1 %this_ri_4_4, i1 %this_ri_4_3, i1 %this_ri_4_2, i1 %this_ri_4_1, i1 %this_ri_4_0, i1 %this_ri_3_7, i1 %this_ri_3_6, i1 %this_ri_3_5, i1 %this_ri_3_4, i1 %this_ri_3_3, i1 %this_ri_3_2, i1 %this_ri_3_1, i1 %this_ri_3_0, i1 %this_ri_2_7, i1 %this_ri_2_6, i1 %this_ri_2_5, i1 %this_ri_2_4, i1 %this_ri_2_3, i1 %this_ri_2_2, i1 %this_ri_2_1, i1 %this_ri_2_0, i1 %this_ri_1_7, i1 %this_ri_1_6, i1 %this_ri_1_5, i1 %this_ri_1_4, i1 %this_ri_1_3, i1 %this_ri_1_2, i1 %this_ri_1_1, i1 %this_ri_1_0, i1 %this_ri_0_7, i1 %this_ri_0_6, i1 %this_ri_0_5, i1 %this_ri_0_4, i1 %this_ri_0_3, i1 %this_ri_0_2, i1 %this_ri_0_1, i1 %this_ri_0_0, i1 %this_li_7_7, i1 %this_li_7_6, i1 %this_li_7_5, i1 %this_li_7_4, i1 %this_li_7_3, i1 %this_li_7_2, i1 %this_li_7_1, i1 %this_li_7_0, i1 %this_li_5_7, i1 %this_li_5_6, i1 %this_li_5_5, i1 %this_li_5_4, i1 %this_li_5_3, i1 %this_li_5_2, i1 %this_li_5_1, i1 %this_li_5_0, i1 %this_li_4_7, i1 %this_li_4_6, i1 %this_li_4_5, i1 %this_li_4_4, i1 %this_li_4_3, i1 %this_li_4_2, i1 %this_li_4_1, i1 %this_li_4_0, i1 %this_li_3_7, i1 %this_li_3_6, i1 %this_li_3_5, i1 %this_li_3_4, i1 %this_li_3_3, i1 %this_li_3_2, i1 %this_li_3_1, i1 %this_li_3_0, i1 %this_li_2_7, i1 %this_li_2_6, i1 %this_li_2_5, i1 %this_li_2_4, i1 %this_li_2_3, i1 %this_li_2_2, i1 %this_li_2_1, i1 %this_li_2_0, i1 %this_li_1_7, i1 %this_li_1_6, i1 %this_li_1_5, i1 %this_li_1_4, i1 %this_li_1_3, i1 %this_li_1_2, i1 %this_li_1_1, i1 %this_li_1_0, i1 %this_li_0_7, i1 %this_li_0_6, i1 %this_li_0_5, i1 %this_li_0_4, i1 %this_li_0_3, i1 %this_li_0_2, i1 %this_li_0_1, i1 %this_li_0_0"   --->   Operation 6 'call' 'call_ln0' <Predicate = true> <Delay = 3.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 7 [1/2] (3.46ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_83_4, i1 %this_dA_0_0, i1 %this_dA_0_1, i1 %this_dA_0_2, i1 %this_dA_0_3, i1 %this_dA_0_4, i1 %this_dA_0_5, i1 %this_dA_0_6, i1 %this_dA_0_7, i1 %this_dA_7_7, i1 %this_dA_7_6, i1 %this_dA_7_5, i1 %this_dA_7_4, i1 %this_dA_7_3, i1 %this_dA_7_2, i1 %this_dA_7_1, i1 %this_dA_7_0, i1 %this_dA_6_7, i1 %this_dA_6_6, i1 %this_dA_6_5, i1 %this_dA_6_4, i1 %this_dA_6_3, i1 %this_dA_6_2, i1 %this_dA_6_1, i1 %this_dA_6_0, i1 %this_dA_5_7, i1 %this_dA_5_6, i1 %this_dA_5_5, i1 %this_dA_5_4, i1 %this_dA_5_3, i1 %this_dA_5_2, i1 %this_dA_5_1, i1 %this_dA_5_0, i1 %this_dA_4_7, i1 %this_dA_4_6, i1 %this_dA_4_5, i1 %this_dA_4_4, i1 %this_dA_4_3, i1 %this_dA_4_2, i1 %this_dA_4_1, i1 %this_dA_4_0, i1 %this_dA_3_7, i1 %this_dA_3_6, i1 %this_dA_3_5, i1 %this_dA_3_4, i1 %this_dA_3_3, i1 %this_dA_3_2, i1 %this_dA_3_1, i1 %this_dA_3_0, i1 %this_dA_2_7, i1 %this_dA_2_6, i1 %this_dA_2_5, i1 %this_dA_2_4, i1 %this_dA_2_3, i1 %this_dA_2_2, i1 %this_dA_2_1, i1 %this_dA_2_0, i1 %this_dA_1_7, i1 %this_dA_1_6, i1 %this_dA_1_5, i1 %this_dA_1_4, i1 %this_dA_1_3, i1 %this_dA_1_2, i1 %this_dA_1_1, i1 %this_dA_1_0"   --->   Operation 7 'call' 'call_ln0' <Predicate = true> <Delay = 3.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 8 [1/2] (3.46ns)   --->   "%call_ln0 = call void @init_Pipeline_VITIS_LOOP_86_6, i1 %this_dB_0_0, i1 %this_dB_0_1, i1 %this_dB_0_2, i1 %this_dB_0_3, i1 %this_dB_0_4, i1 %this_dB_0_5, i1 %this_dB_0_6, i1 %this_dB_0_7, i1 %this_dB_7_7, i1 %this_dB_7_6, i1 %this_dB_7_5, i1 %this_dB_7_4, i1 %this_dB_7_3, i1 %this_dB_7_2, i1 %this_dB_7_1, i1 %this_dB_7_0, i1 %this_dB_6_7, i1 %this_dB_6_6, i1 %this_dB_6_5, i1 %this_dB_6_4, i1 %this_dB_6_3, i1 %this_dB_6_2, i1 %this_dB_6_1, i1 %this_dB_6_0, i1 %this_dB_5_7, i1 %this_dB_5_6, i1 %this_dB_5_5, i1 %this_dB_5_4, i1 %this_dB_5_3, i1 %this_dB_5_2, i1 %this_dB_5_1, i1 %this_dB_5_0, i1 %this_dB_4_7, i1 %this_dB_4_6, i1 %this_dB_4_5, i1 %this_dB_4_4, i1 %this_dB_4_3, i1 %this_dB_4_2, i1 %this_dB_4_1, i1 %this_dB_4_0, i1 %this_dB_3_7, i1 %this_dB_3_6, i1 %this_dB_3_5, i1 %this_dB_3_4, i1 %this_dB_3_3, i1 %this_dB_3_2, i1 %this_dB_3_1, i1 %this_dB_3_0, i1 %this_dB_2_7, i1 %this_dB_2_6, i1 %this_dB_2_5, i1 %this_dB_2_4, i1 %this_dB_2_3, i1 %this_dB_2_2, i1 %this_dB_2_1, i1 %this_dB_2_0, i1 %this_dB_1_7, i1 %this_dB_1_6, i1 %this_dB_1_5, i1 %this_dB_1_4, i1 %this_dB_1_3, i1 %this_dB_1_2, i1 %this_dB_1_1, i1 %this_dB_1_0"   --->   Operation 8 'call' 'call_ln0' <Predicate = true> <Delay = 3.46> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 9 [1/1] (0.00ns)   --->   "%ret_ln89 = ret" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:89]   --->   Operation 9 'ret' 'ret_ln89' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 8.130ns, clock uncertainty: 2.195ns.
+
+ <State 1>: 0.000ns
+The critical path consists of the following:
+
+ <State 2>: 3.461ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'init_Pipeline_VITIS_LOOP_78_1' [513]  (3.461 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

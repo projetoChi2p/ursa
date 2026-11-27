@@ -1,0 +1,164 @@
+
+
+================================================================
+== Vitis HLS Report for 'init_1_Pipeline_VITIS_LOOP_86_6'
+================================================================
+* Date:           Fri Nov 27 13:27:43 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        ursa4_l2_16x8_8x8_6x4_f123
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.13 ns|  4.826 ns|     2.20 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |        6|        6|  48.780 ns|  48.780 ns|    6|    6|       no|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_86_6  |        4|        4|         1|          1|          1|     4|       yes|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     24|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     27|    -|
+|Register         |        -|    -|       5|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|       5|     51|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln86_fu_212_p2   |         +|   0|  0|  11|           3|           1|
+    |icmp_ln86_fu_206_p2  |      icmp|   0|  0|  13|           3|           4|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  24|           6|           5|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------+----+-----------+-----+-----------+
+    |         Name         | LUT| Input Size| Bits| Total Bits|
+    +----------------------+----+-----------+-----+-----------+
+    |ap_done_int           |   9|          2|    1|          2|
+    |ap_sig_allocacmp_j_3  |   9|          2|    3|          6|
+    |j_fu_66               |   9|          2|    3|          6|
+    +----------------------+----+-----------+-----+-----------+
+    |Total                 |  27|          6|    7|         14|
+    +----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------+---+----+-----+-----------+
+    |     Name    | FF| LUT| Bits| Const Bits|
+    +-------------+---+----+-----+-----------+
+    |ap_CS_fsm    |  1|   0|    1|          0|
+    |ap_done_reg  |  1|   0|    1|          0|
+    |j_fu_66      |  3|   0|    3|          0|
+    +-------------+---+----+-----+-----------+
+    |Total        |  5|   0|    5|          0|
+    +-------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------+-----+-----+------------+---------------------------------+--------------+
+|      RTL Ports     | Dir | Bits|  Protocol  |          Source Object          |    C Type    |
++--------------------+-----+-----+------------+---------------------------------+--------------+
+|ap_clk              |   in|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|ap_rst              |   in|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|ap_start            |   in|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|ap_done             |  out|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|ap_idle             |  out|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|ap_ready            |  out|    1|  ap_ctrl_hs|  init.1_Pipeline_VITIS_LOOP_86_6|  return value|
+|this_dB_0_0         |  out|    1|      ap_vld|                      this_dB_0_0|       pointer|
+|this_dB_0_0_ap_vld  |  out|    1|      ap_vld|                      this_dB_0_0|       pointer|
+|this_dB_0_1         |  out|    1|      ap_vld|                      this_dB_0_1|       pointer|
+|this_dB_0_1_ap_vld  |  out|    1|      ap_vld|                      this_dB_0_1|       pointer|
+|this_dB_0_2         |  out|    1|      ap_vld|                      this_dB_0_2|       pointer|
+|this_dB_0_2_ap_vld  |  out|    1|      ap_vld|                      this_dB_0_2|       pointer|
+|this_dB_0_3         |  out|    1|      ap_vld|                      this_dB_0_3|       pointer|
+|this_dB_0_3_ap_vld  |  out|    1|      ap_vld|                      this_dB_0_3|       pointer|
+|this_dB_3_3         |  out|    1|      ap_vld|                      this_dB_3_3|       pointer|
+|this_dB_3_3_ap_vld  |  out|    1|      ap_vld|                      this_dB_3_3|       pointer|
+|this_dB_3_2         |  out|    1|      ap_vld|                      this_dB_3_2|       pointer|
+|this_dB_3_2_ap_vld  |  out|    1|      ap_vld|                      this_dB_3_2|       pointer|
+|this_dB_3_1         |  out|    1|      ap_vld|                      this_dB_3_1|       pointer|
+|this_dB_3_1_ap_vld  |  out|    1|      ap_vld|                      this_dB_3_1|       pointer|
+|this_dB_3_0         |  out|    1|      ap_vld|                      this_dB_3_0|       pointer|
+|this_dB_3_0_ap_vld  |  out|    1|      ap_vld|                      this_dB_3_0|       pointer|
+|this_dB_2_3         |  out|    1|      ap_vld|                      this_dB_2_3|       pointer|
+|this_dB_2_3_ap_vld  |  out|    1|      ap_vld|                      this_dB_2_3|       pointer|
+|this_dB_2_2         |  out|    1|      ap_vld|                      this_dB_2_2|       pointer|
+|this_dB_2_2_ap_vld  |  out|    1|      ap_vld|                      this_dB_2_2|       pointer|
+|this_dB_2_1         |  out|    1|      ap_vld|                      this_dB_2_1|       pointer|
+|this_dB_2_1_ap_vld  |  out|    1|      ap_vld|                      this_dB_2_1|       pointer|
+|this_dB_2_0         |  out|    1|      ap_vld|                      this_dB_2_0|       pointer|
+|this_dB_2_0_ap_vld  |  out|    1|      ap_vld|                      this_dB_2_0|       pointer|
+|this_dB_1_3         |  out|    1|      ap_vld|                      this_dB_1_3|       pointer|
+|this_dB_1_3_ap_vld  |  out|    1|      ap_vld|                      this_dB_1_3|       pointer|
+|this_dB_1_2         |  out|    1|      ap_vld|                      this_dB_1_2|       pointer|
+|this_dB_1_2_ap_vld  |  out|    1|      ap_vld|                      this_dB_1_2|       pointer|
+|this_dB_1_1         |  out|    1|      ap_vld|                      this_dB_1_1|       pointer|
+|this_dB_1_1_ap_vld  |  out|    1|      ap_vld|                      this_dB_1_1|       pointer|
+|this_dB_1_0         |  out|    1|      ap_vld|                      this_dB_1_0|       pointer|
+|this_dB_1_0_ap_vld  |  out|    1|      ap_vld|                      this_dB_1_0|       pointer|
++--------------------+-----+-----+------------+---------------------------------+--------------+
+

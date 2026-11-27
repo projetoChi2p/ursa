@@ -2,6 +2,8 @@
 # URSA v4: C simulation and C synthesis of the T3 pipeline, one IP.
 #   LANES=2 PL_MHZ=100 SHAPE="16 8 8 8 6 4" ./02_do_hls.sh
 #   CSIM=0 skips the C simulation.
+# Each configuration has its own workspace (build_hls.ws/ursa4_<name>), so a
+# clock sweep keeps every build for 02b_do_vivado_syn.sh.
 ROOT_DIR=$(dirname "$(realpath "${BASH_SOURCE[0]}")")
 VIVADO_VERSION=2023.2
 if [ -z "$XILINX_VIVADO" ]; then
@@ -20,7 +22,7 @@ DEFS="-DLANES=${LANES} -DL1_R=${SHAPE[0]} -DL1_C=${SHAPE[1]} -DL2_R=${SHAPE[2]} 
 
 [ -f ${ROOT_DIR}/ref/golden_t3.csv ] && [ -d ${ROOT_DIR}/ref/dump ] || { echo "Run ./00_make_ref.sh first."; exit 1; }
 
-IP_REPO=${ROOT_DIR}/ip_ursa; WS=${ROOT_DIR}/build_hls.ws/ursa4
+IP_REPO=${ROOT_DIR}/ip_ursa; WS=${ROOT_DIR}/build_hls.ws/ursa4_${NAME}
 mkdir -p ${IP_REPO}; rm -rf ${WS}; mkdir -p ${WS}
 CFG=${WS}/hls_config.cfg
 sed -e "s#__ROOT_DIR__#${ROOT_DIR}#g" -e "s#__CLK__#${CLK_NS}#g" \
