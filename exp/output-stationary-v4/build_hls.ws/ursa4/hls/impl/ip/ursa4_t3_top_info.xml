@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <core name="" type="" target="">
+    <kernel name="ursa4_t3_top" language="c" vlnv="xilinx.com:hls:ursa4_t3_top:1.0" attributes="" hash="" preferredWorkGroupSizeMultiple="0" workGroupSize="1" debug="false" interrupt="true">
+      <port name="S_AXI_AP" mode="slave" range="0x1000" portType="addressable" base="0x00000000"/>
+      <port name="S_AXI_CONTROL" mode="slave" range="0x1000" dataWidth="32" portType="addressable" base="0x00000000"/>
+      <port name="M_AXI_IMG" mode="master" range="0xFFFFFFFF" dataWidth="32" portType="addressable" base="0x00000000"/>
+      <port name="M_AXI_RES" mode="master" range="0xFFFFFFFF" dataWidth="32" portType="addressable" base="0x00000000"/>
+      <arg name="n_pass" addressQualifier="0" id="0" port="S_AXI_AP" size="0x4" offset="0x10" hostOffset="0x0" hostSize="0x4" type=""/>
+      <arg name="slot_mask" addressQualifier="0" id="1" port="S_AXI_AP" size="0x4" offset="0x18" hostOffset="0x0" hostSize="0x4" type=""/>
+      <arg name="img_offset" addressQualifier="1" id="2" port="M_AXI_IMG" size="0x4" offset="0x10" hostOffset="0x0" hostSize="0x4" type=""/>
+      <arg name="res_offset" addressQualifier="1" id="3" port="M_AXI_RES" size="0x4" offset="0x18" hostOffset="0x0" hostSize="0x4" type=""/>
+      <compileWorkGroupSize x="1" y="1" z="1"/>
+    </kernel>
+  </core>
+</project>

@@ -1,23 +1,36 @@
-# URSA v4 - fonte HLS (primeira versao funcional, 27/11/2026)
+# URSA v4 - fonte HLS do pipeline da T3 (27/11/2026)
 
-- `src/ursa4.h`: array retangular R x C com faixas (`SA4`), camada completa (`conv_layer`:
-  im2col na leitura, array, epilogo) e a rede T3 (`ursa4_t3`).
-- `tb/tb_t3.cpp`: roda as 18 imagens, LANES por passada, e compara pooling e rotulo com `ref/golden_t3.csv`.
+| arquivo | conteudo |
+|---|---|
+| `src/ursa4.h` | PE empacotado, epilogo, array `SA4<R,C>` com faixas, `conv_stage` (uma camada, laco unico II=1) |
+| `src/ursa4_top.cpp` | topo `ursa4_t3_top`: load -> conv1 -> conv2 -> conv3 -> pool em DATAFLOW dentro do laco de passadas |
+| `src/t3_weights.h` | ROMs dos pesos, geradas por `gen_weights.py` |
+| `tb/tb_t3.cpp` | testbench autoverificante: 18 imagens contra `ref/golden_t3.csv` |
+| `hls_config.cfg.in` | configuracao do Vitis HLS, preenchida pelo `02_do_hls.sh` |
 
-## Rodar (simulacao C, sem Vitis)
+## Fluxo
+
+    ./00_make_ref.sh                 # referencia + dumps + ROM de pesos (usa os dados do firmware do v3)
+    LANES=2 ./02_do_hls.sh           # csim + sintese C; relatorio em ip_ursa/ursa4_<nome>_compile.rpt
+
+Sem Vitis (so simulacao C):
 
     git clone --depth 1 https://github.com/Xilinx/HLS_arbitrary_Precision_Types ap_types
-    g++ -O2 -std=c++14 -w -Iap_types/include -DLANES=4 tb/tb_t3.cpp -o tb_t3 && ./tb_t3 ../ref
-    # formas: -DL1_R=8 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=8 -DL3_C=8   faixas: -DLANES=2
+    g++ -O2 -std=c++14 -w -Iap_types/include -DLANES=2 hls/tb/tb_t3.cpp hls/src/ursa4_top.cpp -o tb_t3 && ./tb_t3 ref
 
-`../ref` precisa de `weights.bin`, `dump/` e `golden_t3.csv` (ver README da raiz).
+## Interface
+
+- `img` (m_axi, 64 bits): byte `((slot*128 + ci*32 + y)*32 + x)*LANES + faixa` = pixel (ci, y, x) da imagem da faixa.
+- `res` (m_axi, 64 bits): duas palavras por imagem (`slot*LANES + faixa`): palavra 0 = rotulo em [7:0] e somas do
+  pooling das classes 0, 1, 2 em [31:16], [47:32], [63:48]; palavra 1 = classes 3, 4, 5 em [15:0], [31:16], [47:32].
+- `n_pass`, `slot_mask` (AXI-Lite): a passada p usa o slot `p & slot_mask`; com poucas passadas gravadas
+  roda-se qualquer numero de inferencias sem o processador no caminho.
 
 ## Estado
 
-Passa nas 18 imagens com LANES=4 e LANES=2, em 16x8+8x8+6x4 e em 8x8+8x8+8x8.
-Ainda NAO e o topo sintetizavel: faltam as interfaces, o DATAFLOW entre as camadas com mapas em
-ping-pong, e o epilogo sobreposto ao tile seguinte (registrador sombra, como o store do v3).
-Nunca passou pelo Vitis HLS.
+Simulacao C com g++: PASS nas 18 imagens com LANES 2 e 4, em 16x8+8x8+6x4, 8x8+8x8+8x8 e 8x16+4x4+2x8.
 
-LANES=4 em HLS puro usa dois multiplicadores por PE (432 DSPs, nao cabe). O segundo uso do mesmo
-DSP em clock dobrado tem que entrar como RTL; a primeira sintese deve ser com LANES=2 (216 DSPs).
+Primeira sintese (27/11/26, LANES=2, 100 MHz): 216 DSPs, II=1 nos tres lacos CK, intervalo do DATAFLOW 2557
+ciclos, mas 148 mil LUTs estimadas (278 %). Segunda versao: epilogo so na linha em drenagem (C*LANES instancias
+em vez de R*C*LANES), epilogo de 15 bits com saturacao, portas img e res de 64 bits (o adaptador de 512 bits
+custava 58 BRAMs). LANES=4 em HLS puro usa dois multiplicadores por PE (432 DSPs): sintetizar com LANES=2.
