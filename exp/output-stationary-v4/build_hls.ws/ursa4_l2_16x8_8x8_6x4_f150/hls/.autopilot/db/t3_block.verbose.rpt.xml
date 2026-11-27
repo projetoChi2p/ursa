@@ -1,0 +1,215 @@
+<profile>
+
+<section name = "Vitis HLS Report for 't3_block'" level="0">
+<item name = "Date">Fri Nov 27 14:45:45 2026
+</item>
+<item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
+<item name = "Project">ursa4_l2_16x8_8x8_6x4_f150</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg484-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">6.67 ns, 8.239 ns, 1.80 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">660841, 660841, 5.445 ms, 5.445 ms, 660841, 660841, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="dataflow_in_loop_PASS_1_U0">dataflow_in_loop_PASS_1, 8038, 8038, 66.229 us, 66.229 us, 2560, 2560, dataflow</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- PASS">660840, 660840, 8041, -, -, 256, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 137, 40, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">53, 216, 78894, 77238, 0</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, -, 18, -</column>
+<column name="Register">-, -, 18, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">18, 98, 74, 145, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="dataflow_in_loop_PASS_1_U0">dataflow_in_loop_PASS_1, 53, 216, 78894, 77238, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="loop_dataflow_input_count">+, 0, 44, 13, 9, 1</column>
+<column name="loop_dataflow_output_count">+, 0, 44, 13, 9, 1</column>
+<column name="bound_minus_1">-, 0, 49, 14, 10, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="loop_dataflow_input_count">9, 2, 9, 18</column>
+<column name="loop_dataflow_output_count">9, 2, 9, 18</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="loop_dataflow_input_count">9, 0, 9, 0</column>
+<column name="loop_dataflow_output_count">9, 0, 9, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="m_axi_img_AWVALID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_AWREADY">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_AWADDR">out, 32, m_axi, img, pointer</column>
+<column name="m_axi_img_AWID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_AWLEN">out, 32, m_axi, img, pointer</column>
+<column name="m_axi_img_AWSIZE">out, 3, m_axi, img, pointer</column>
+<column name="m_axi_img_AWBURST">out, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_AWLOCK">out, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_AWCACHE">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_AWPROT">out, 3, m_axi, img, pointer</column>
+<column name="m_axi_img_AWQOS">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_AWREGION">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_AWUSER">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_WVALID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_WREADY">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_WDATA">out, 64, m_axi, img, pointer</column>
+<column name="m_axi_img_WSTRB">out, 8, m_axi, img, pointer</column>
+<column name="m_axi_img_WLAST">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_WID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_WUSER">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_ARVALID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_ARREADY">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_ARADDR">out, 32, m_axi, img, pointer</column>
+<column name="m_axi_img_ARID">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_ARLEN">out, 32, m_axi, img, pointer</column>
+<column name="m_axi_img_ARSIZE">out, 3, m_axi, img, pointer</column>
+<column name="m_axi_img_ARBURST">out, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_ARLOCK">out, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_ARCACHE">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_ARPROT">out, 3, m_axi, img, pointer</column>
+<column name="m_axi_img_ARQOS">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_ARREGION">out, 4, m_axi, img, pointer</column>
+<column name="m_axi_img_ARUSER">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RVALID">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RREADY">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RDATA">in, 64, m_axi, img, pointer</column>
+<column name="m_axi_img_RLAST">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RID">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RFIFONUM">in, 10, m_axi, img, pointer</column>
+<column name="m_axi_img_RUSER">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_RRESP">in, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_BVALID">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_BREADY">out, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_BRESP">in, 2, m_axi, img, pointer</column>
+<column name="m_axi_img_BID">in, 1, m_axi, img, pointer</column>
+<column name="m_axi_img_BUSER">in, 1, m_axi, img, pointer</column>
+<column name="img1">in, 32, ap_none, img1, scalar</column>
+<column name="img1_ap_vld">in, 1, ap_none, img1, scalar</column>
+<column name="m_axi_res_AWVALID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_AWREADY">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_AWADDR">out, 32, m_axi, res, pointer</column>
+<column name="m_axi_res_AWID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_AWLEN">out, 32, m_axi, res, pointer</column>
+<column name="m_axi_res_AWSIZE">out, 3, m_axi, res, pointer</column>
+<column name="m_axi_res_AWBURST">out, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_AWLOCK">out, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_AWCACHE">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_AWPROT">out, 3, m_axi, res, pointer</column>
+<column name="m_axi_res_AWQOS">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_AWREGION">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_AWUSER">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_WVALID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_WREADY">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_WDATA">out, 64, m_axi, res, pointer</column>
+<column name="m_axi_res_WSTRB">out, 8, m_axi, res, pointer</column>
+<column name="m_axi_res_WLAST">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_WID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_WUSER">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_ARVALID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_ARREADY">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_ARADDR">out, 32, m_axi, res, pointer</column>
+<column name="m_axi_res_ARID">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_ARLEN">out, 32, m_axi, res, pointer</column>
+<column name="m_axi_res_ARSIZE">out, 3, m_axi, res, pointer</column>
+<column name="m_axi_res_ARBURST">out, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_ARLOCK">out, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_ARCACHE">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_ARPROT">out, 3, m_axi, res, pointer</column>
+<column name="m_axi_res_ARQOS">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_ARREGION">out, 4, m_axi, res, pointer</column>
+<column name="m_axi_res_ARUSER">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RVALID">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RREADY">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RDATA">in, 64, m_axi, res, pointer</column>
+<column name="m_axi_res_RLAST">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RID">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RFIFONUM">in, 9, m_axi, res, pointer</column>
+<column name="m_axi_res_RUSER">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_RRESP">in, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_BVALID">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_BREADY">out, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_BRESP">in, 2, m_axi, res, pointer</column>
+<column name="m_axi_res_BID">in, 1, m_axi, res, pointer</column>
+<column name="m_axi_res_BUSER">in, 1, m_axi, res, pointer</column>
+<column name="res2">in, 32, ap_none, res2, scalar</column>
+<column name="res2_ap_vld">in, 1, ap_none, res2, scalar</column>
+<column name="slot_mask_val">in, 8, ap_none, slot_mask_val, scalar</column>
+<column name="slot_mask_val_ap_vld">in, 1, ap_none, slot_mask_val, scalar</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, t3_block, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, t3_block, return value</column>
+</table>
+</item>
+</section>
+</profile>

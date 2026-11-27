@@ -1,0 +1,374 @@
+<ENTRY>
+{
+ "thisFile": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/ursa4_l2_16x8_8x8_6x4_f143.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Fri Nov 27 14:32:03 2026",
+ "timestampMillis": "1795800723305",
+ "buildStep": {
+  "cmdId": "bbd2c05d-154d-4ca1-8fe8-1756b9cad611",
+  "name": "v++",
+  "logFile": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/logs/ursa4_l2_16x8_8x8_6x4_f143.steps.log",
+  "commandLine": "/opt/Xilinx/Vitis/2023.2/bin/unwrapped/lnx64.o/v++  -c --mode hls --config /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls_config.cfg --work_dir /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143 ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls_config.cfg",
+   "--work_dir",
+   "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143"
+  ],
+  "iniFiles": [
+   {
+    "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls_config.cfg",
+    "content": "#zed\npart=xc7z020clg484-1\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=true\n\ntb.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/tb/tb_t3.cpp\nsyn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h\nsyn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h\nsyn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp\n\nsyn.top=ursa4_t3_top\nclock=6.993\n\n# Both ports are 64 bits wide.\nsyn.interface.m_axi_max_bitwidth=64\nsyn.interface.m_axi_addr64=0\n\npackage.ip.display_name=URSA v4 T3 l2_16x8_8x8_6x4_f143\nsyn.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src\ntb.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src\ncsim.argv=/home/ulisses/Projects/ursa/exp/output-stationary-v4/ref\n"
+   }
+  ],
+  "cwd": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:32:03 2026",
+ "timestampMillis": "1795800723305",
+ "status": {
+  "cmdId": "bbd2c05d-154d-4ca1-8fe8-1756b9cad611",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724948",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "ursa4_t3_top",
+     "file": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/ursa4_t3_top.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h",
+     "/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h",
+     "/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2023.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724949",
+ "buildStep": {
+  "cmdId": "c0f0fc33-6226-465a-a9bd-43c5c6831c46",
+  "name": "csynth_design",
+  "logFile": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/hls.log",
+  "commandLine": "csynth_design",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724950",
+ "status": {
+  "cmdId": "c0f0fc33-6226-465a-a9bd-43c5c6831c46",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724950",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724950",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/syn/report/csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:32:04 2026",
+ "timestampMillis": "1795800724950",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/syn/report/csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956329",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956329",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956329",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956329",
+ "status": {
+  "cmdId": "c0f0fc33-6226-465a-a9bd-43c5c6831c46",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956337",
+ "buildStep": {
+  "cmdId": "6a08194a-b17e-4b33-ac36-f7e0812fe50b",
+  "name": "export_design",
+  "logFile": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/hls.log",
+  "commandLine": "export_design -flow none -format ip_catalog",
+  "args": [
+   "-flow",
+   "none",
+   "-format",
+   "ip_catalog"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956338",
+ "status": {
+  "cmdId": "6a08194a-b17e-4b33-ac36-f7e0812fe50b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956338",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956338",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/syn/report/csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:35:56 2026",
+ "timestampMillis": "1795800956338",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls/syn/report/csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998036",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998036",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998036",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998037",
+ "status": {
+  "cmdId": "6a08194a-b17e-4b33-ac36-f7e0812fe50b",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998667",
+ "status": {
+  "cmdId": "bbd2c05d-154d-4ca1-8fe8-1756b9cad611",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998695",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/reports/v++_compile_ursa4_l2_16x8_8x8_6x4_f143_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri Nov 27 14:36:38 2026",
+ "timestampMillis": "1795800998696",
+ "report": {
+  "path": "/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f143/reports/.db/v++_compile_ursa4_l2_16x8_8x8_6x4_f143_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -1,0 +1,2570 @@
+
+
+================================================================
+== Vitis HLS Report for 'pool_stage8'
+================================================================
+* Date:           Fri Nov 27 14:25:38 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        ursa4_l2_16x8_8x8_6x4_f133
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  7.52 ns|  6.031 ns|     2.03 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       70|       70|  0.526 us|  0.526 us|   70|   70|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +------------------------------------+-------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |                                    |                         |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+        |              Instance              |          Module         |   min   |   max   |    min    |    max    | min | max |   Type  |
+        +------------------------------------+-------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |grp_pool_stage8_Pipeline_PL_fu_152  |pool_stage8_Pipeline_PL  |       53|       53|   0.399 us|   0.399 us|   53|   53|       no|
+        |grp_pool_stage8_Pipeline_WR_fu_170  |pool_stage8_Pipeline_WR  |        6|        6|  45.114 ns|  45.114 ns|    6|    6|       no|
+        +------------------------------------+-------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 12
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%conv4_i_549_i_loc = alloca i32 1"   --->   Operation 13 'alloca' 'conv4_i_549_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%conv4_i_451_i_loc = alloca i32 1"   --->   Operation 14 'alloca' 'conv4_i_451_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%conv4_i_353_i_loc = alloca i32 1"   --->   Operation 15 'alloca' 'conv4_i_353_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%conv4_i_255_i_loc = alloca i32 1"   --->   Operation 16 'alloca' 'conv4_i_255_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%conv4_i_13257_i_loc = alloca i32 1"   --->   Operation 17 'alloca' 'conv4_i_13257_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%best_1_loc = alloca i32 1"   --->   Operation 18 'alloca' 'best_1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%conv4_i_1_561_i_loc = alloca i32 1"   --->   Operation 19 'alloca' 'conv4_i_1_561_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%conv4_i_1_463_i_loc = alloca i32 1"   --->   Operation 20 'alloca' 'conv4_i_1_463_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%conv4_i_1_365_i_loc = alloca i32 1"   --->   Operation 21 'alloca' 'conv4_i_1_365_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%conv4_i_1_267_i_loc = alloca i32 1"   --->   Operation 22 'alloca' 'conv4_i_1_267_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%conv4_i_1_169_i_loc = alloca i32 1"   --->   Operation 23 'alloca' 'conv4_i_1_169_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%best_11_loc = alloca i32 1"   --->   Operation 24 'alloca' 'best_11_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [2/2] (0.00ns)   --->   "%call_ln0 = call void @pool_stage8_Pipeline_PL, i128 %f3_i, i16 %best_11_loc, i16 %conv4_i_1_169_i_loc, i16 %conv4_i_1_267_i_loc, i16 %conv4_i_1_365_i_loc, i16 %conv4_i_1_463_i_loc, i16 %conv4_i_1_561_i_loc, i16 %best_1_loc, i16 %conv4_i_13257_i_loc, i16 %conv4_i_255_i_loc, i16 %conv4_i_353_i_loc, i16 %conv4_i_451_i_loc, i16 %conv4_i_549_i_loc"   --->   Operation 25 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 26 [1/2] (0.00ns)   --->   "%call_ln0 = call void @pool_stage8_Pipeline_PL, i128 %f3_i, i16 %best_11_loc, i16 %conv4_i_1_169_i_loc, i16 %conv4_i_1_267_i_loc, i16 %conv4_i_1_365_i_loc, i16 %conv4_i_1_463_i_loc, i16 %conv4_i_1_561_i_loc, i16 %best_1_loc, i16 %conv4_i_13257_i_loc, i16 %conv4_i_255_i_loc, i16 %conv4_i_353_i_loc, i16 %conv4_i_451_i_loc, i16 %conv4_i_549_i_loc"   --->   Operation 26 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 2.88>
+ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%best_11_loc_load = load i16 %best_11_loc"   --->   Operation 27 'load' 'best_11_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 28 [1/1] (0.00ns)   --->   "%conv4_i_1_169_i_loc_load = load i16 %conv4_i_1_169_i_loc"   --->   Operation 28 'load' 'conv4_i_1_169_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 29 [1/1] (0.00ns)   --->   "%best_1_loc_load = load i16 %best_1_loc"   --->   Operation 29 'load' 'best_1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 30 [1/1] (0.00ns)   --->   "%conv4_i_13257_i_loc_load = load i16 %conv4_i_13257_i_loc"   --->   Operation 30 'load' 'conv4_i_13257_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 31 [1/1] (2.07ns)   --->   "%cmp_i_119_i = icmp_ult  i16 %best_1_loc_load, i16 %conv4_i_13257_i_loc_load"   --->   Operation 31 'icmp' 'cmp_i_119_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 32 [1/1] (0.80ns)   --->   "%best_3 = select i1 %cmp_i_119_i, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load"   --->   Operation 32 'select' 'best_3' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 33 [1/1] (2.07ns)   --->   "%cmp_i_1_1_i = icmp_ult  i16 %best_11_loc_load, i16 %conv4_i_1_169_i_loc_load"   --->   Operation 33 'icmp' 'cmp_i_1_1_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 34 [1/1] (0.80ns)   --->   "%best_13 = select i1 %cmp_i_1_1_i, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load"   --->   Operation 34 'select' 'best_13' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+
+State 4 <SV = 3> <Delay = 5.29>
+ST_4 : Operation 35 [1/1] (2.74ns)   --->   "%p_read_1 = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %p_read1"   --->   Operation 35 'read' 'p_read_1' <Predicate = true> <Delay = 2.74> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_4 : Operation 36 [1/1] (2.74ns)   --->   "%p_read_2 = read i9 @_ssdm_op_Read.ap_auto.i9, i9 %p_read"   --->   Operation 36 'read' 'p_read_2' <Predicate = true> <Delay = 2.74> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_4 : Operation 37 [1/1] (2.74ns)   --->   "%res_1 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %res2" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:76]   --->   Operation 37 'read' 'res_1' <Predicate = true> <Delay = 2.74> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.59> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 6> <FIFO>
+ST_4 : Operation 38 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%p = trunc i9 %p_read_2" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:76]   --->   Operation 38 'trunc' 'p' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 39 [1/1] (0.00ns)   --->   "%conv4_i_1_267_i_loc_load = load i16 %conv4_i_1_267_i_loc"   --->   Operation 39 'load' 'conv4_i_1_267_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 40 [1/1] (0.00ns)   --->   "%conv4_i_1_365_i_loc_load = load i16 %conv4_i_1_365_i_loc"   --->   Operation 40 'load' 'conv4_i_1_365_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 41 [1/1] (0.00ns)   --->   "%conv4_i_255_i_loc_load = load i16 %conv4_i_255_i_loc"   --->   Operation 41 'load' 'conv4_i_255_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 42 [1/1] (0.00ns)   --->   "%conv4_i_353_i_loc_load = load i16 %conv4_i_353_i_loc"   --->   Operation 42 'load' 'conv4_i_353_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 43 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%and_ln24 = and i8 %p, i8 %p_read_1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:24->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 43 'and' 'and_ln24' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 44 [1/1] (2.07ns)   --->   "%cmp_i_2_i = icmp_ult  i16 %best_3, i16 %conv4_i_255_i_loc_load"   --->   Operation 44 'icmp' 'cmp_i_2_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 45 [1/1] (0.80ns)   --->   "%best_5 = select i1 %cmp_i_2_i, i16 %conv4_i_255_i_loc_load, i16 %best_3"   --->   Operation 45 'select' 'best_5' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 46 [1/1] (2.07ns)   --->   "%cmp_i_3_i = icmp_ult  i16 %best_5, i16 %conv4_i_353_i_loc_load"   --->   Operation 46 'icmp' 'cmp_i_3_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 47 [1/1] (2.07ns)   --->   "%cmp_i_1_2_i = icmp_ult  i16 %best_13, i16 %conv4_i_1_267_i_loc_load"   --->   Operation 47 'icmp' 'cmp_i_1_2_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 48 [1/1] (0.80ns)   --->   "%best_15 = select i1 %cmp_i_1_2_i, i16 %conv4_i_1_267_i_loc_load, i16 %best_13"   --->   Operation 48 'select' 'best_15' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 49 [1/1] (2.07ns)   --->   "%cmp_i_1_3_i = icmp_ult  i16 %best_15, i16 %conv4_i_1_365_i_loc_load"   --->   Operation 49 'icmp' 'cmp_i_1_3_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 50 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%shl_ln = bitconcatenate i13 @_ssdm_op_BitConcatenate.i13.i8.i5, i8 %and_ln24, i5 0" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 50 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 51 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%zext_ln48 = zext i13 %shl_ln" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 51 'zext' 'zext_ln48' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 52 [1/1] (2.55ns) (out node of the LUT)   --->   "%add_ln48 = add i32 %res_1, i32 %zext_ln48" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 52 'add' 'add_ln48' <Predicate = true> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 53 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i29 @_ssdm_op_PartSelect.i29.i32.i32.i32, i32 %add_ln48, i32 3, i32 31" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 53 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+
+State 5 <SV = 4> <Delay = 5.48>
+ST_5 : Operation 54 [1/1] (0.00ns)   --->   "%conv4_i_1_463_i_loc_load = load i16 %conv4_i_1_463_i_loc"   --->   Operation 54 'load' 'conv4_i_1_463_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 55 [1/1] (0.00ns)   --->   "%conv4_i_1_561_i_loc_load = load i16 %conv4_i_1_561_i_loc"   --->   Operation 55 'load' 'conv4_i_1_561_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 56 [1/1] (0.00ns)   --->   "%conv4_i_451_i_loc_load = load i16 %conv4_i_451_i_loc"   --->   Operation 56 'load' 'conv4_i_451_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 57 [1/1] (0.00ns)   --->   "%conv4_i_549_i_loc_load = load i16 %conv4_i_549_i_loc"   --->   Operation 57 'load' 'conv4_i_549_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 58 [1/1] (2.07ns)   --->   "%cmp_i_i = icmp_ne  i16 %best_1_loc_load, i16 0"   --->   Operation 58 'icmp' 'cmp_i_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 59 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%cmp_i_119_cast_i = zext i1 %cmp_i_119_i"   --->   Operation 59 'zext' 'cmp_i_119_cast_i' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 60 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%empty = or i1 %cmp_i_119_i, i1 %cmp_i_i"   --->   Operation 60 'or' 'empty' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 61 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab = select i1 %empty, i2 %cmp_i_119_cast_i, i2 3"   --->   Operation 61 'select' 'lab' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 62 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab_1_cast_i = sext i2 %lab"   --->   Operation 62 'sext' 'lab_1_cast_i' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 63 [1/1] (0.80ns)   --->   "%best_7 = select i1 %cmp_i_3_i, i16 %conv4_i_353_i_loc_load, i16 %best_5"   --->   Operation 63 'select' 'best_7' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 64 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab_2_cast_i_cast_cast = select i1 %cmp_i_3_i, i3 3, i3 2"   --->   Operation 64 'select' 'lab_2_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 65 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%empty_65 = or i1 %cmp_i_3_i, i1 %cmp_i_2_i"   --->   Operation 65 'or' 'empty_65' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 66 [1/1] (0.99ns) (out node of the LUT)   --->   "%lab_1 = select i1 %empty_65, i3 %lab_2_cast_i_cast_cast, i3 %lab_1_cast_i"   --->   Operation 66 'select' 'lab_1' <Predicate = true> <Delay = 0.99> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 67 [1/1] (2.07ns)   --->   "%cmp_i_4_i = icmp_ult  i16 %best_7, i16 %conv4_i_451_i_loc_load"   --->   Operation 67 'icmp' 'cmp_i_4_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 68 [1/1] (0.00ns) (grouped into LUT with out node cmp_i_5_i)   --->   "%best_9 = select i1 %cmp_i_4_i, i16 %conv4_i_451_i_loc_load, i16 %best_7"   --->   Operation 68 'select' 'best_9' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 69 [1/1] (2.07ns) (out node of the LUT)   --->   "%cmp_i_5_i = icmp_ult  i16 %best_9, i16 %conv4_i_549_i_loc_load"   --->   Operation 69 'icmp' 'cmp_i_5_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 70 [1/1] (2.07ns)   --->   "%cmp_i_1_i = icmp_ne  i16 %best_11_loc_load, i16 0"   --->   Operation 70 'icmp' 'cmp_i_1_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 71 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%cmp_i_1_1_cast_i = zext i1 %cmp_i_1_1_i"   --->   Operation 71 'zext' 'cmp_i_1_1_cast_i' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 72 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%empty_67 = or i1 %cmp_i_1_1_i, i1 %cmp_i_1_i"   --->   Operation 72 'or' 'empty_67' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 73 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_3 = select i1 %empty_67, i2 %cmp_i_1_1_cast_i, i2 3"   --->   Operation 73 'select' 'lab_3' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 74 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_7_cast_i = sext i2 %lab_3"   --->   Operation 74 'sext' 'lab_7_cast_i' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 75 [1/1] (0.80ns)   --->   "%best_17 = select i1 %cmp_i_1_3_i, i16 %conv4_i_1_365_i_loc_load, i16 %best_15"   --->   Operation 75 'select' 'best_17' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 76 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_8_cast_i_cast_cast = select i1 %cmp_i_1_3_i, i3 3, i3 2"   --->   Operation 76 'select' 'lab_8_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 77 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%empty_68 = or i1 %cmp_i_1_3_i, i1 %cmp_i_1_2_i"   --->   Operation 77 'or' 'empty_68' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 78 [1/1] (0.99ns) (out node of the LUT)   --->   "%lab_4 = select i1 %empty_68, i3 %lab_8_cast_i_cast_cast, i3 %lab_7_cast_i"   --->   Operation 78 'select' 'lab_4' <Predicate = true> <Delay = 0.99> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 79 [1/1] (2.07ns)   --->   "%cmp_i_1_4_i = icmp_ult  i16 %best_17, i16 %conv4_i_1_463_i_loc_load"   --->   Operation 79 'icmp' 'cmp_i_1_4_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 80 [1/1] (0.00ns) (grouped into LUT with out node cmp_i_1_5_i)   --->   "%best_19 = select i1 %cmp_i_1_4_i, i16 %conv4_i_1_463_i_loc_load, i16 %best_17"   --->   Operation 80 'select' 'best_19' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 81 [1/1] (2.07ns) (out node of the LUT)   --->   "%cmp_i_1_5_i = icmp_ult  i16 %best_19, i16 %conv4_i_1_561_i_loc_load"   --->   Operation 81 'icmp' 'cmp_i_1_5_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 82 [1/1] (0.00ns)   --->   "%sext_ln48 = sext i29 %trunc_ln" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 82 'sext' 'sext_ln48' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 83 [1/1] (0.00ns)   --->   "%res_addr = getelementptr i64 %res, i32 %sext_ln48" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 83 'getelementptr' 'res_addr' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 84 [1/1] (5.48ns)   --->   "%empty_70 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i64, i64 %res_addr, i32 4" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 84 'writereq' 'empty_70' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 6 <SV = 5> <Delay = 5.46>
+ST_6 : Operation 85 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%lab_3_cast_i = sext i3 %lab_1"   --->   Operation 85 'sext' 'lab_3_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 86 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%lab_4_cast_i_cast_cast = select i1 %cmp_i_5_i, i4 5, i4 4"   --->   Operation 86 'select' 'lab_4_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 87 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%empty_66 = or i1 %cmp_i_5_i, i1 %cmp_i_4_i"   --->   Operation 87 'or' 'empty_66' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 88 [1/1] (1.02ns) (out node of the LUT)   --->   "%lab_2 = select i1 %empty_66, i4 %lab_4_cast_i_cast_cast, i4 %lab_3_cast_i"   --->   Operation 88 'select' 'lab_2' <Predicate = true> <Delay = 1.02> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 89 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%lab_9_cast_i = sext i3 %lab_4"   --->   Operation 89 'sext' 'lab_9_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 90 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%lab_10_cast_i_cast_cast = select i1 %cmp_i_1_5_i, i4 5, i4 4"   --->   Operation 90 'select' 'lab_10_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 91 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%empty_69 = or i1 %cmp_i_1_5_i, i1 %cmp_i_1_4_i"   --->   Operation 91 'or' 'empty_69' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 92 [1/1] (1.02ns) (out node of the LUT)   --->   "%lab_5 = select i1 %empty_69, i4 %lab_10_cast_i_cast_cast, i4 %lab_9_cast_i"   --->   Operation 92 'select' 'lab_5' <Predicate = true> <Delay = 1.02> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 93 [2/2] (4.44ns)   --->   "%call_ln48 = call void @pool_stage8_Pipeline_WR, i64 %res, i29 %trunc_ln, i16 %conv4_i_549_i_loc_load, i16 %conv4_i_451_i_loc_load, i16 %conv4_i_353_i_loc_load, i16 %conv4_i_255_i_loc_load, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load, i4 %lab_2, i16 %conv4_i_1_561_i_loc_load, i16 %conv4_i_1_463_i_loc_load, i16 %conv4_i_1_365_i_loc_load, i4 %lab_5, i16 %conv4_i_1_267_i_loc_load, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 93 'call' 'call_ln48' <Predicate = true> <Delay = 4.44> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 7 <SV = 6> <Delay = 0.00>
+ST_7 : Operation 94 [1/2] (0.00ns)   --->   "%call_ln48 = call void @pool_stage8_Pipeline_WR, i64 %res, i29 %trunc_ln, i16 %conv4_i_549_i_loc_load, i16 %conv4_i_451_i_loc_load, i16 %conv4_i_353_i_loc_load, i16 %conv4_i_255_i_loc_load, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load, i4 %lab_2, i16 %conv4_i_1_561_i_loc_load, i16 %conv4_i_1_463_i_loc_load, i16 %conv4_i_1_365_i_loc_load, i4 %lab_5, i16 %conv4_i_1_267_i_loc_load, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 94 'call' 'call_ln48' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 5.48>
+ST_8 : Operation 95 [5/5] (5.48ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 95 'writeresp' 'empty_71' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 9 <SV = 8> <Delay = 5.48>
+ST_9 : Operation 96 [4/5] (5.48ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 96 'writeresp' 'empty_71' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 10 <SV = 9> <Delay = 5.48>
+ST_10 : Operation 97 [3/5] (5.48ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 97 'writeresp' 'empty_71' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 11 <SV = 10> <Delay = 5.48>
+ST_11 : Operation 98 [2/5] (5.48ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 98 'writeresp' 'empty_71' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 12 <SV = 11> <Delay = 5.48>
+ST_12 : Operation 99 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %res2, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0"   --->   Operation 99 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 100 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %res, void @empty_9, i32 0, i32 0, void @empty_6, i32 0, i32 128, void @empty, void @empty_8, void @empty_6, i32 16, i32 8, i32 16, i32 16, void @empty_6, void @empty_6, i32 4294967295, i32 0"   --->   Operation 100 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 101 [1/5] (5.48ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 101 'writeresp' 'empty_71' <Predicate = true> <Delay = 5.48> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_12 : Operation 102 [1/1] (0.00ns)   --->   "%ret_ln86 = ret" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 102 'ret' 'ret_ln86' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ f3_i]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=1; pingpong=1; private_global=0; MemPort=[13]; IO mode=ap_memory:ce=0
+Port [ res]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=4; pingpong=0; private_global=0; IO mode=m_axi:ce=0
+Port [ res2]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ p_read]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ p_read1]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+conv4_i_549_i_loc        (alloca        ) [ 0111110000000]
+conv4_i_451_i_loc        (alloca        ) [ 0111110000000]
+conv4_i_353_i_loc        (alloca        ) [ 0111100000000]
+conv4_i_255_i_loc        (alloca        ) [ 0111100000000]
+conv4_i_13257_i_loc      (alloca        ) [ 0111000000000]
+best_1_loc               (alloca        ) [ 0111000000000]
+conv4_i_1_561_i_loc      (alloca        ) [ 0111110000000]
+conv4_i_1_463_i_loc      (alloca        ) [ 0111110000000]
+conv4_i_1_365_i_loc      (alloca        ) [ 0111100000000]
+conv4_i_1_267_i_loc      (alloca        ) [ 0111100000000]
+conv4_i_1_169_i_loc      (alloca        ) [ 0111000000000]
+best_11_loc              (alloca        ) [ 0111000000000]
+call_ln0                 (call          ) [ 0000000000000]
+best_11_loc_load         (load          ) [ 0000111100000]
+conv4_i_1_169_i_loc_load (load          ) [ 0000111100000]
+best_1_loc_load          (load          ) [ 0000111100000]
+conv4_i_13257_i_loc_load (load          ) [ 0000111100000]
+cmp_i_119_i              (icmp          ) [ 0000110000000]
+best_3                   (select        ) [ 0000100000000]
+cmp_i_1_1_i              (icmp          ) [ 0000110000000]
+best_13                  (select        ) [ 0000100000000]
+p_read_1                 (read          ) [ 0000000000000]
+p_read_2                 (read          ) [ 0000000000000]
+res_1                    (read          ) [ 0000000000000]
+p                        (trunc         ) [ 0000000000000]
+conv4_i_1_267_i_loc_load (load          ) [ 0000011100000]
+conv4_i_1_365_i_loc_load (load          ) [ 0000011100000]
+conv4_i_255_i_loc_load   (load          ) [ 0000011100000]
+conv4_i_353_i_loc_load   (load          ) [ 0000011100000]
+and_ln24                 (and           ) [ 0000000000000]
+cmp_i_2_i                (icmp          ) [ 0000010000000]
+best_5                   (select        ) [ 0000010000000]
+cmp_i_3_i                (icmp          ) [ 0000010000000]
+cmp_i_1_2_i              (icmp          ) [ 0000010000000]
+best_15                  (select        ) [ 0000010000000]
+cmp_i_1_3_i              (icmp          ) [ 0000010000000]
+shl_ln                   (bitconcatenate) [ 0000000000000]
+zext_ln48                (zext          ) [ 0000000000000]
+add_ln48                 (add           ) [ 0000000000000]
+trunc_ln                 (partselect    ) [ 0000011100000]
+conv4_i_1_463_i_loc_load (load          ) [ 0000001100000]
+conv4_i_1_561_i_loc_load (load          ) [ 0000001100000]
+conv4_i_451_i_loc_load   (load          ) [ 0000001100000]
+conv4_i_549_i_loc_load   (load          ) [ 0000001100000]
+cmp_i_i                  (icmp          ) [ 0000000000000]
+cmp_i_119_cast_i         (zext          ) [ 0000000000000]
+empty                    (or            ) [ 0000000000000]
+lab                      (select        ) [ 0000000000000]
+lab_1_cast_i             (sext          ) [ 0000000000000]
+best_7                   (select        ) [ 0000000000000]
+lab_2_cast_i_cast_cast   (select        ) [ 0000000000000]
+empty_65                 (or            ) [ 0000000000000]
+lab_1                    (select        ) [ 0000001000000]
+cmp_i_4_i                (icmp          ) [ 0000001000000]
+best_9                   (select        ) [ 0000000000000]
+cmp_i_5_i                (icmp          ) [ 0000001000000]
+cmp_i_1_i                (icmp          ) [ 0000000000000]
+cmp_i_1_1_cast_i         (zext          ) [ 0000000000000]
+empty_67                 (or            ) [ 0000000000000]
+lab_3                    (select        ) [ 0000000000000]
+lab_7_cast_i             (sext          ) [ 0000000000000]
+best_17                  (select        ) [ 0000000000000]
+lab_8_cast_i_cast_cast   (select        ) [ 0000000000000]
+empty_68                 (or            ) [ 0000000000000]
+lab_4                    (select        ) [ 0000001000000]
+cmp_i_1_4_i              (icmp          ) [ 0000001000000]
+best_19                  (select        ) [ 0000000000000]
+cmp_i_1_5_i              (icmp          ) [ 0000001000000]
+sext_ln48                (sext          ) [ 0000000000000]
+res_addr                 (getelementptr ) [ 0000001111111]
+empty_70                 (writereq      ) [ 0000000000000]
+lab_3_cast_i             (sext          ) [ 0000000000000]
+lab_4_cast_i_cast_cast   (select        ) [ 0000000000000]
+empty_66                 (or            ) [ 0000000000000]
+lab_2                    (select        ) [ 0000000100000]
+lab_9_cast_i             (sext          ) [ 0000000000000]
+lab_10_cast_i_cast_cast  (select        ) [ 0000000000000]
+empty_69                 (or            ) [ 0000000000000]
+lab_5                    (select        ) [ 0000000100000]
+call_ln48                (call          ) [ 0000000000000]
+specinterface_ln0        (specinterface ) [ 0000000000000]
+specinterface_ln0        (specinterface ) [ 0000000000000]
+empty_71                 (writeresp     ) [ 0000000000000]
+ret_ln86                 (ret           ) [ 0000000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="f3_i">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="f3_i"/><MemPortTyVec>1 3 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="res">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="res"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="res2">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="res2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="p_read">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_read"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="p_read1">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_read1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1001" name="const_10">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1001" name="const_12">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="pool_stage8_Pipeline_PL"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i8"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i9"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_fifo.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_BitConcatenate.i13.i8.i5"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_PartSelect.i29.i32.i32.i32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_WriteReq.m_axi.p1i64"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="pool_stage8_Pipeline_WR"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_WriteResp.m_axi.p1i64"/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ap_fifo_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1001" name="const_62">
+<pin_list>
+<pin id="63" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ScalarProp_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="64" class="1001" name="const_64">
+<pin_list>
+<pin id="65" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="66" class="1001" name="const_66">
+<pin_list>
+<pin id="67" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_9"/></StgValue>
+</bind>
+</comp>
+
+<comp id="68" class="1001" name="const_68">
+<pin_list>
+<pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_6"/></StgValue>
+</bind>
+</comp>
+
+<comp id="70" class="1001" name="const_70">
+<pin_list>
+<pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="72" class="1001" name="const_72">
+<pin_list>
+<pin id="73" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="74" class="1001" name="const_74">
+<pin_list>
+<pin id="75" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_8"/></StgValue>
+</bind>
+</comp>
+
+<comp id="76" class="1001" name="const_76">
+<pin_list>
+<pin id="77" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="78" class="1004" name="conv4_i_549_i_loc_fu_78">
+<pin_list>
+<pin id="79" dir="0" index="0" bw="1" slack="0"/>
+<pin id="80" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_549_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="82" class="1004" name="conv4_i_451_i_loc_fu_82">
+<pin_list>
+<pin id="83" dir="0" index="0" bw="1" slack="0"/>
+<pin id="84" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_451_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="86" class="1004" name="conv4_i_353_i_loc_fu_86">
+<pin_list>
+<pin id="87" dir="0" index="0" bw="1" slack="0"/>
+<pin id="88" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_353_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="90" class="1004" name="conv4_i_255_i_loc_fu_90">
+<pin_list>
+<pin id="91" dir="0" index="0" bw="1" slack="0"/>
+<pin id="92" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_255_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="94" class="1004" name="conv4_i_13257_i_loc_fu_94">
+<pin_list>
+<pin id="95" dir="0" index="0" bw="1" slack="0"/>
+<pin id="96" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_13257_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="98" class="1004" name="best_1_loc_fu_98">
+<pin_list>
+<pin id="99" dir="0" index="0" bw="1" slack="0"/>
+<pin id="100" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="best_1_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="102" class="1004" name="conv4_i_1_561_i_loc_fu_102">
+<pin_list>
+<pin id="103" dir="0" index="0" bw="1" slack="0"/>
+<pin id="104" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_1_561_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="106" class="1004" name="conv4_i_1_463_i_loc_fu_106">
+<pin_list>
+<pin id="107" dir="0" index="0" bw="1" slack="0"/>
+<pin id="108" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_1_463_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="110" class="1004" name="conv4_i_1_365_i_loc_fu_110">
+<pin_list>
+<pin id="111" dir="0" index="0" bw="1" slack="0"/>
+<pin id="112" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_1_365_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="114" class="1004" name="conv4_i_1_267_i_loc_fu_114">
+<pin_list>
+<pin id="115" dir="0" index="0" bw="1" slack="0"/>
+<pin id="116" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_1_267_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="118" class="1004" name="conv4_i_1_169_i_loc_fu_118">
+<pin_list>
+<pin id="119" dir="0" index="0" bw="1" slack="0"/>
+<pin id="120" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="conv4_i_1_169_i_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="122" class="1004" name="best_11_loc_fu_122">
+<pin_list>
+<pin id="123" dir="0" index="0" bw="1" slack="0"/>
+<pin id="124" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="best_11_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="126" class="1004" name="p_read_1_read_fu_126">
+<pin_list>
+<pin id="127" dir="0" index="0" bw="8" slack="0"/>
+<pin id="128" dir="0" index="1" bw="8" slack="0"/>
+<pin id="129" dir="1" index="2" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="p_read_1/4 "/>
+</bind>
+</comp>
+
+<comp id="132" class="1004" name="p_read_2_read_fu_132">
+<pin_list>
+<pin id="133" dir="0" index="0" bw="9" slack="0"/>
+<pin id="134" dir="0" index="1" bw="9" slack="0"/>
+<pin id="135" dir="1" index="2" bw="9" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="p_read_2/4 "/>
+</bind>
+</comp>
+
+<comp id="138" class="1004" name="res_1_read_fu_138">
+<pin_list>
+<pin id="139" dir="0" index="0" bw="32" slack="0"/>
+<pin id="140" dir="0" index="1" bw="32" slack="0"/>
+<pin id="141" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="res_1/4 "/>
+</bind>
+</comp>
+
+<comp id="144" class="1004" name="grp_writeresp_fu_144">
+<pin_list>
+<pin id="145" dir="0" index="0" bw="1" slack="0"/>
+<pin id="146" dir="0" index="1" bw="64" slack="0"/>
+<pin id="147" dir="0" index="2" bw="4" slack="0"/>
+<pin id="148" dir="1" index="3" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="writereq(1155) writeresp(1158) " fcode="writeresp"/>
+<opset="empty_70/5 empty_71/8 "/>
+</bind>
+</comp>
+
+<comp id="152" class="1004" name="grp_pool_stage8_Pipeline_PL_fu_152">
+<pin_list>
+<pin id="153" dir="0" index="0" bw="0" slack="0"/>
+<pin id="154" dir="0" index="1" bw="128" slack="0"/>
+<pin id="155" dir="0" index="2" bw="16" slack="0"/>
+<pin id="156" dir="0" index="3" bw="16" slack="0"/>
+<pin id="157" dir="0" index="4" bw="16" slack="0"/>
+<pin id="158" dir="0" index="5" bw="16" slack="0"/>
+<pin id="159" dir="0" index="6" bw="16" slack="0"/>
+<pin id="160" dir="0" index="7" bw="16" slack="0"/>
+<pin id="161" dir="0" index="8" bw="16" slack="0"/>
+<pin id="162" dir="0" index="9" bw="16" slack="0"/>
+<pin id="163" dir="0" index="10" bw="16" slack="0"/>
+<pin id="164" dir="0" index="11" bw="16" slack="0"/>
+<pin id="165" dir="0" index="12" bw="16" slack="0"/>
+<pin id="166" dir="0" index="13" bw="16" slack="0"/>
+<pin id="167" dir="1" index="14" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/1 "/>
+</bind>
+</comp>
+
+<comp id="170" class="1004" name="grp_pool_stage8_Pipeline_WR_fu_170">
+<pin_list>
+<pin id="171" dir="0" index="0" bw="0" slack="0"/>
+<pin id="172" dir="0" index="1" bw="64" slack="0"/>
+<pin id="173" dir="0" index="2" bw="29" slack="2"/>
+<pin id="174" dir="0" index="3" bw="16" slack="2147483647"/>
+<pin id="175" dir="0" index="4" bw="16" slack="2147483647"/>
+<pin id="176" dir="0" index="5" bw="16" slack="2147483647"/>
+<pin id="177" dir="0" index="6" bw="16" slack="2147483647"/>
+<pin id="178" dir="0" index="7" bw="16" slack="2147483647"/>
+<pin id="179" dir="0" index="8" bw="16" slack="2147483647"/>
+<pin id="180" dir="0" index="9" bw="4" slack="0"/>
+<pin id="181" dir="0" index="10" bw="16" slack="2147483647"/>
+<pin id="182" dir="0" index="11" bw="16" slack="2147483647"/>
+<pin id="183" dir="0" index="12" bw="16" slack="2147483647"/>
+<pin id="184" dir="0" index="13" bw="4" slack="0"/>
+<pin id="185" dir="0" index="14" bw="16" slack="2147483647"/>
+<pin id="186" dir="0" index="15" bw="16" slack="2147483647"/>
+<pin id="187" dir="0" index="16" bw="16" slack="2147483647"/>
+<pin id="188" dir="1" index="17" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln48/6 "/>
+</bind>
+</comp>
+
+<comp id="191" class="1004" name="best_11_loc_load_load_fu_191">
+<pin_list>
+<pin id="192" dir="0" index="0" bw="16" slack="2"/>
+<pin id="193" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="best_11_loc_load/3 "/>
+</bind>
+</comp>
+
+<comp id="194" class="1004" name="conv4_i_1_169_i_loc_load_load_fu_194">
+<pin_list>
+<pin id="195" dir="0" index="0" bw="16" slack="2"/>
+<pin id="196" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_1_169_i_loc_load/3 "/>
+</bind>
+</comp>
+
+<comp id="197" class="1004" name="best_1_loc_load_load_fu_197">
+<pin_list>
+<pin id="198" dir="0" index="0" bw="16" slack="2"/>
+<pin id="199" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="best_1_loc_load/3 "/>
+</bind>
+</comp>
+
+<comp id="200" class="1004" name="conv4_i_13257_i_loc_load_load_fu_200">
+<pin_list>
+<pin id="201" dir="0" index="0" bw="16" slack="2"/>
+<pin id="202" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_13257_i_loc_load/3 "/>
+</bind>
+</comp>
+
+<comp id="203" class="1004" name="cmp_i_119_i_fu_203">
+<pin_list>
+<pin id="204" dir="0" index="0" bw="16" slack="0"/>
+<pin id="205" dir="0" index="1" bw="16" slack="0"/>
+<pin id="206" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_119_i/3 "/>
+</bind>
+</comp>
+
+<comp id="209" class="1004" name="best_3_fu_209">
+<pin_list>
+<pin id="210" dir="0" index="0" bw="1" slack="0"/>
+<pin id="211" dir="0" index="1" bw="16" slack="0"/>
+<pin id="212" dir="0" index="2" bw="16" slack="0"/>
+<pin id="213" dir="1" index="3" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_3/3 "/>
+</bind>
+</comp>
+
+<comp id="217" class="1004" name="cmp_i_1_1_i_fu_217">
+<pin_list>
+<pin id="218" dir="0" index="0" bw="16" slack="0"/>
+<pin id="219" dir="0" index="1" bw="16" slack="0"/>
+<pin id="220" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_1_i/3 "/>
+</bind>
+</comp>
+
+<comp id="223" class="1004" name="best_13_fu_223">
+<pin_list>
+<pin id="224" dir="0" index="0" bw="1" slack="0"/>
+<pin id="225" dir="0" index="1" bw="16" slack="0"/>
+<pin id="226" dir="0" index="2" bw="16" slack="0"/>
+<pin id="227" dir="1" index="3" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_13/3 "/>
+</bind>
+</comp>
+
+<comp id="231" class="1004" name="p_fu_231">
+<pin_list>
+<pin id="232" dir="0" index="0" bw="9" slack="0"/>
+<pin id="233" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="trunc(33) " fcode="trunc"/>
+<opset="p/4 "/>
+</bind>
+</comp>
+
+<comp id="235" class="1004" name="conv4_i_1_267_i_loc_load_load_fu_235">
+<pin_list>
+<pin id="236" dir="0" index="0" bw="16" slack="3"/>
+<pin id="237" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_1_267_i_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="238" class="1004" name="conv4_i_1_365_i_loc_load_load_fu_238">
+<pin_list>
+<pin id="239" dir="0" index="0" bw="16" slack="3"/>
+<pin id="240" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_1_365_i_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="241" class="1004" name="conv4_i_255_i_loc_load_load_fu_241">
+<pin_list>
+<pin id="242" dir="0" index="0" bw="16" slack="3"/>
+<pin id="243" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_255_i_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="244" class="1004" name="conv4_i_353_i_loc_load_load_fu_244">
+<pin_list>
+<pin id="245" dir="0" index="0" bw="16" slack="3"/>
+<pin id="246" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_353_i_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="247" class="1004" name="and_ln24_fu_247">
+<pin_list>
+<pin id="248" dir="0" index="0" bw="8" slack="0"/>
+<pin id="249" dir="0" index="1" bw="8" slack="0"/>
+<pin id="250" dir="1" index="2" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="and(23) " fcode="and"/>
+<opset="and_ln24/4 "/>
+</bind>
+</comp>
+
+<comp id="253" class="1004" name="cmp_i_2_i_fu_253">
+<pin_list>
+<pin id="254" dir="0" index="0" bw="16" slack="1"/>
+<pin id="255" dir="0" index="1" bw="16" slack="0"/>
+<pin id="256" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_2_i/4 "/>
+</bind>
+</comp>
+
+<comp id="258" class="1004" name="best_5_fu_258">
+<pin_list>
+<pin id="259" dir="0" index="0" bw="1" slack="0"/>
+<pin id="260" dir="0" index="1" bw="16" slack="0"/>
+<pin id="261" dir="0" index="2" bw="16" slack="1"/>
+<pin id="262" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_5/4 "/>
+</bind>
+</comp>
+
+<comp id="265" class="1004" name="cmp_i_3_i_fu_265">
+<pin_list>
+<pin id="266" dir="0" index="0" bw="16" slack="0"/>
+<pin id="267" dir="0" index="1" bw="16" slack="0"/>
+<pin id="268" dir="1" index="2" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_3_i/4 "/>
+</bind>
+</comp>
+
+<comp id="271" class="1004" name="cmp_i_1_2_i_fu_271">
+<pin_list>
+<pin id="272" dir="0" index="0" bw="16" slack="1"/>
+<pin id="273" dir="0" index="1" bw="16" slack="0"/>
+<pin id="274" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_2_i/4 "/>
+</bind>
+</comp>
+
+<comp id="276" class="1004" name="best_15_fu_276">
+<pin_list>
+<pin id="277" dir="0" index="0" bw="1" slack="0"/>
+<pin id="278" dir="0" index="1" bw="16" slack="0"/>
+<pin id="279" dir="0" index="2" bw="16" slack="1"/>
+<pin id="280" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_15/4 "/>
+</bind>
+</comp>
+
+<comp id="283" class="1004" name="cmp_i_1_3_i_fu_283">
+<pin_list>
+<pin id="284" dir="0" index="0" bw="16" slack="0"/>
+<pin id="285" dir="0" index="1" bw="16" slack="0"/>
+<pin id="286" dir="1" index="2" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_3_i/4 "/>
+</bind>
+</comp>
+
+<comp id="289" class="1004" name="shl_ln_fu_289">
+<pin_list>
+<pin id="290" dir="0" index="0" bw="13" slack="0"/>
+<pin id="291" dir="0" index="1" bw="8" slack="0"/>
+<pin id="292" dir="0" index="2" bw="1" slack="0"/>
+<pin id="293" dir="1" index="3" bw="13" slack="0"/>
+</pin_list>
+<bind>
+<opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
+<opset="shl_ln/4 "/>
+</bind>
+</comp>
+
+<comp id="297" class="1004" name="zext_ln48_fu_297">
+<pin_list>
+<pin id="298" dir="0" index="0" bw="13" slack="0"/>
+<pin id="299" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln48/4 "/>
+</bind>
+</comp>
+
+<comp id="301" class="1004" name="add_ln48_fu_301">
+<pin_list>
+<pin id="302" dir="0" index="0" bw="32" slack="0"/>
+<pin id="303" dir="0" index="1" bw="13" slack="0"/>
+<pin id="304" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="add(8) " fcode="add"/>
+<opset="add_ln48/4 "/>
+</bind>
+</comp>
+
+<comp id="307" class="1004" name="trunc_ln_fu_307">
+<pin_list>
+<pin id="308" dir="0" index="0" bw="29" slack="0"/>
+<pin id="309" dir="0" index="1" bw="32" slack="0"/>
+<pin id="310" dir="0" index="2" bw="3" slack="0"/>
+<pin id="311" dir="0" index="3" bw="6" slack="0"/>
+<pin id="312" dir="1" index="4" bw="29" slack="1"/>
+</pin_list>
+<bind>
+<opcode="partselect(1002) " fcode="partselect"/>
+<opset="trunc_ln/4 "/>
+</bind>
+</comp>
+
+<comp id="317" class="1004" name="conv4_i_1_463_i_loc_load_load_fu_317">
+<pin_list>
+<pin id="318" dir="0" index="0" bw="16" slack="4"/>
+<pin id="319" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_1_463_i_loc_load/5 "/>
+</bind>
+</comp>
+
+<comp id="320" class="1004" name="conv4_i_1_561_i_loc_load_load_fu_320">
+<pin_list>
+<pin id="321" dir="0" index="0" bw="16" slack="4"/>
+<pin id="322" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_1_561_i_loc_load/5 "/>
+</bind>
+</comp>
+
+<comp id="323" class="1004" name="conv4_i_451_i_loc_load_load_fu_323">
+<pin_list>
+<pin id="324" dir="0" index="0" bw="16" slack="4"/>
+<pin id="325" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_451_i_loc_load/5 "/>
+</bind>
+</comp>
+
+<comp id="326" class="1004" name="conv4_i_549_i_loc_load_load_fu_326">
+<pin_list>
+<pin id="327" dir="0" index="0" bw="16" slack="4"/>
+<pin id="328" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="conv4_i_549_i_loc_load/5 "/>
+</bind>
+</comp>
+
+<comp id="329" class="1004" name="cmp_i_i_fu_329">
+<pin_list>
+<pin id="330" dir="0" index="0" bw="16" slack="2147483647"/>
+<pin id="331" dir="0" index="1" bw="1" slack="0"/>
+<pin id="332" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_i/5 "/>
+</bind>
+</comp>
+
+<comp id="334" class="1004" name="cmp_i_119_cast_i_fu_334">
+<pin_list>
+<pin id="335" dir="0" index="0" bw="1" slack="2"/>
+<pin id="336" dir="1" index="1" bw="2" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="cmp_i_119_cast_i/5 "/>
+</bind>
+</comp>
+
+<comp id="337" class="1004" name="empty_fu_337">
+<pin_list>
+<pin id="338" dir="0" index="0" bw="1" slack="2"/>
+<pin id="339" dir="0" index="1" bw="1" slack="0"/>
+<pin id="340" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty/5 "/>
+</bind>
+</comp>
+
+<comp id="342" class="1004" name="lab_fu_342">
+<pin_list>
+<pin id="343" dir="0" index="0" bw="1" slack="0"/>
+<pin id="344" dir="0" index="1" bw="1" slack="0"/>
+<pin id="345" dir="0" index="2" bw="1" slack="0"/>
+<pin id="346" dir="1" index="3" bw="2" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab/5 "/>
+</bind>
+</comp>
+
+<comp id="350" class="1004" name="lab_1_cast_i_fu_350">
+<pin_list>
+<pin id="351" dir="0" index="0" bw="2" slack="0"/>
+<pin id="352" dir="1" index="1" bw="3" slack="0"/>
+</pin_list>
+<bind>
+<opcode="sext(35) " fcode="sext"/>
+<opset="lab_1_cast_i/5 "/>
+</bind>
+</comp>
+
+<comp id="354" class="1004" name="best_7_fu_354">
+<pin_list>
+<pin id="355" dir="0" index="0" bw="1" slack="1"/>
+<pin id="356" dir="0" index="1" bw="16" slack="2147483647"/>
+<pin id="357" dir="0" index="2" bw="16" slack="1"/>
+<pin id="358" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_7/5 "/>
+</bind>
+</comp>
+
+<comp id="359" class="1004" name="lab_2_cast_i_cast_cast_fu_359">
+<pin_list>
+<pin id="360" dir="0" index="0" bw="1" slack="1"/>
+<pin id="361" dir="0" index="1" bw="3" slack="0"/>
+<pin id="362" dir="0" index="2" bw="3" slack="0"/>
+<pin id="363" dir="1" index="3" bw="3" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_2_cast_i_cast_cast/5 "/>
+</bind>
+</comp>
+
+<comp id="366" class="1004" name="empty_65_fu_366">
+<pin_list>
+<pin id="367" dir="0" index="0" bw="1" slack="1"/>
+<pin id="368" dir="0" index="1" bw="1" slack="1"/>
+<pin id="369" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty_65/5 "/>
+</bind>
+</comp>
+
+<comp id="370" class="1004" name="lab_1_fu_370">
+<pin_list>
+<pin id="371" dir="0" index="0" bw="1" slack="0"/>
+<pin id="372" dir="0" index="1" bw="3" slack="0"/>
+<pin id="373" dir="0" index="2" bw="2" slack="0"/>
+<pin id="374" dir="1" index="3" bw="3" slack="1"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_1/5 "/>
+</bind>
+</comp>
+
+<comp id="378" class="1004" name="cmp_i_4_i_fu_378">
+<pin_list>
+<pin id="379" dir="0" index="0" bw="16" slack="0"/>
+<pin id="380" dir="0" index="1" bw="16" slack="0"/>
+<pin id="381" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_4_i/5 "/>
+</bind>
+</comp>
+
+<comp id="384" class="1004" name="best_9_fu_384">
+<pin_list>
+<pin id="385" dir="0" index="0" bw="1" slack="0"/>
+<pin id="386" dir="0" index="1" bw="16" slack="0"/>
+<pin id="387" dir="0" index="2" bw="16" slack="0"/>
+<pin id="388" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_9/5 "/>
+</bind>
+</comp>
+
+<comp id="392" class="1004" name="cmp_i_5_i_fu_392">
+<pin_list>
+<pin id="393" dir="0" index="0" bw="16" slack="0"/>
+<pin id="394" dir="0" index="1" bw="16" slack="0"/>
+<pin id="395" dir="1" index="2" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_5_i/5 "/>
+</bind>
+</comp>
+
+<comp id="398" class="1004" name="cmp_i_1_i_fu_398">
+<pin_list>
+<pin id="399" dir="0" index="0" bw="16" slack="2147483647"/>
+<pin id="400" dir="0" index="1" bw="1" slack="0"/>
+<pin id="401" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_i/5 "/>
+</bind>
+</comp>
+
+<comp id="403" class="1004" name="cmp_i_1_1_cast_i_fu_403">
+<pin_list>
+<pin id="404" dir="0" index="0" bw="1" slack="2"/>
+<pin id="405" dir="1" index="1" bw="2" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="cmp_i_1_1_cast_i/5 "/>
+</bind>
+</comp>
+
+<comp id="406" class="1004" name="empty_67_fu_406">
+<pin_list>
+<pin id="407" dir="0" index="0" bw="1" slack="2"/>
+<pin id="408" dir="0" index="1" bw="1" slack="0"/>
+<pin id="409" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty_67/5 "/>
+</bind>
+</comp>
+
+<comp id="411" class="1004" name="lab_3_fu_411">
+<pin_list>
+<pin id="412" dir="0" index="0" bw="1" slack="0"/>
+<pin id="413" dir="0" index="1" bw="1" slack="0"/>
+<pin id="414" dir="0" index="2" bw="1" slack="0"/>
+<pin id="415" dir="1" index="3" bw="2" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_3/5 "/>
+</bind>
+</comp>
+
+<comp id="419" class="1004" name="lab_7_cast_i_fu_419">
+<pin_list>
+<pin id="420" dir="0" index="0" bw="2" slack="0"/>
+<pin id="421" dir="1" index="1" bw="3" slack="0"/>
+</pin_list>
+<bind>
+<opcode="sext(35) " fcode="sext"/>
+<opset="lab_7_cast_i/5 "/>
+</bind>
+</comp>
+
+<comp id="423" class="1004" name="best_17_fu_423">
+<pin_list>
+<pin id="424" dir="0" index="0" bw="1" slack="1"/>
+<pin id="425" dir="0" index="1" bw="16" slack="2147483647"/>
+<pin id="426" dir="0" index="2" bw="16" slack="1"/>
+<pin id="427" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_17/5 "/>
+</bind>
+</comp>
+
+<comp id="428" class="1004" name="lab_8_cast_i_cast_cast_fu_428">
+<pin_list>
+<pin id="429" dir="0" index="0" bw="1" slack="1"/>
+<pin id="430" dir="0" index="1" bw="3" slack="0"/>
+<pin id="431" dir="0" index="2" bw="3" slack="0"/>
+<pin id="432" dir="1" index="3" bw="3" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_8_cast_i_cast_cast/5 "/>
+</bind>
+</comp>
+
+<comp id="435" class="1004" name="empty_68_fu_435">
+<pin_list>
+<pin id="436" dir="0" index="0" bw="1" slack="1"/>
+<pin id="437" dir="0" index="1" bw="1" slack="1"/>
+<pin id="438" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty_68/5 "/>
+</bind>
+</comp>
+
+<comp id="439" class="1004" name="lab_4_fu_439">
+<pin_list>
+<pin id="440" dir="0" index="0" bw="1" slack="0"/>
+<pin id="441" dir="0" index="1" bw="3" slack="0"/>
+<pin id="442" dir="0" index="2" bw="2" slack="0"/>
+<pin id="443" dir="1" index="3" bw="3" slack="1"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_4/5 "/>
+</bind>
+</comp>
+
+<comp id="447" class="1004" name="cmp_i_1_4_i_fu_447">
+<pin_list>
+<pin id="448" dir="0" index="0" bw="16" slack="0"/>
+<pin id="449" dir="0" index="1" bw="16" slack="0"/>
+<pin id="450" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_4_i/5 "/>
+</bind>
+</comp>
+
+<comp id="453" class="1004" name="best_19_fu_453">
+<pin_list>
+<pin id="454" dir="0" index="0" bw="1" slack="0"/>
+<pin id="455" dir="0" index="1" bw="16" slack="0"/>
+<pin id="456" dir="0" index="2" bw="16" slack="0"/>
+<pin id="457" dir="1" index="3" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="best_19/5 "/>
+</bind>
+</comp>
+
+<comp id="461" class="1004" name="cmp_i_1_5_i_fu_461">
+<pin_list>
+<pin id="462" dir="0" index="0" bw="16" slack="0"/>
+<pin id="463" dir="0" index="1" bw="16" slack="0"/>
+<pin id="464" dir="1" index="2" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="icmp(45) " fcode="icmp"/>
+<opset="cmp_i_1_5_i/5 "/>
+</bind>
+</comp>
+
+<comp id="467" class="1004" name="sext_ln48_fu_467">
+<pin_list>
+<pin id="468" dir="0" index="0" bw="29" slack="1"/>
+<pin id="469" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="sext(35) " fcode="sext"/>
+<opset="sext_ln48/5 "/>
+</bind>
+</comp>
+
+<comp id="470" class="1004" name="res_addr_fu_470">
+<pin_list>
+<pin id="471" dir="0" index="0" bw="64" slack="0"/>
+<pin id="472" dir="0" index="1" bw="29" slack="0"/>
+<pin id="473" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="getelementptr(29) " fcode="getelementptr"/>
+<opset="res_addr/5 "/>
+</bind>
+</comp>
+
+<comp id="477" class="1004" name="lab_3_cast_i_fu_477">
+<pin_list>
+<pin id="478" dir="0" index="0" bw="3" slack="1"/>
+<pin id="479" dir="1" index="1" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="sext(35) " fcode="sext"/>
+<opset="lab_3_cast_i/6 "/>
+</bind>
+</comp>
+
+<comp id="480" class="1004" name="lab_4_cast_i_cast_cast_fu_480">
+<pin_list>
+<pin id="481" dir="0" index="0" bw="1" slack="1"/>
+<pin id="482" dir="0" index="1" bw="4" slack="0"/>
+<pin id="483" dir="0" index="2" bw="4" slack="0"/>
+<pin id="484" dir="1" index="3" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_4_cast_i_cast_cast/6 "/>
+</bind>
+</comp>
+
+<comp id="487" class="1004" name="empty_66_fu_487">
+<pin_list>
+<pin id="488" dir="0" index="0" bw="1" slack="1"/>
+<pin id="489" dir="0" index="1" bw="1" slack="1"/>
+<pin id="490" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty_66/6 "/>
+</bind>
+</comp>
+
+<comp id="491" class="1004" name="lab_2_fu_491">
+<pin_list>
+<pin id="492" dir="0" index="0" bw="1" slack="0"/>
+<pin id="493" dir="0" index="1" bw="4" slack="0"/>
+<pin id="494" dir="0" index="2" bw="3" slack="0"/>
+<pin id="495" dir="1" index="3" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_2/6 "/>
+</bind>
+</comp>
+
+<comp id="500" class="1004" name="lab_9_cast_i_fu_500">
+<pin_list>
+<pin id="501" dir="0" index="0" bw="3" slack="1"/>
+<pin id="502" dir="1" index="1" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="sext(35) " fcode="sext"/>
+<opset="lab_9_cast_i/6 "/>
+</bind>
+</comp>
+
+<comp id="503" class="1004" name="lab_10_cast_i_cast_cast_fu_503">
+<pin_list>
+<pin id="504" dir="0" index="0" bw="1" slack="1"/>
+<pin id="505" dir="0" index="1" bw="4" slack="0"/>
+<pin id="506" dir="0" index="2" bw="4" slack="0"/>
+<pin id="507" dir="1" index="3" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_10_cast_i_cast_cast/6 "/>
+</bind>
+</comp>
+
+<comp id="510" class="1004" name="empty_69_fu_510">
+<pin_list>
+<pin id="511" dir="0" index="0" bw="1" slack="1"/>
+<pin id="512" dir="0" index="1" bw="1" slack="1"/>
+<pin id="513" dir="1" index="2" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<opcode="or(24) " fcode="or"/>
+<opset="empty_69/6 "/>
+</bind>
+</comp>
+
+<comp id="514" class="1004" name="lab_5_fu_514">
+<pin_list>
+<pin id="515" dir="0" index="0" bw="1" slack="0"/>
+<pin id="516" dir="0" index="1" bw="4" slack="0"/>
+<pin id="517" dir="0" index="2" bw="3" slack="0"/>
+<pin id="518" dir="1" index="3" bw="4" slack="0"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="lab_5/6 "/>
+</bind>
+</comp>
+
+<comp id="523" class="1005" name="conv4_i_549_i_loc_reg_523">
+<pin_list>
+<pin id="524" dir="0" index="0" bw="16" slack="0"/>
+<pin id="525" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_549_i_loc "/>
+</bind>
+</comp>
+
+<comp id="529" class="1005" name="conv4_i_451_i_loc_reg_529">
+<pin_list>
+<pin id="530" dir="0" index="0" bw="16" slack="0"/>
+<pin id="531" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_451_i_loc "/>
+</bind>
+</comp>
+
+<comp id="535" class="1005" name="conv4_i_353_i_loc_reg_535">
+<pin_list>
+<pin id="536" dir="0" index="0" bw="16" slack="0"/>
+<pin id="537" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_353_i_loc "/>
+</bind>
+</comp>
+
+<comp id="541" class="1005" name="conv4_i_255_i_loc_reg_541">
+<pin_list>
+<pin id="542" dir="0" index="0" bw="16" slack="0"/>
+<pin id="543" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_255_i_loc "/>
+</bind>
+</comp>
+
+<comp id="547" class="1005" name="conv4_i_13257_i_loc_reg_547">
+<pin_list>
+<pin id="548" dir="0" index="0" bw="16" slack="0"/>
+<pin id="549" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_13257_i_loc "/>
+</bind>
+</comp>
+
+<comp id="553" class="1005" name="best_1_loc_reg_553">
+<pin_list>
+<pin id="554" dir="0" index="0" bw="16" slack="0"/>
+<pin id="555" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="best_1_loc "/>
+</bind>
+</comp>
+
+<comp id="559" class="1005" name="conv4_i_1_561_i_loc_reg_559">
+<pin_list>
+<pin id="560" dir="0" index="0" bw="16" slack="0"/>
+<pin id="561" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_1_561_i_loc "/>
+</bind>
+</comp>
+
+<comp id="565" class="1005" name="conv4_i_1_463_i_loc_reg_565">
+<pin_list>
+<pin id="566" dir="0" index="0" bw="16" slack="0"/>
+<pin id="567" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_1_463_i_loc "/>
+</bind>
+</comp>
+
+<comp id="571" class="1005" name="conv4_i_1_365_i_loc_reg_571">
+<pin_list>
+<pin id="572" dir="0" index="0" bw="16" slack="0"/>
+<pin id="573" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_1_365_i_loc "/>
+</bind>
+</comp>
+
+<comp id="577" class="1005" name="conv4_i_1_267_i_loc_reg_577">
+<pin_list>
+<pin id="578" dir="0" index="0" bw="16" slack="0"/>
+<pin id="579" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_1_267_i_loc "/>
+</bind>
+</comp>
+
+<comp id="583" class="1005" name="conv4_i_1_169_i_loc_reg_583">
+<pin_list>
+<pin id="584" dir="0" index="0" bw="16" slack="0"/>
+<pin id="585" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="conv4_i_1_169_i_loc "/>
+</bind>
+</comp>
+
+<comp id="589" class="1005" name="best_11_loc_reg_589">
+<pin_list>
+<pin id="590" dir="0" index="0" bw="16" slack="0"/>
+<pin id="591" dir="1" index="1" bw="16" slack="0"/>
+</pin_list>
+<bind>
+<opset="best_11_loc "/>
+</bind>
+</comp>
+
+<comp id="607" class="1005" name="cmp_i_119_i_reg_607">
+<pin_list>
+<pin id="608" dir="0" index="0" bw="1" slack="2"/>
+<pin id="609" dir="1" index="1" bw="1" slack="2"/>
+</pin_list>
+<bind>
+<opset="cmp_i_119_i "/>
+</bind>
+</comp>
+
+<comp id="613" class="1005" name="best_3_reg_613">
+<pin_list>
+<pin id="614" dir="0" index="0" bw="16" slack="1"/>
+<pin id="615" dir="1" index="1" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opset="best_3 "/>
+</bind>
+</comp>
+
+<comp id="619" class="1005" name="cmp_i_1_1_i_reg_619">
+<pin_list>
+<pin id="620" dir="0" index="0" bw="1" slack="2"/>
+<pin id="621" dir="1" index="1" bw="1" slack="2"/>
+</pin_list>
+<bind>
+<opset="cmp_i_1_1_i "/>
+</bind>
+</comp>
+
+<comp id="625" class="1005" name="best_13_reg_625">
+<pin_list>
+<pin id="626" dir="0" index="0" bw="16" slack="1"/>
+<pin id="627" dir="1" index="1" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opset="best_13 "/>
+</bind>
+</comp>
+
+<comp id="643" class="1005" name="cmp_i_2_i_reg_643">
+<pin_list>
+<pin id="644" dir="0" index="0" bw="1" slack="1"/>
+<pin id="645" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_2_i "/>
+</bind>
+</comp>
+
+<comp id="648" class="1005" name="best_5_reg_648">
+<pin_list>
+<pin id="649" dir="0" index="0" bw="16" slack="1"/>
+<pin id="650" dir="1" index="1" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opset="best_5 "/>
+</bind>
+</comp>
+
+<comp id="653" class="1005" name="cmp_i_3_i_reg_653">
+<pin_list>
+<pin id="654" dir="0" index="0" bw="1" slack="1"/>
+<pin id="655" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_3_i "/>
+</bind>
+</comp>
+
+<comp id="660" class="1005" name="cmp_i_1_2_i_reg_660">
+<pin_list>
+<pin id="661" dir="0" index="0" bw="1" slack="1"/>
+<pin id="662" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_1_2_i "/>
+</bind>
+</comp>
+
+<comp id="665" class="1005" name="best_15_reg_665">
+<pin_list>
+<pin id="666" dir="0" index="0" bw="16" slack="1"/>
+<pin id="667" dir="1" index="1" bw="16" slack="1"/>
+</pin_list>
+<bind>
+<opset="best_15 "/>
+</bind>
+</comp>
+
+<comp id="670" class="1005" name="cmp_i_1_3_i_reg_670">
+<pin_list>
+<pin id="671" dir="0" index="0" bw="1" slack="1"/>
+<pin id="672" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_1_3_i "/>
+</bind>
+</comp>
+
+<comp id="677" class="1005" name="trunc_ln_reg_677">
+<pin_list>
+<pin id="678" dir="0" index="0" bw="29" slack="1"/>
+<pin id="679" dir="1" index="1" bw="29" slack="1"/>
+</pin_list>
+<bind>
+<opset="trunc_ln "/>
+</bind>
+</comp>
+
+<comp id="695" class="1005" name="lab_1_reg_695">
+<pin_list>
+<pin id="696" dir="0" index="0" bw="3" slack="1"/>
+<pin id="697" dir="1" index="1" bw="3" slack="1"/>
+</pin_list>
+<bind>
+<opset="lab_1 "/>
+</bind>
+</comp>
+
+<comp id="700" class="1005" name="cmp_i_4_i_reg_700">
+<pin_list>
+<pin id="701" dir="0" index="0" bw="1" slack="1"/>
+<pin id="702" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_4_i "/>
+</bind>
+</comp>
+
+<comp id="705" class="1005" name="cmp_i_5_i_reg_705">
+<pin_list>
+<pin id="706" dir="0" index="0" bw="1" slack="1"/>
+<pin id="707" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_5_i "/>
+</bind>
+</comp>
+
+<comp id="711" class="1005" name="lab_4_reg_711">
+<pin_list>
+<pin id="712" dir="0" index="0" bw="3" slack="1"/>
+<pin id="713" dir="1" index="1" bw="3" slack="1"/>
+</pin_list>
+<bind>
+<opset="lab_4 "/>
+</bind>
+</comp>
+
+<comp id="716" class="1005" name="cmp_i_1_4_i_reg_716">
+<pin_list>
+<pin id="717" dir="0" index="0" bw="1" slack="1"/>
+<pin id="718" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_1_4_i "/>
+</bind>
+</comp>
+
+<comp id="721" class="1005" name="cmp_i_1_5_i_reg_721">
+<pin_list>
+<pin id="722" dir="0" index="0" bw="1" slack="1"/>
+<pin id="723" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="cmp_i_1_5_i "/>
+</bind>
+</comp>
+
+<comp id="727" class="1005" name="res_addr_reg_727">
+<pin_list>
+<pin id="728" dir="0" index="0" bw="64" slack="3"/>
+<pin id="729" dir="1" index="1" bw="64" slack="3"/>
+</pin_list>
+<bind>
+<opset="res_addr "/>
+</bind>
+</comp>
+
+<comp id="732" class="1005" name="lab_2_reg_732">
+<pin_list>
+<pin id="733" dir="0" index="0" bw="4" slack="1"/>
+<pin id="734" dir="1" index="1" bw="4" slack="1"/>
+</pin_list>
+<bind>
+<opset="lab_2 "/>
+</bind>
+</comp>
+
+<comp id="737" class="1005" name="lab_5_reg_737">
+<pin_list>
+<pin id="738" dir="0" index="0" bw="4" slack="1"/>
+<pin id="739" dir="1" index="1" bw="4" slack="1"/>
+</pin_list>
+<bind>
+<opset="lab_5 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="81"><net_src comp="10" pin="0"/><net_sink comp="78" pin=0"/></net>
+
+<net id="85"><net_src comp="10" pin="0"/><net_sink comp="82" pin=0"/></net>
+
+<net id="89"><net_src comp="10" pin="0"/><net_sink comp="86" pin=0"/></net>
+
+<net id="93"><net_src comp="10" pin="0"/><net_sink comp="90" pin=0"/></net>
+
+<net id="97"><net_src comp="10" pin="0"/><net_sink comp="94" pin=0"/></net>
+
+<net id="101"><net_src comp="10" pin="0"/><net_sink comp="98" pin=0"/></net>
+
+<net id="105"><net_src comp="10" pin="0"/><net_sink comp="102" pin=0"/></net>
+
+<net id="109"><net_src comp="10" pin="0"/><net_sink comp="106" pin=0"/></net>
+
+<net id="113"><net_src comp="10" pin="0"/><net_sink comp="110" pin=0"/></net>
+
+<net id="117"><net_src comp="10" pin="0"/><net_sink comp="114" pin=0"/></net>
+
+<net id="121"><net_src comp="10" pin="0"/><net_sink comp="118" pin=0"/></net>
+
+<net id="125"><net_src comp="10" pin="0"/><net_sink comp="122" pin=0"/></net>
+
+<net id="130"><net_src comp="14" pin="0"/><net_sink comp="126" pin=0"/></net>
+
+<net id="131"><net_src comp="8" pin="0"/><net_sink comp="126" pin=1"/></net>
+
+<net id="136"><net_src comp="16" pin="0"/><net_sink comp="132" pin=0"/></net>
+
+<net id="137"><net_src comp="6" pin="0"/><net_sink comp="132" pin=1"/></net>
+
+<net id="142"><net_src comp="18" pin="0"/><net_sink comp="138" pin=0"/></net>
+
+<net id="143"><net_src comp="4" pin="0"/><net_sink comp="138" pin=1"/></net>
+
+<net id="149"><net_src comp="38" pin="0"/><net_sink comp="144" pin=0"/></net>
+
+<net id="150"><net_src comp="40" pin="0"/><net_sink comp="144" pin=2"/></net>
+
+<net id="151"><net_src comp="48" pin="0"/><net_sink comp="144" pin=0"/></net>
+
+<net id="168"><net_src comp="12" pin="0"/><net_sink comp="152" pin=0"/></net>
+
+<net id="169"><net_src comp="0" pin="0"/><net_sink comp="152" pin=1"/></net>
+
+<net id="189"><net_src comp="46" pin="0"/><net_sink comp="170" pin=0"/></net>
+
+<net id="190"><net_src comp="2" pin="0"/><net_sink comp="170" pin=1"/></net>
+
+<net id="207"><net_src comp="197" pin="1"/><net_sink comp="203" pin=0"/></net>
+
+<net id="208"><net_src comp="200" pin="1"/><net_sink comp="203" pin=1"/></net>
+
+<net id="214"><net_src comp="203" pin="2"/><net_sink comp="209" pin=0"/></net>
+
+<net id="215"><net_src comp="200" pin="1"/><net_sink comp="209" pin=1"/></net>
+
+<net id="216"><net_src comp="197" pin="1"/><net_sink comp="209" pin=2"/></net>
+
+<net id="221"><net_src comp="191" pin="1"/><net_sink comp="217" pin=0"/></net>
+
+<net id="222"><net_src comp="194" pin="1"/><net_sink comp="217" pin=1"/></net>
+
+<net id="228"><net_src comp="217" pin="2"/><net_sink comp="223" pin=0"/></net>
+
+<net id="229"><net_src comp="194" pin="1"/><net_sink comp="223" pin=1"/></net>
+
+<net id="230"><net_src comp="191" pin="1"/><net_sink comp="223" pin=2"/></net>
+
+<net id="234"><net_src comp="132" pin="2"/><net_sink comp="231" pin=0"/></net>
+
+<net id="251"><net_src comp="231" pin="1"/><net_sink comp="247" pin=0"/></net>
+
+<net id="252"><net_src comp="126" pin="2"/><net_sink comp="247" pin=1"/></net>
+
+<net id="257"><net_src comp="241" pin="1"/><net_sink comp="253" pin=1"/></net>
+
+<net id="263"><net_src comp="253" pin="2"/><net_sink comp="258" pin=0"/></net>
+
+<net id="264"><net_src comp="241" pin="1"/><net_sink comp="258" pin=1"/></net>
+
+<net id="269"><net_src comp="258" pin="3"/><net_sink comp="265" pin=0"/></net>
+
+<net id="270"><net_src comp="244" pin="1"/><net_sink comp="265" pin=1"/></net>
+
+<net id="275"><net_src comp="235" pin="1"/><net_sink comp="271" pin=1"/></net>
+
+<net id="281"><net_src comp="271" pin="2"/><net_sink comp="276" pin=0"/></net>
+
+<net id="282"><net_src comp="235" pin="1"/><net_sink comp="276" pin=1"/></net>
+
+<net id="287"><net_src comp="276" pin="3"/><net_sink comp="283" pin=0"/></net>
+
+<net id="288"><net_src comp="238" pin="1"/><net_sink comp="283" pin=1"/></net>
+
+<net id="294"><net_src comp="20" pin="0"/><net_sink comp="289" pin=0"/></net>
+
+<net id="295"><net_src comp="247" pin="2"/><net_sink comp="289" pin=1"/></net>
+
+<net id="296"><net_src comp="22" pin="0"/><net_sink comp="289" pin=2"/></net>
+
+<net id="300"><net_src comp="289" pin="3"/><net_sink comp="297" pin=0"/></net>
+
+<net id="305"><net_src comp="138" pin="2"/><net_sink comp="301" pin=0"/></net>
+
+<net id="306"><net_src comp="297" pin="1"/><net_sink comp="301" pin=1"/></net>
+
+<net id="313"><net_src comp="24" pin="0"/><net_sink comp="307" pin=0"/></net>
+
+<net id="314"><net_src comp="301" pin="2"/><net_sink comp="307" pin=1"/></net>
+
+<net id="315"><net_src comp="26" pin="0"/><net_sink comp="307" pin=2"/></net>
+
+<net id="316"><net_src comp="28" pin="0"/><net_sink comp="307" pin=3"/></net>
+
+<net id="333"><net_src comp="30" pin="0"/><net_sink comp="329" pin=1"/></net>
+
+<net id="341"><net_src comp="329" pin="2"/><net_sink comp="337" pin=1"/></net>
+
+<net id="347"><net_src comp="337" pin="2"/><net_sink comp="342" pin=0"/></net>
+
+<net id="348"><net_src comp="334" pin="1"/><net_sink comp="342" pin=1"/></net>
+
+<net id="349"><net_src comp="32" pin="0"/><net_sink comp="342" pin=2"/></net>
+
+<net id="353"><net_src comp="342" pin="3"/><net_sink comp="350" pin=0"/></net>
+
+<net id="364"><net_src comp="34" pin="0"/><net_sink comp="359" pin=1"/></net>
+
+<net id="365"><net_src comp="36" pin="0"/><net_sink comp="359" pin=2"/></net>
+
+<net id="375"><net_src comp="366" pin="2"/><net_sink comp="370" pin=0"/></net>
+
+<net id="376"><net_src comp="359" pin="3"/><net_sink comp="370" pin=1"/></net>
+
+<net id="377"><net_src comp="350" pin="1"/><net_sink comp="370" pin=2"/></net>
+
+<net id="382"><net_src comp="354" pin="3"/><net_sink comp="378" pin=0"/></net>
+
+<net id="383"><net_src comp="323" pin="1"/><net_sink comp="378" pin=1"/></net>
+
+<net id="389"><net_src comp="378" pin="2"/><net_sink comp="384" pin=0"/></net>
+
+<net id="390"><net_src comp="323" pin="1"/><net_sink comp="384" pin=1"/></net>
+
+<net id="391"><net_src comp="354" pin="3"/><net_sink comp="384" pin=2"/></net>
+
+<net id="396"><net_src comp="384" pin="3"/><net_sink comp="392" pin=0"/></net>
+
+<net id="397"><net_src comp="326" pin="1"/><net_sink comp="392" pin=1"/></net>
+
+<net id="402"><net_src comp="30" pin="0"/><net_sink comp="398" pin=1"/></net>
+
+<net id="410"><net_src comp="398" pin="2"/><net_sink comp="406" pin=1"/></net>
+
+<net id="416"><net_src comp="406" pin="2"/><net_sink comp="411" pin=0"/></net>
+
+<net id="417"><net_src comp="403" pin="1"/><net_sink comp="411" pin=1"/></net>
+
+<net id="418"><net_src comp="32" pin="0"/><net_sink comp="411" pin=2"/></net>
+
+<net id="422"><net_src comp="411" pin="3"/><net_sink comp="419" pin=0"/></net>
+
+<net id="433"><net_src comp="34" pin="0"/><net_sink comp="428" pin=1"/></net>
+
+<net id="434"><net_src comp="36" pin="0"/><net_sink comp="428" pin=2"/></net>
+
+<net id="444"><net_src comp="435" pin="2"/><net_sink comp="439" pin=0"/></net>
+
+<net id="445"><net_src comp="428" pin="3"/><net_sink comp="439" pin=1"/></net>
+
+<net id="446"><net_src comp="419" pin="1"/><net_sink comp="439" pin=2"/></net>
+
+<net id="451"><net_src comp="423" pin="3"/><net_sink comp="447" pin=0"/></net>
+
+<net id="452"><net_src comp="317" pin="1"/><net_sink comp="447" pin=1"/></net>
+
+<net id="458"><net_src comp="447" pin="2"/><net_sink comp="453" pin=0"/></net>
+
+<net id="459"><net_src comp="317" pin="1"/><net_sink comp="453" pin=1"/></net>
+
+<net id="460"><net_src comp="423" pin="3"/><net_sink comp="453" pin=2"/></net>
+
+<net id="465"><net_src comp="453" pin="3"/><net_sink comp="461" pin=0"/></net>
+
+<net id="466"><net_src comp="320" pin="1"/><net_sink comp="461" pin=1"/></net>
+
+<net id="474"><net_src comp="2" pin="0"/><net_sink comp="470" pin=0"/></net>
+
+<net id="475"><net_src comp="467" pin="1"/><net_sink comp="470" pin=1"/></net>
+
+<net id="476"><net_src comp="470" pin="2"/><net_sink comp="144" pin=1"/></net>
+
+<net id="485"><net_src comp="42" pin="0"/><net_sink comp="480" pin=1"/></net>
+
+<net id="486"><net_src comp="44" pin="0"/><net_sink comp="480" pin=2"/></net>
+
+<net id="496"><net_src comp="487" pin="2"/><net_sink comp="491" pin=0"/></net>
+
+<net id="497"><net_src comp="480" pin="3"/><net_sink comp="491" pin=1"/></net>
+
+<net id="498"><net_src comp="477" pin="1"/><net_sink comp="491" pin=2"/></net>
+
+<net id="499"><net_src comp="491" pin="3"/><net_sink comp="170" pin=9"/></net>
+
+<net id="508"><net_src comp="42" pin="0"/><net_sink comp="503" pin=1"/></net>
+
+<net id="509"><net_src comp="44" pin="0"/><net_sink comp="503" pin=2"/></net>
+
+<net id="519"><net_src comp="510" pin="2"/><net_sink comp="514" pin=0"/></net>
+
+<net id="520"><net_src comp="503" pin="3"/><net_sink comp="514" pin=1"/></net>
+
+<net id="521"><net_src comp="500" pin="1"/><net_sink comp="514" pin=2"/></net>
+
+<net id="522"><net_src comp="514" pin="3"/><net_sink comp="170" pin=13"/></net>
+
+<net id="526"><net_src comp="78" pin="1"/><net_sink comp="523" pin=0"/></net>
+
+<net id="527"><net_src comp="523" pin="1"/><net_sink comp="152" pin=13"/></net>
+
+<net id="528"><net_src comp="523" pin="1"/><net_sink comp="326" pin=0"/></net>
+
+<net id="532"><net_src comp="82" pin="1"/><net_sink comp="529" pin=0"/></net>
+
+<net id="533"><net_src comp="529" pin="1"/><net_sink comp="152" pin=12"/></net>
+
+<net id="534"><net_src comp="529" pin="1"/><net_sink comp="323" pin=0"/></net>
+
+<net id="538"><net_src comp="86" pin="1"/><net_sink comp="535" pin=0"/></net>
+
+<net id="539"><net_src comp="535" pin="1"/><net_sink comp="152" pin=11"/></net>
+
+<net id="540"><net_src comp="535" pin="1"/><net_sink comp="244" pin=0"/></net>
+
+<net id="544"><net_src comp="90" pin="1"/><net_sink comp="541" pin=0"/></net>
+
+<net id="545"><net_src comp="541" pin="1"/><net_sink comp="152" pin=10"/></net>
+
+<net id="546"><net_src comp="541" pin="1"/><net_sink comp="241" pin=0"/></net>
+
+<net id="550"><net_src comp="94" pin="1"/><net_sink comp="547" pin=0"/></net>
+
+<net id="551"><net_src comp="547" pin="1"/><net_sink comp="152" pin=9"/></net>
+
+<net id="552"><net_src comp="547" pin="1"/><net_sink comp="200" pin=0"/></net>
+
+<net id="556"><net_src comp="98" pin="1"/><net_sink comp="553" pin=0"/></net>
+
+<net id="557"><net_src comp="553" pin="1"/><net_sink comp="152" pin=8"/></net>
+
+<net id="558"><net_src comp="553" pin="1"/><net_sink comp="197" pin=0"/></net>
+
+<net id="562"><net_src comp="102" pin="1"/><net_sink comp="559" pin=0"/></net>
+
+<net id="563"><net_src comp="559" pin="1"/><net_sink comp="152" pin=7"/></net>
+
+<net id="564"><net_src comp="559" pin="1"/><net_sink comp="320" pin=0"/></net>
+
+<net id="568"><net_src comp="106" pin="1"/><net_sink comp="565" pin=0"/></net>
+
+<net id="569"><net_src comp="565" pin="1"/><net_sink comp="152" pin=6"/></net>
+
+<net id="570"><net_src comp="565" pin="1"/><net_sink comp="317" pin=0"/></net>
+
+<net id="574"><net_src comp="110" pin="1"/><net_sink comp="571" pin=0"/></net>
+
+<net id="575"><net_src comp="571" pin="1"/><net_sink comp="152" pin=5"/></net>
+
+<net id="576"><net_src comp="571" pin="1"/><net_sink comp="238" pin=0"/></net>
+
+<net id="580"><net_src comp="114" pin="1"/><net_sink comp="577" pin=0"/></net>
+
+<net id="581"><net_src comp="577" pin="1"/><net_sink comp="152" pin=4"/></net>
+
+<net id="582"><net_src comp="577" pin="1"/><net_sink comp="235" pin=0"/></net>
+
+<net id="586"><net_src comp="118" pin="1"/><net_sink comp="583" pin=0"/></net>
+
+<net id="587"><net_src comp="583" pin="1"/><net_sink comp="152" pin=3"/></net>
+
+<net id="588"><net_src comp="583" pin="1"/><net_sink comp="194" pin=0"/></net>
+
+<net id="592"><net_src comp="122" pin="1"/><net_sink comp="589" pin=0"/></net>
+
+<net id="593"><net_src comp="589" pin="1"/><net_sink comp="152" pin=2"/></net>
+
+<net id="594"><net_src comp="589" pin="1"/><net_sink comp="191" pin=0"/></net>
+
+<net id="610"><net_src comp="203" pin="2"/><net_sink comp="607" pin=0"/></net>
+
+<net id="611"><net_src comp="607" pin="1"/><net_sink comp="334" pin=0"/></net>
+
+<net id="612"><net_src comp="607" pin="1"/><net_sink comp="337" pin=0"/></net>
+
+<net id="616"><net_src comp="209" pin="3"/><net_sink comp="613" pin=0"/></net>
+
+<net id="617"><net_src comp="613" pin="1"/><net_sink comp="253" pin=0"/></net>
+
+<net id="618"><net_src comp="613" pin="1"/><net_sink comp="258" pin=2"/></net>
+
+<net id="622"><net_src comp="217" pin="2"/><net_sink comp="619" pin=0"/></net>
+
+<net id="623"><net_src comp="619" pin="1"/><net_sink comp="403" pin=0"/></net>
+
+<net id="624"><net_src comp="619" pin="1"/><net_sink comp="406" pin=0"/></net>
+
+<net id="628"><net_src comp="223" pin="3"/><net_sink comp="625" pin=0"/></net>
+
+<net id="629"><net_src comp="625" pin="1"/><net_sink comp="271" pin=0"/></net>
+
+<net id="630"><net_src comp="625" pin="1"/><net_sink comp="276" pin=2"/></net>
+
+<net id="646"><net_src comp="253" pin="2"/><net_sink comp="643" pin=0"/></net>
+
+<net id="647"><net_src comp="643" pin="1"/><net_sink comp="366" pin=1"/></net>
+
+<net id="651"><net_src comp="258" pin="3"/><net_sink comp="648" pin=0"/></net>
+
+<net id="652"><net_src comp="648" pin="1"/><net_sink comp="354" pin=2"/></net>
+
+<net id="656"><net_src comp="265" pin="2"/><net_sink comp="653" pin=0"/></net>
+
+<net id="657"><net_src comp="653" pin="1"/><net_sink comp="354" pin=0"/></net>
+
+<net id="658"><net_src comp="653" pin="1"/><net_sink comp="359" pin=0"/></net>
+
+<net id="659"><net_src comp="653" pin="1"/><net_sink comp="366" pin=0"/></net>
+
+<net id="663"><net_src comp="271" pin="2"/><net_sink comp="660" pin=0"/></net>
+
+<net id="664"><net_src comp="660" pin="1"/><net_sink comp="435" pin=1"/></net>
+
+<net id="668"><net_src comp="276" pin="3"/><net_sink comp="665" pin=0"/></net>
+
+<net id="669"><net_src comp="665" pin="1"/><net_sink comp="423" pin=2"/></net>
+
+<net id="673"><net_src comp="283" pin="2"/><net_sink comp="670" pin=0"/></net>
+
+<net id="674"><net_src comp="670" pin="1"/><net_sink comp="423" pin=0"/></net>
+
+<net id="675"><net_src comp="670" pin="1"/><net_sink comp="428" pin=0"/></net>
+
+<net id="676"><net_src comp="670" pin="1"/><net_sink comp="435" pin=0"/></net>
+
+<net id="680"><net_src comp="307" pin="4"/><net_sink comp="677" pin=0"/></net>
+
+<net id="681"><net_src comp="677" pin="1"/><net_sink comp="467" pin=0"/></net>
+
+<net id="682"><net_src comp="677" pin="1"/><net_sink comp="170" pin=2"/></net>
+
+<net id="698"><net_src comp="370" pin="3"/><net_sink comp="695" pin=0"/></net>
+
+<net id="699"><net_src comp="695" pin="1"/><net_sink comp="477" pin=0"/></net>
+
+<net id="703"><net_src comp="378" pin="2"/><net_sink comp="700" pin=0"/></net>
+
+<net id="704"><net_src comp="700" pin="1"/><net_sink comp="487" pin=1"/></net>
+
+<net id="708"><net_src comp="392" pin="2"/><net_sink comp="705" pin=0"/></net>
+
+<net id="709"><net_src comp="705" pin="1"/><net_sink comp="480" pin=0"/></net>
+
+<net id="710"><net_src comp="705" pin="1"/><net_sink comp="487" pin=0"/></net>
+
+<net id="714"><net_src comp="439" pin="3"/><net_sink comp="711" pin=0"/></net>
+
+<net id="715"><net_src comp="711" pin="1"/><net_sink comp="500" pin=0"/></net>
+
+<net id="719"><net_src comp="447" pin="2"/><net_sink comp="716" pin=0"/></net>
+
+<net id="720"><net_src comp="716" pin="1"/><net_sink comp="510" pin=1"/></net>
+
+<net id="724"><net_src comp="461" pin="2"/><net_sink comp="721" pin=0"/></net>
+
+<net id="725"><net_src comp="721" pin="1"/><net_sink comp="503" pin=0"/></net>
+
+<net id="726"><net_src comp="721" pin="1"/><net_sink comp="510" pin=0"/></net>
+
+<net id="730"><net_src comp="470" pin="2"/><net_sink comp="727" pin=0"/></net>
+
+<net id="731"><net_src comp="727" pin="1"/><net_sink comp="144" pin=1"/></net>
+
+<net id="735"><net_src comp="491" pin="3"/><net_sink comp="732" pin=0"/></net>
+
+<net id="736"><net_src comp="732" pin="1"/><net_sink comp="170" pin=9"/></net>
+
+<net id="740"><net_src comp="514" pin="3"/><net_sink comp="737" pin=0"/></net>
+
+<net id="741"><net_src comp="737" pin="1"/><net_sink comp="170" pin=13"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: res | {5 6 7 8 9 10 11 12 }
+ - Input state : 
+	Port: pool_stage8 : f3_i | {1 2 }
+	Port: pool_stage8 : res2 | {4 }
+	Port: pool_stage8 : p_read | {4 }
+	Port: pool_stage8 : p_read1 | {4 }
+  - Chain level:
+	State 1
+		call_ln0 : 1
+	State 2
+	State 3
+		cmp_i_119_i : 1
+		best_3 : 2
+		cmp_i_1_1_i : 1
+		best_13 : 2
+	State 4
+		and_ln24 : 1
+		cmp_i_2_i : 1
+		best_5 : 2
+		cmp_i_3_i : 3
+		cmp_i_1_2_i : 1
+		best_15 : 2
+		cmp_i_1_3_i : 3
+		shl_ln : 1
+		zext_ln48 : 2
+		add_ln48 : 3
+		trunc_ln : 4
+	State 5
+		empty : 1
+		lab : 1
+		lab_1_cast_i : 2
+		lab_1 : 3
+		cmp_i_4_i : 1
+		best_9 : 2
+		cmp_i_5_i : 3
+		empty_67 : 1
+		lab_3 : 1
+		lab_7_cast_i : 2
+		lab_4 : 3
+		cmp_i_1_4_i : 1
+		best_19 : 2
+		cmp_i_1_5_i : 3
+		res_addr : 1
+		empty_70 : 2
+	State 6
+		call_ln48 : 1
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|------------------------------------|---------|---------|---------|
+| Operation|           Functional Unit          |  Delay  |    FF   |   LUT   |
+|----------|------------------------------------|---------|---------|---------|
+|   call   | grp_pool_stage8_Pipeline_PL_fu_152 |  1.588  |   356   |   501   |
+|          | grp_pool_stage8_Pipeline_WR_fu_170 |    0    |    99   |   284   |
+|----------|------------------------------------|---------|---------|---------|
+|          |         cmp_i_119_i_fu_203         |    0    |    0    |    23   |
+|          |         cmp_i_1_1_i_fu_217         |    0    |    0    |    23   |
+|          |          cmp_i_2_i_fu_253          |    0    |    0    |    23   |
+|          |          cmp_i_3_i_fu_265          |    0    |    0    |    23   |
+|          |         cmp_i_1_2_i_fu_271         |    0    |    0    |    23   |
+|   icmp   |         cmp_i_1_3_i_fu_283         |    0    |    0    |    23   |
+|          |           cmp_i_i_fu_329           |    0    |    0    |    23   |
+|          |          cmp_i_4_i_fu_378          |    0    |    0    |    23   |
+|          |          cmp_i_5_i_fu_392          |    0    |    0    |    23   |
+|          |          cmp_i_1_i_fu_398          |    0    |    0    |    23   |
+|          |         cmp_i_1_4_i_fu_447         |    0    |    0    |    23   |
+|          |         cmp_i_1_5_i_fu_461         |    0    |    0    |    23   |
+|----------|------------------------------------|---------|---------|---------|
+|          |            best_3_fu_209           |    0    |    0    |    16   |
+|          |           best_13_fu_223           |    0    |    0    |    16   |
+|          |            best_5_fu_258           |    0    |    0    |    16   |
+|          |           best_15_fu_276           |    0    |    0    |    16   |
+|          |             lab_fu_342             |    0    |    0    |    2    |
+|          |            best_7_fu_354           |    0    |    0    |    16   |
+|          |    lab_2_cast_i_cast_cast_fu_359   |    0    |    0    |    3    |
+|          |            lab_1_fu_370            |    0    |    0    |    3    |
+|  select  |            best_9_fu_384           |    0    |    0    |    16   |
+|          |            lab_3_fu_411            |    0    |    0    |    2    |
+|          |           best_17_fu_423           |    0    |    0    |    16   |
+|          |    lab_8_cast_i_cast_cast_fu_428   |    0    |    0    |    3    |
+|          |            lab_4_fu_439            |    0    |    0    |    3    |
+|          |           best_19_fu_453           |    0    |    0    |    16   |
+|          |    lab_4_cast_i_cast_cast_fu_480   |    0    |    0    |    4    |
+|          |            lab_2_fu_491            |    0    |    0    |    4    |
+|          |   lab_10_cast_i_cast_cast_fu_503   |    0    |    0    |    4    |
+|          |            lab_5_fu_514            |    0    |    0    |    4    |
+|----------|------------------------------------|---------|---------|---------|
+|    add   |           add_ln48_fu_301          |    0    |    0    |    39   |
+|----------|------------------------------------|---------|---------|---------|
+|          |            empty_fu_337            |    0    |    0    |    2    |
+|          |           empty_65_fu_366          |    0    |    0    |    2    |
+|    or    |           empty_67_fu_406          |    0    |    0    |    2    |
+|          |           empty_68_fu_435          |    0    |    0    |    2    |
+|          |           empty_66_fu_487          |    0    |    0    |    2    |
+|          |           empty_69_fu_510          |    0    |    0    |    2    |
+|----------|------------------------------------|---------|---------|---------|
+|    and   |           and_ln24_fu_247          |    0    |    0    |    8    |
+|----------|------------------------------------|---------|---------|---------|
+|          |        p_read_1_read_fu_126        |    0    |    0    |    0    |
+|   read   |        p_read_2_read_fu_132        |    0    |    0    |    0    |
+|          |          res_1_read_fu_138         |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+| writeresp|        grp_writeresp_fu_144        |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|   trunc  |              p_fu_231              |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|bitconcatenate|            shl_ln_fu_289           |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|          |          zext_ln48_fu_297          |    0    |    0    |    0    |
+|   zext   |       cmp_i_119_cast_i_fu_334      |    0    |    0    |    0    |
+|          |       cmp_i_1_1_cast_i_fu_403      |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|partselect|           trunc_ln_fu_307          |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|          |         lab_1_cast_i_fu_350        |    0    |    0    |    0    |
+|          |         lab_7_cast_i_fu_419        |    0    |    0    |    0    |
+|   sext   |          sext_ln48_fu_467          |    0    |    0    |    0    |
+|          |         lab_3_cast_i_fu_477        |    0    |    0    |    0    |
+|          |         lab_9_cast_i_fu_500        |    0    |    0    |    0    |
+|----------|------------------------------------|---------|---------|---------|
+|   Total  |                                    |  1.588  |   455   |   1280  |
+|----------|------------------------------------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++---------------------------+--------+
+|                           |   FF   |
++---------------------------+--------+
+|    best_11_loc_reg_589    |   16   |
+|      best_13_reg_625      |   16   |
+|      best_15_reg_665      |   16   |
+|     best_1_loc_reg_553    |   16   |
+|       best_3_reg_613      |   16   |
+|       best_5_reg_648      |   16   |
+|    cmp_i_119_i_reg_607    |    1   |
+|    cmp_i_1_1_i_reg_619    |    1   |
+|    cmp_i_1_2_i_reg_660    |    1   |
+|    cmp_i_1_3_i_reg_670    |    1   |
+|    cmp_i_1_4_i_reg_716    |    1   |
+|    cmp_i_1_5_i_reg_721    |    1   |
+|     cmp_i_2_i_reg_643     |    1   |
+|     cmp_i_3_i_reg_653     |    1   |
+|     cmp_i_4_i_reg_700     |    1   |
+|     cmp_i_5_i_reg_705     |    1   |
+|conv4_i_13257_i_loc_reg_547|   16   |
+|conv4_i_1_169_i_loc_reg_583|   16   |
+|conv4_i_1_267_i_loc_reg_577|   16   |
+|conv4_i_1_365_i_loc_reg_571|   16   |
+|conv4_i_1_463_i_loc_reg_565|   16   |
+|conv4_i_1_561_i_loc_reg_559|   16   |
+| conv4_i_255_i_loc_reg_541 |   16   |
+| conv4_i_353_i_loc_reg_535 |   16   |
+| conv4_i_451_i_loc_reg_529 |   16   |
+| conv4_i_549_i_loc_reg_523 |   16   |
+|       lab_1_reg_695       |    3   |
+|       lab_2_reg_732       |    4   |
+|       lab_4_reg_711       |    3   |
+|       lab_5_reg_737       |    4   |
+|      res_addr_reg_727     |   64   |
+|      trunc_ln_reg_677     |   29   |
++---------------------------+--------+
+|           Total           |   373  |
++---------------------------+--------+
+
+* Multiplexer (MUX) list: 
+|------------------------------------|------|------|------|--------||---------||---------|
+|                Comp                |  Pin | Size |  BW  | S x BW ||  Delay  ||   LUT   |
+|------------------------------------|------|------|------|--------||---------||---------|
+|        grp_writeresp_fu_144        |  p0  |   2  |   1  |    2   |
+|        grp_writeresp_fu_144        |  p1  |   2  |  64  |   128  ||    9    |
+| grp_pool_stage8_Pipeline_WR_fu_170 |  p9  |   2  |   4  |    8   ||    9    |
+| grp_pool_stage8_Pipeline_WR_fu_170 |  p13 |   2  |   4  |    8   ||    9    |
+|------------------------------------|------|------|------|--------||---------||---------|
+|                Total               |      |      |      |   146  ||  6.352  ||    27   |
+|------------------------------------|------|------|------|--------||---------||---------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+
+|           |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+
+|  Function |    1   |   455  |  1280  |
+|   Memory  |    -   |    -   |    -   |
+|Multiplexer|    6   |    -   |   27   |
+|  Register |    -   |   373  |    -   |
++-----------+--------+--------+--------+
+|   Total   |    7   |   828  |  1307  |
++-----------+--------+--------+--------+

@@ -1,0 +1,302 @@
+
+
+================================================================
+== Vitis HLS Report for 'pool_stage8'
+================================================================
+* Date:           Fri Nov 27 15:05:37 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        ursa4_l2_16x8_8x8_6x4_f200
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  5.001 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       74|       74|  0.370 us|  0.370 us|   74|   74|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 14
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 13 
+13 --> 14 
+14 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%conv4_i_549_i_loc = alloca i32 1"   --->   Operation 15 'alloca' 'conv4_i_549_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%conv4_i_451_i_loc = alloca i32 1"   --->   Operation 16 'alloca' 'conv4_i_451_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%conv4_i_353_i_loc = alloca i32 1"   --->   Operation 17 'alloca' 'conv4_i_353_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%conv4_i_255_i_loc = alloca i32 1"   --->   Operation 18 'alloca' 'conv4_i_255_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%conv4_i_13257_i_loc = alloca i32 1"   --->   Operation 19 'alloca' 'conv4_i_13257_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%best_1_loc = alloca i32 1"   --->   Operation 20 'alloca' 'best_1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%conv4_i_1_561_i_loc = alloca i32 1"   --->   Operation 21 'alloca' 'conv4_i_1_561_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%conv4_i_1_463_i_loc = alloca i32 1"   --->   Operation 22 'alloca' 'conv4_i_1_463_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%conv4_i_1_365_i_loc = alloca i32 1"   --->   Operation 23 'alloca' 'conv4_i_1_365_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%conv4_i_1_267_i_loc = alloca i32 1"   --->   Operation 24 'alloca' 'conv4_i_1_267_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%conv4_i_1_169_i_loc = alloca i32 1"   --->   Operation 25 'alloca' 'conv4_i_1_169_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%best_11_loc = alloca i32 1"   --->   Operation 26 'alloca' 'best_11_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [2/2] (0.00ns)   --->   "%call_ln0 = call void @pool_stage8_Pipeline_PL, i128 %f3_i, i16 %best_11_loc, i16 %conv4_i_1_169_i_loc, i16 %conv4_i_1_267_i_loc, i16 %conv4_i_1_365_i_loc, i16 %conv4_i_1_463_i_loc, i16 %conv4_i_1_561_i_loc, i16 %best_1_loc, i16 %conv4_i_13257_i_loc, i16 %conv4_i_255_i_loc, i16 %conv4_i_353_i_loc, i16 %conv4_i_451_i_loc, i16 %conv4_i_549_i_loc"   --->   Operation 27 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 28 [1/2] (0.00ns)   --->   "%call_ln0 = call void @pool_stage8_Pipeline_PL, i128 %f3_i, i16 %best_11_loc, i16 %conv4_i_1_169_i_loc, i16 %conv4_i_1_267_i_loc, i16 %conv4_i_1_365_i_loc, i16 %conv4_i_1_463_i_loc, i16 %conv4_i_1_561_i_loc, i16 %best_1_loc, i16 %conv4_i_13257_i_loc, i16 %conv4_i_255_i_loc, i16 %conv4_i_353_i_loc, i16 %conv4_i_451_i_loc, i16 %conv4_i_549_i_loc"   --->   Operation 28 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 2.07>
+ST_3 : Operation 29 [1/1] (0.00ns)   --->   "%best_11_loc_load = load i16 %best_11_loc"   --->   Operation 29 'load' 'best_11_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 30 [1/1] (0.00ns)   --->   "%conv4_i_1_169_i_loc_load = load i16 %conv4_i_1_169_i_loc"   --->   Operation 30 'load' 'conv4_i_1_169_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 31 [1/1] (0.00ns)   --->   "%best_1_loc_load = load i16 %best_1_loc"   --->   Operation 31 'load' 'best_1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 32 [1/1] (0.00ns)   --->   "%conv4_i_13257_i_loc_load = load i16 %conv4_i_13257_i_loc"   --->   Operation 32 'load' 'conv4_i_13257_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 33 [1/1] (2.07ns)   --->   "%cmp_i_119_i = icmp_ult  i16 %best_1_loc_load, i16 %conv4_i_13257_i_loc_load"   --->   Operation 33 'icmp' 'cmp_i_119_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 34 [1/1] (2.07ns)   --->   "%cmp_i_1_1_i = icmp_ult  i16 %best_11_loc_load, i16 %conv4_i_1_169_i_loc_load"   --->   Operation 34 'icmp' 'cmp_i_1_1_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+
+State 4 <SV = 3> <Delay = 2.88>
+ST_4 : Operation 35 [1/1] (0.00ns)   --->   "%conv4_i_1_267_i_loc_load = load i16 %conv4_i_1_267_i_loc"   --->   Operation 35 'load' 'conv4_i_1_267_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 36 [1/1] (0.00ns)   --->   "%conv4_i_255_i_loc_load = load i16 %conv4_i_255_i_loc"   --->   Operation 36 'load' 'conv4_i_255_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 37 [1/1] (0.80ns)   --->   "%best_3 = select i1 %cmp_i_119_i, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load"   --->   Operation 37 'select' 'best_3' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 38 [1/1] (2.07ns)   --->   "%cmp_i_2_i = icmp_ult  i16 %best_3, i16 %conv4_i_255_i_loc_load"   --->   Operation 38 'icmp' 'cmp_i_2_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 39 [1/1] (0.80ns)   --->   "%best_13 = select i1 %cmp_i_1_1_i, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load"   --->   Operation 39 'select' 'best_13' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 40 [1/1] (2.07ns)   --->   "%cmp_i_1_2_i = icmp_ult  i16 %best_13, i16 %conv4_i_1_267_i_loc_load"   --->   Operation 40 'icmp' 'cmp_i_1_2_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+
+State 5 <SV = 4> <Delay = 2.88>
+ST_5 : Operation 41 [1/1] (1.82ns)   --->   "%p_read_1 = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %p_read1"   --->   Operation 41 'read' 'p_read_1' <Predicate = true> <Delay = 1.82> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_5 : Operation 42 [1/1] (1.82ns)   --->   "%p_read_2 = read i9 @_ssdm_op_Read.ap_auto.i9, i9 %p_read"   --->   Operation 42 'read' 'p_read_2' <Predicate = true> <Delay = 1.82> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = -1> <Depth = -1> <FIFO>
+ST_5 : Operation 43 [1/1] (1.82ns)   --->   "%res_1 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %res2" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:76]   --->   Operation 43 'read' 'res_1' <Predicate = true> <Delay = 1.82> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.59> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 6> <FIFO>
+ST_5 : Operation 44 [1/1] (0.00ns)   --->   "%conv4_i_1_365_i_loc_load = load i16 %conv4_i_1_365_i_loc"   --->   Operation 44 'load' 'conv4_i_1_365_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 45 [1/1] (0.00ns)   --->   "%conv4_i_353_i_loc_load = load i16 %conv4_i_353_i_loc"   --->   Operation 45 'load' 'conv4_i_353_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 46 [1/1] (0.80ns)   --->   "%best_5 = select i1 %cmp_i_2_i, i16 %conv4_i_255_i_loc_load, i16 %best_3"   --->   Operation 46 'select' 'best_5' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 47 [1/1] (2.07ns)   --->   "%cmp_i_3_i = icmp_ult  i16 %best_5, i16 %conv4_i_353_i_loc_load"   --->   Operation 47 'icmp' 'cmp_i_3_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 48 [1/1] (0.80ns)   --->   "%best_15 = select i1 %cmp_i_1_2_i, i16 %conv4_i_1_267_i_loc_load, i16 %best_13"   --->   Operation 48 'select' 'best_15' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 49 [1/1] (2.07ns)   --->   "%cmp_i_1_3_i = icmp_ult  i16 %best_15, i16 %conv4_i_1_365_i_loc_load"   --->   Operation 49 'icmp' 'cmp_i_1_3_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+
+State 6 <SV = 5> <Delay = 3.07>
+ST_6 : Operation 50 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%p = trunc i9 %p_read_2" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:76]   --->   Operation 50 'trunc' 'p' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 51 [1/1] (0.00ns)   --->   "%conv4_i_1_463_i_loc_load = load i16 %conv4_i_1_463_i_loc"   --->   Operation 51 'load' 'conv4_i_1_463_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 52 [1/1] (0.00ns)   --->   "%conv4_i_451_i_loc_load = load i16 %conv4_i_451_i_loc"   --->   Operation 52 'load' 'conv4_i_451_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 53 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%and_ln24 = and i8 %p, i8 %p_read_1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:24->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 53 'and' 'and_ln24' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 54 [1/1] (2.07ns)   --->   "%cmp_i_i = icmp_ne  i16 %best_1_loc_load, i16 0"   --->   Operation 54 'icmp' 'cmp_i_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 55 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%cmp_i_119_cast_i = zext i1 %cmp_i_119_i"   --->   Operation 55 'zext' 'cmp_i_119_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 56 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%empty = or i1 %cmp_i_119_i, i1 %cmp_i_i"   --->   Operation 56 'or' 'empty' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 57 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab = select i1 %empty, i2 %cmp_i_119_cast_i, i2 3"   --->   Operation 57 'select' 'lab' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 58 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab_1_cast_i = sext i2 %lab"   --->   Operation 58 'sext' 'lab_1_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 59 [1/1] (0.80ns)   --->   "%best_7 = select i1 %cmp_i_3_i, i16 %conv4_i_353_i_loc_load, i16 %best_5"   --->   Operation 59 'select' 'best_7' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 60 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%lab_2_cast_i_cast_cast = select i1 %cmp_i_3_i, i3 3, i3 2"   --->   Operation 60 'select' 'lab_2_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 61 [1/1] (0.00ns) (grouped into LUT with out node lab_1)   --->   "%empty_65 = or i1 %cmp_i_3_i, i1 %cmp_i_2_i"   --->   Operation 61 'or' 'empty_65' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 62 [1/1] (0.99ns) (out node of the LUT)   --->   "%lab_1 = select i1 %empty_65, i3 %lab_2_cast_i_cast_cast, i3 %lab_1_cast_i"   --->   Operation 62 'select' 'lab_1' <Predicate = true> <Delay = 0.99> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 63 [1/1] (2.07ns)   --->   "%cmp_i_4_i = icmp_ult  i16 %best_7, i16 %conv4_i_451_i_loc_load"   --->   Operation 63 'icmp' 'cmp_i_4_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 64 [1/1] (2.07ns)   --->   "%cmp_i_1_i = icmp_ne  i16 %best_11_loc_load, i16 0"   --->   Operation 64 'icmp' 'cmp_i_1_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 65 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%cmp_i_1_1_cast_i = zext i1 %cmp_i_1_1_i"   --->   Operation 65 'zext' 'cmp_i_1_1_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 66 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%empty_67 = or i1 %cmp_i_1_1_i, i1 %cmp_i_1_i"   --->   Operation 66 'or' 'empty_67' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 67 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_3 = select i1 %empty_67, i2 %cmp_i_1_1_cast_i, i2 3"   --->   Operation 67 'select' 'lab_3' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 68 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_7_cast_i = sext i2 %lab_3"   --->   Operation 68 'sext' 'lab_7_cast_i' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 69 [1/1] (0.80ns)   --->   "%best_17 = select i1 %cmp_i_1_3_i, i16 %conv4_i_1_365_i_loc_load, i16 %best_15"   --->   Operation 69 'select' 'best_17' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 70 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%lab_8_cast_i_cast_cast = select i1 %cmp_i_1_3_i, i3 3, i3 2"   --->   Operation 70 'select' 'lab_8_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 71 [1/1] (0.00ns) (grouped into LUT with out node lab_4)   --->   "%empty_68 = or i1 %cmp_i_1_3_i, i1 %cmp_i_1_2_i"   --->   Operation 71 'or' 'empty_68' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 72 [1/1] (0.99ns) (out node of the LUT)   --->   "%lab_4 = select i1 %empty_68, i3 %lab_8_cast_i_cast_cast, i3 %lab_7_cast_i"   --->   Operation 72 'select' 'lab_4' <Predicate = true> <Delay = 0.99> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 73 [1/1] (2.07ns)   --->   "%cmp_i_1_4_i = icmp_ult  i16 %best_17, i16 %conv4_i_1_463_i_loc_load"   --->   Operation 73 'icmp' 'cmp_i_1_4_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 74 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%shl_ln = bitconcatenate i13 @_ssdm_op_BitConcatenate.i13.i8.i5, i8 %and_ln24, i5 0" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 74 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 75 [1/1] (0.00ns) (grouped into LUT with out node add_ln48)   --->   "%zext_ln48 = zext i13 %shl_ln" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 75 'zext' 'zext_ln48' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 76 [1/1] (2.55ns) (out node of the LUT)   --->   "%add_ln48 = add i32 %res_1, i32 %zext_ln48" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 76 'add' 'add_ln48' <Predicate = true> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 77 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i29 @_ssdm_op_PartSelect.i29.i32.i32.i32, i32 %add_ln48, i32 3, i32 31" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 77 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+
+State 7 <SV = 6> <Delay = 3.65>
+ST_7 : Operation 78 [1/1] (0.00ns)   --->   "%conv4_i_1_561_i_loc_load = load i16 %conv4_i_1_561_i_loc"   --->   Operation 78 'load' 'conv4_i_1_561_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 79 [1/1] (0.00ns)   --->   "%conv4_i_549_i_loc_load = load i16 %conv4_i_549_i_loc"   --->   Operation 79 'load' 'conv4_i_549_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 80 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%lab_3_cast_i = sext i3 %lab_1"   --->   Operation 80 'sext' 'lab_3_cast_i' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 81 [1/1] (0.00ns) (grouped into LUT with out node cmp_i_5_i)   --->   "%best_9 = select i1 %cmp_i_4_i, i16 %conv4_i_451_i_loc_load, i16 %best_7"   --->   Operation 81 'select' 'best_9' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 82 [1/1] (2.07ns) (out node of the LUT)   --->   "%cmp_i_5_i = icmp_ult  i16 %best_9, i16 %conv4_i_549_i_loc_load"   --->   Operation 82 'icmp' 'cmp_i_5_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 83 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%lab_4_cast_i_cast_cast = select i1 %cmp_i_5_i, i4 5, i4 4"   --->   Operation 83 'select' 'lab_4_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 84 [1/1] (0.00ns) (grouped into LUT with out node lab_2)   --->   "%empty_66 = or i1 %cmp_i_5_i, i1 %cmp_i_4_i"   --->   Operation 84 'or' 'empty_66' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 85 [1/1] (1.02ns) (out node of the LUT)   --->   "%lab_2 = select i1 %empty_66, i4 %lab_4_cast_i_cast_cast, i4 %lab_3_cast_i"   --->   Operation 85 'select' 'lab_2' <Predicate = true> <Delay = 1.02> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 86 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%lab_9_cast_i = sext i3 %lab_4"   --->   Operation 86 'sext' 'lab_9_cast_i' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 87 [1/1] (0.00ns) (grouped into LUT with out node cmp_i_1_5_i)   --->   "%best_19 = select i1 %cmp_i_1_4_i, i16 %conv4_i_1_463_i_loc_load, i16 %best_17"   --->   Operation 87 'select' 'best_19' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 88 [1/1] (2.07ns) (out node of the LUT)   --->   "%cmp_i_1_5_i = icmp_ult  i16 %best_19, i16 %conv4_i_1_561_i_loc_load"   --->   Operation 88 'icmp' 'cmp_i_1_5_i' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 89 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%lab_10_cast_i_cast_cast = select i1 %cmp_i_1_5_i, i4 5, i4 4"   --->   Operation 89 'select' 'lab_10_cast_i_cast_cast' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 90 [1/1] (0.00ns) (grouped into LUT with out node lab_5)   --->   "%empty_69 = or i1 %cmp_i_1_5_i, i1 %cmp_i_1_4_i"   --->   Operation 90 'or' 'empty_69' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 91 [1/1] (1.02ns) (out node of the LUT)   --->   "%lab_5 = select i1 %empty_69, i4 %lab_10_cast_i_cast_cast, i4 %lab_9_cast_i"   --->   Operation 91 'select' 'lab_5' <Predicate = true> <Delay = 1.02> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.02> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 92 [1/1] (0.00ns)   --->   "%sext_ln48 = sext i29 %trunc_ln" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 92 'sext' 'sext_ln48' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 93 [1/1] (0.00ns)   --->   "%res_addr = getelementptr i64 %res, i32 %sext_ln48" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 93 'getelementptr' 'res_addr' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 94 [1/1] (3.65ns)   --->   "%empty_70 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i64, i64 %res_addr, i32 4" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 94 'writereq' 'empty_70' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 8 <SV = 7> <Delay = 1.48>
+ST_8 : Operation 95 [2/2] (1.48ns)   --->   "%call_ln48 = call void @pool_stage8_Pipeline_WR, i64 %res, i29 %trunc_ln, i16 %conv4_i_549_i_loc_load, i16 %conv4_i_451_i_loc_load, i16 %conv4_i_353_i_loc_load, i16 %conv4_i_255_i_loc_load, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load, i4 %lab_2, i16 %conv4_i_1_561_i_loc_load, i16 %conv4_i_1_463_i_loc_load, i16 %conv4_i_1_365_i_loc_load, i4 %lab_5, i16 %conv4_i_1_267_i_loc_load, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 95 'call' 'call_ln48' <Predicate = true> <Delay = 1.48> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 0.00>
+ST_9 : Operation 96 [1/2] (0.00ns)   --->   "%call_ln48 = call void @pool_stage8_Pipeline_WR, i64 %res, i29 %trunc_ln, i16 %conv4_i_549_i_loc_load, i16 %conv4_i_451_i_loc_load, i16 %conv4_i_353_i_loc_load, i16 %conv4_i_255_i_loc_load, i16 %conv4_i_13257_i_loc_load, i16 %best_1_loc_load, i4 %lab_2, i16 %conv4_i_1_561_i_loc_load, i16 %conv4_i_1_463_i_loc_load, i16 %conv4_i_1_365_i_loc_load, i4 %lab_5, i16 %conv4_i_1_267_i_loc_load, i16 %conv4_i_1_169_i_loc_load, i16 %best_11_loc_load" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 96 'call' 'call_ln48' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 10 <SV = 9> <Delay = 3.65>
+ST_10 : Operation 97 [5/5] (3.65ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 97 'writeresp' 'empty_71' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 11 <SV = 10> <Delay = 3.65>
+ST_11 : Operation 98 [4/5] (3.65ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 98 'writeresp' 'empty_71' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 12 <SV = 11> <Delay = 3.65>
+ST_12 : Operation 99 [3/5] (3.65ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 99 'writeresp' 'empty_71' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 13 <SV = 12> <Delay = 3.65>
+ST_13 : Operation 100 [2/5] (3.65ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 100 'writeresp' 'empty_71' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 14 <SV = 13> <Delay = 3.65>
+ST_14 : Operation 101 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %res2, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @ScalarProp_str, i32 4294967295, i32 0"   --->   Operation 101 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 102 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %res, void @empty_9, i32 0, i32 0, void @empty_6, i32 0, i32 128, void @empty, void @empty_8, void @empty_6, i32 16, i32 8, i32 16, i32 16, void @empty_6, void @empty_6, i32 4294967295, i32 0"   --->   Operation 102 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 103 [1/5] (3.65ns)   --->   "%empty_71 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i64, i64 %res_addr" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 103 'writeresp' 'empty_71' <Predicate = true> <Delay = 3.65> <CoreInst = "m_axi">   --->   Core 113 'm_axi' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_14 : Operation 104 [1/1] (0.00ns)   --->   "%ret_ln86 = ret" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 104 'ret' 'ret_ln86' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 5.000ns, clock uncertainty: 1.350ns.
+
+ <State 1>: 0.000ns
+The critical path consists of the following:
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+ <State 3>: 2.077ns
+The critical path consists of the following:
+	'load' operation 16 bit ('best_1_loc_load') on local variable 'best_1_loc' [31]  (0.000 ns)
+	'icmp' operation 1 bit ('cmp_i_119_i') [39]  (2.077 ns)
+
+ <State 4>: 2.882ns
+The critical path consists of the following:
+	'select' operation 16 bit ('best_3') [40]  (0.805 ns)
+	'icmp' operation 1 bit ('cmp_i_2_i') [45]  (2.077 ns)
+
+ <State 5>: 2.882ns
+The critical path consists of the following:
+	'select' operation 16 bit ('best_5') [46]  (0.805 ns)
+	'icmp' operation 1 bit ('cmp_i_3_i') [47]  (2.077 ns)
+
+ <State 6>: 3.070ns
+The critical path consists of the following:
+	'icmp' operation 1 bit ('cmp_i_i') [38]  (2.077 ns)
+	'or' operation 1 bit ('empty') [42]  (0.000 ns)
+	'select' operation 2 bit ('lab') [43]  (0.000 ns)
+	'select' operation 3 bit ('lab_1') [51]  (0.993 ns)
+
+ <State 7>: 3.650ns
+The critical path consists of the following:
+	'getelementptr' operation 64 bit ('res_addr', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [85]  (0.000 ns)
+	bus request operation ('empty_70', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [86]  (3.650 ns)
+
+ <State 8>: 1.481ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln48', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) to 'pool_stage8_Pipeline_WR' [87]  (1.481 ns)
+
+ <State 9>: 0.000ns
+The critical path consists of the following:
+
+ <State 10>: 3.650ns
+The critical path consists of the following:
+	bus response operation ('empty_71', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [88]  (3.650 ns)
+
+ <State 11>: 3.650ns
+The critical path consists of the following:
+	bus response operation ('empty_71', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [88]  (3.650 ns)
+
+ <State 12>: 3.650ns
+The critical path consists of the following:
+	bus response operation ('empty_71', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [88]  (3.650 ns)
+
+ <State 13>: 3.650ns
+The critical path consists of the following:
+	bus response operation ('empty_71', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [88]  (3.650 ns)
+
+ <State 14>: 3.650ns
+The critical path consists of the following:
+	bus response operation ('empty_71', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on port 'res' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:69->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [88]  (3.650 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

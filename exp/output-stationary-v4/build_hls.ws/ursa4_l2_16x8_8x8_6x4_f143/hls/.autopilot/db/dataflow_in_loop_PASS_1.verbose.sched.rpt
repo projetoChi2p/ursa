@@ -1,0 +1,199 @@
+
+
+================================================================
+== Vitis HLS Report for 'dataflow_in_loop_PASS_1'
+================================================================
+* Date:           Fri Nov 27 14:35:42 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        ursa4_l2_16x8_8x8_6x4_f143
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  6.99 ns|  6.679 ns|     1.89 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+----------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline |
+    |   min   |   max   |    min    |    max    |  min |  max |   Type   |
+    +---------+---------+-----------+-----------+------+------+----------+
+    |     8037|     8037|  56.203 us|  56.203 us|  2560|  2560|  dataflow|
+    +---------+---------+-----------+-----------+------+------+----------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 10
+* Pipeline : 0
+* Dataflow Pipeline: 1
+  DF-Pipeline-0: Size = 10, States = { 1 2 3 4 5 6 7 8 9 10 }
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.10>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%res2_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %res2"   --->   Operation 11 'read' 'res2_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%p_read = read i9 @_ssdm_op_Read.ap_auto.i9, i9 %p"   --->   Operation 12 'read' 'p_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%img1_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %img1"   --->   Operation 13 'read' 'img1_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%slot_mask_val_read = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %slot_mask_val"   --->   Operation 14 'read' 'slot_mask_val_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%empty = trunc i9 %p_read"   --->   Operation 15 'trunc' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%res2_c = alloca i32 1"   --->   Operation 16 'alloca' 'res2_c' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.59> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 6> <FIFO>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%f3 = alloca i32 1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 17 'alloca' 'f3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%f2 = alloca i32 1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:80->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 18 'alloca' 'f2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%f1 = alloca i32 1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:79->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 19 'alloca' 'f1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%f0 = alloca i32 1" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:78->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 20 'alloca' 'f0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (2.55ns)   --->   "%call_ln0 = call void @entry_proc, i32 %res2_read, i32 %res2_c"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_1 : Operation 22 [2/2] (5.10ns)   --->   "%tmp = call i17 @load_stage4, i64 %img, i32 %img1_read, i8 %empty, i8 %slot_mask_val_read, i512 %f0" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 22 'call' 'tmp' <Predicate = true> <Delay = 5.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 23 [1/2] (0.00ns)   --->   "%tmp = call i17 @load_stage4, i64 %img, i32 %img1_read, i8 %empty, i8 %slot_mask_val_read, i512 %f0" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 23 'call' 'tmp' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%slot_mask_val_c_channel = extractvalue i17 %tmp" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 24 'extractvalue' 'slot_mask_val_c_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 8> <Depth = 2> <FIFO>
+ST_2 : Operation 25 [1/1] (0.00ns)   --->   "%p_c_channel = extractvalue i17 %tmp" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 25 'extractvalue' 'p_c_channel' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 9> <Depth = 2> <FIFO>
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 26 [2/2] (0.00ns)   --->   "%call_ln83 = call void @conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5, i512 %f0, i256 %f1, i7 %p_ZL5t3_w1_0, i7 %p_ZL5t3_w1_1, i7 %p_ZL5t3_w1_2, i7 %p_ZL5t3_w1_3, i7 %p_ZL5t3_w1_4, i7 %p_ZL5t3_w1_5, i7 %p_ZL5t3_w1_6, i6 %p_ZL5t3_w1_7, i7 %p_ZL5t3_w1_8, i6 %p_ZL5t3_w1_9, i7 %p_ZL5t3_w1_10, i7 %p_ZL5t3_w1_11, i7 %p_ZL5t3_w1_12, i8 %p_ZL5t3_w1_13, i7 %p_ZL5t3_w1_14, i7 %p_ZL5t3_w1_15" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:83->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 26 'call' 'call_ln83' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 27 [1/2] (0.00ns)   --->   "%call_ln83 = call void @conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5, i512 %f0, i256 %f1, i7 %p_ZL5t3_w1_0, i7 %p_ZL5t3_w1_1, i7 %p_ZL5t3_w1_2, i7 %p_ZL5t3_w1_3, i7 %p_ZL5t3_w1_4, i7 %p_ZL5t3_w1_5, i7 %p_ZL5t3_w1_6, i6 %p_ZL5t3_w1_7, i7 %p_ZL5t3_w1_8, i6 %p_ZL5t3_w1_9, i7 %p_ZL5t3_w1_10, i7 %p_ZL5t3_w1_11, i7 %p_ZL5t3_w1_12, i8 %p_ZL5t3_w1_13, i7 %p_ZL5t3_w1_14, i7 %p_ZL5t3_w1_15" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:83->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 27 'call' 'call_ln83' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 5 <SV = 4> <Delay = 0.00>
+ST_5 : Operation 28 [2/2] (0.00ns)   --->   "%call_ln84 = call void @conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6, i256 %f1, i128 %f2, i8 %p_ZL5t3_w2_0_0, i8 %p_ZL5t3_w2_0_4, i8 %p_ZL5t3_w2_1_0, i8 %p_ZL5t3_w2_1_4, i8 %p_ZL5t3_w2_0_1, i8 %p_ZL5t3_w2_0_5, i8 %p_ZL5t3_w2_1_1, i8 %p_ZL5t3_w2_1_5, i8 %p_ZL5t3_w2_0_2, i8 %p_ZL5t3_w2_0_6, i8 %p_ZL5t3_w2_1_2, i8 %p_ZL5t3_w2_1_6, i8 %p_ZL5t3_w2_0_3, i8 %p_ZL5t3_w2_0_7, i8 %p_ZL5t3_w2_1_3, i8 %p_ZL5t3_w2_1_7" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:84->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 28 'call' 'call_ln84' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln84 = call void @conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6, i256 %f1, i128 %f2, i8 %p_ZL5t3_w2_0_0, i8 %p_ZL5t3_w2_0_4, i8 %p_ZL5t3_w2_1_0, i8 %p_ZL5t3_w2_1_4, i8 %p_ZL5t3_w2_0_1, i8 %p_ZL5t3_w2_0_5, i8 %p_ZL5t3_w2_1_1, i8 %p_ZL5t3_w2_1_5, i8 %p_ZL5t3_w2_0_2, i8 %p_ZL5t3_w2_0_6, i8 %p_ZL5t3_w2_1_2, i8 %p_ZL5t3_w2_1_6, i8 %p_ZL5t3_w2_0_3, i8 %p_ZL5t3_w2_0_7, i8 %p_ZL5t3_w2_1_3, i8 %p_ZL5t3_w2_1_7" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:84->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 29 'call' 'call_ln84' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 7 <SV = 6> <Delay = 0.00>
+ST_7 : Operation 30 [2/2] (0.00ns)   --->   "%call_ln85 = call void @conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7, i128 %f2, i128 %f3, i8 %p_ZL5t3_w3_0, i8 %p_ZL5t3_w3_1, i8 %p_ZL5t3_w3_2, i8 %p_ZL5t3_w3_3, i8 %p_ZL5t3_w3_4, i8 %p_ZL5t3_w3_5" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:85->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 30 'call' 'call_ln85' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 0.00>
+ST_8 : Operation 31 [1/2] (0.00ns)   --->   "%call_ln85 = call void @conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7, i128 %f2, i128 %f3, i8 %p_ZL5t3_w3_0, i8 %p_ZL5t3_w3_1, i8 %p_ZL5t3_w3_2, i8 %p_ZL5t3_w3_3, i8 %p_ZL5t3_w3_4, i8 %p_ZL5t3_w3_5" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:85->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 31 'call' 'call_ln85' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 5.10>
+ST_9 : Operation 32 [2/2] (5.10ns)   --->   "%call_ln86 = call void @pool_stage8, i128 %f3, i64 %res, i32 %res2_c, i9 %p_c_channel, i8 %slot_mask_val_c_channel" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 32 'call' 'call_ln86' <Predicate = true> <Delay = 5.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 10 <SV = 9> <Delay = 0.00>
+ST_10 : Operation 33 [1/1] (0.00ns)   --->   "%empty_73 = specchannel i32 @_ssdm_op_SpecChannel, void @res2_c_str, i32 1, void @p_str, void @p_str, i32 6, i32 0, i32 %res2_c, i32 %res2_c"   --->   Operation 33 'specchannel' 'empty_73' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %res2_c, void @ap_fifo_str, i32 0, i32 0, void @p_str, i32 0, i32 0, void @p_str, void @p_str, void @p_str, i32 2, i32 2, i32 16, i32 16, void @p_str, void @p_str, i32 4294967295, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 35 [1/1] (0.00ns)   --->   "%specdataflowpipeline_ln0 = specdataflowpipeline void @_ssdm_op_SpecDataflowPipeline, i32 4294967295, i32 0, void @empty_6"   --->   Operation 35 'specdataflowpipeline' 'specdataflowpipeline_ln0' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %img, void @empty_9, i32 0, i32 0, void @empty_6, i32 0, i32 32768, void @empty_7, void @empty_8, void @empty_6, i32 8, i32 16, i32 64, i32 16, void @empty_6, void @empty_6, i32 4294967295, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 37 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %res, void @empty_9, i32 0, i32 0, void @empty_6, i32 0, i32 128, void @empty, void @empty_8, void @empty_6, i32 16, i32 8, i32 16, i32 16, void @empty_6, void @empty_6, i32 4294967295, i32 0"   --->   Operation 37 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_10 : Operation 38 [1/2] (0.00ns)   --->   "%call_ln86 = call void @pool_stage8, i128 %f3, i64 %res, i32 %res2_c, i9 %p_c_channel, i8 %slot_mask_val_c_channel" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 38 'call' 'call_ln86' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 39 [1/1] (0.00ns)   --->   "%ret_ln81 = ret" [/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81]   --->   Operation 39 'ret' 'ret_ln81' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 6.993ns, clock uncertainty: 1.888ns.
+
+ <State 1>: 5.104ns
+The critical path consists of the following:
+	wire read operation ('p_read') on port 'p' [46]  (0.000 ns)
+	'call' operation 17 bit ('tmp', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) to 'load_stage4' [61]  (5.104 ns)
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+ <State 3>: 0.000ns
+The critical path consists of the following:
+
+ <State 4>: 0.000ns
+The critical path consists of the following:
+
+ <State 5>: 0.000ns
+The critical path consists of the following:
+
+ <State 6>: 0.000ns
+The critical path consists of the following:
+
+ <State 7>: 0.000ns
+The critical path consists of the following:
+
+ <State 8>: 0.000ns
+The critical path consists of the following:
+
+ <State 9>: 5.104ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) to 'pool_stage8' [67]  (5.104 ns)
+
+ <State 10>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

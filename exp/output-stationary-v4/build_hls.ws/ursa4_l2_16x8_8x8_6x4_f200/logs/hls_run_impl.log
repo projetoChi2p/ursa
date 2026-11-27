@@ -1,0 +1,590 @@
+INFO: [vitis-run 60-1548] Creating build summary session with primary output /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/ursa4_l2_16x8_8x8_6x4_f200.hlsrun_impl_summary, at Fri Nov 27 15:06:42 2026
+INFO: [vitis-run 82-31] Launching vitis_hls: vitis_hls -nolog -run vivado -work_dir /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200 -config /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg -cmdlineconfig /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /opt/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/opt/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'ulisses' on host 'ulisses-desktop' (Linux_x86_64 version 7.0.0-44-generic) on Fri Nov 27 15:06:43 -03 2026
+INFO: [HLS 200-10] On os Ubuntu 26.04.1 LTS
+INFO: [HLS 200-10] In directory '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws'
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/config.cmdline
+INFO: [HLS 200-2005] Using work_dir /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200 
+INFO: [HLS 200-1510] Running: open_project /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200 -diskless 
+INFO: [HLS 200-1510] Running: open_solution hls 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: apply_ini /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg 
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(10)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(11)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(12)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(22)
+INFO: [HLS 200-1465] Applying ini 'tb.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/tb/tb_t3.cpp' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(9)
+INFO: [HLS 200-10] Adding test bench file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/tb/tb_t3.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(23)
+INFO: [HLS 200-1465] Applying ini 'syn.top=ursa4_t3_top' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(5)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7z020clg484-1' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(2)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1465] Applying ini 'clock=5.000' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(15)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 5ns.
+INFO: [HLS 200-1465] Applying ini 'csim.argv=/home/ulisses/Projects/ursa/exp/output-stationary-v4/ref' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(24)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=URSA v4 T3 l2_16x8_8x8_6x4_f200' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(21)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(6)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.m_axi_addr64=0' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(19)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.m_axi_max_bitwidth=64' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(18)
+INFO: [HLS 200-1465] Applying ini 'vivado.flow=syn' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(26)
+INFO: [HLS 200-1465] Applying ini 'vivado.rtl=verilog' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls_config_syn.cfg(27)
+INFO: [HLS 200-1510] Running: apply_ini /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/config.cmdline 
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/config.cmdline
+INFO: [HLS 200-1510] Running: export_design -flow syn 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2023.2/data/ip'.
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 15:07:09 2026...
+INFO: [IMPL 213-8] Starting RTL evaluation using Vivado ...
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_vivadosyn.tcl
+# source ./settings.tcl
+## set top_module ursa4_t3_top
+## set language verilog
+## set family zynq
+## set device xc7z020
+## set package -clg484
+## set speed -1
+## set clock ap_clk
+## set fsm_ext "off"
+## set add_io_buffers false ;
+# source -notrace ./extraction.tcl
+# set vivado_proj_name project
+# set vivado_proj_dir .
+# set target_device "${device}${package}${speed}"
+# set target_clk_period_ns "5.000"
+# set target_clk_freq_hz [expr {floor(1000 / $target_clk_period_ns) * 1000000}]
+# set ip_vlnv xilinx.com:hls:ursa4_t3_top:1.0
+# set ip_repo_path ../ip
+# set bd_design_name bd_0
+# set bd_inst_name hls_inst
+# set bd_props {}
+# set has_synth true
+# set synth_design_args {-directive sdx_optimization_effort_high}
+# set synth_dcp ""
+# set synth_props {}
+# set has_impl false
+# set impl_props {}
+# set report_options [dict create]
+# dict set report_options report_level 2
+# dict set report_options report_max_paths 10
+# dict set report_options stdout_hls_reports 1
+# dict set report_options stdout_vivado_reports 0
+# dict set report_options hls_project ursa4_l2_16x8_8x8_6x4_f200
+# dict set report_options hls_solution hls
+# dict set report_options has_synth $has_synth
+# dict set report_options has_impl $has_impl
+# dict set report_options vivado_reportbasename $top_module
+# dict set report_options vivado_reportdir ./report
+# dict set report_options hls_impl_dir ..
+# dict set report_options hls_reportdir ../report/$language
+# dict set report_options target_clk_period $target_clk_period_ns
+# dict set report_options target_device $target_device
+# dict set report_options language $language
+# dict set report_options clock_name $clock
+# dict set report_options error_if_impl_timing_fails false
+# dict set report_options bindmodules {ursa4_t3_top_flow_control_loop_pipe ursa4_t3_top_flow_control_loop_pipe_sequential_init ursa4_t3_top_mul_25ns_8s_33_5_1 ursa4_t3_top_mul_25ns_7s_32_5_1 ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_0_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_1_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_2_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_3_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_4_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_5_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_6_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_7_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_8_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_9_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_10_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_11_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_12_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_13_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_14_ROM_AUTO_1R ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_15_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_0_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_4_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_0_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_4_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_1_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_5_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_1_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_5_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_2_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_6_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_2_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_6_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_3_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_7_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_3_ROM_AUTO_1R ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_7_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_0_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_1_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_2_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_3_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_4_ROM_AUTO_1R ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_5_ROM_AUTO_1R ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W_memcore ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W_memcore ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W_memcore ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W_memcore ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W ursa4_t3_top_fifo_w32_d6_S ursa4_t3_top_fifo_w8_d5_S ursa4_t3_top_fifo_w9_d5_S ursa4_t3_top_img_m_axi ursa4_t3_top_res_m_axi ursa4_t3_top_ap_s_axi ursa4_t3_top_control_s_axi}
+# dict set report_options max_module_depth 10
+# create_project $vivado_proj_name $vivado_proj_dir -part $target_device -force
+# set_property target_language $language [current_project]
+# if { ![file exists $ip_repo_path] } {
+#   error "Cannot find packaged HLS IP"
+# }
+# set_property ip_repo_paths [file normalize $ip_repo_path] [current_project]
+# update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2023.2/data/ip'.
+# create_bd_design $bd_design_name
+Wrote  : </home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.srcs/sources_1/bd/bd_0/bd_0.bd> 
+# set cell_inst [create_bd_cell -type ip -vlnv $ip_vlnv $bd_inst_name]
+# if { [llength $bd_props] } { 
+#   set_property -dict $bd_props $cell_inst 
+# }
+# make_bd_pins_external $cell_inst
+# make_bd_intf_pins_external $cell_inst
+# set bd_clk_ports [get_bd_ports -filter {TYPE==clk}]
+# if { [llength $bd_clk_ports] && $target_clk_freq_hz ne "" } { 
+#   set_property CONFIG.FREQ_HZ $target_clk_freq_hz $bd_clk_ports 
+# }
+# foreach bd_port [get_bd_intf_ports] {
+#   set_property name [regsub {_0$} [get_property name $bd_port] {}] $bd_port
+# }
+# foreach bd_port [get_bd_ports -filter {INTF!=TRUE}] {
+#   set_property name [regsub {_0$} [get_property name $bd_port] {}] $bd_port
+# }
+# set s_axi_addr_width_min 32
+# foreach bd_port [get_bd_intf_ports -filter {MODE == "Slave" && VLNV =~ "xilinx.com:interface:aximm_rtl:*"}] {
+#   set bd_port_addr_width [get_property CONFIG.ADDR_WIDTH $bd_port]
+#   if { $bd_port_addr_width < $s_axi_addr_width_min } {
+#     puts "INFO: Updating $bd_port CONFIG.ADDR_WIDTH to $s_axi_addr_width_min"
+#     set_property CONFIG.ADDR_WIDTH $s_axi_addr_width_min $bd_port
+#   }
+# }
+INFO: Updating /s_axi_ap CONFIG.ADDR_WIDTH to 32
+INFO: Updating /s_axi_control CONFIG.ADDR_WIDTH to 32
+# set_msg_config -id {[BD 41-1265]} -severity {CRITICAL WARNING} -new_severity {INFO}
+# assign_bd_address
+Slave segment '/hls_inst/s_axi_ap/Reg' is being assigned into address space '/s_axi_ap' at <0x0000_0000 [ 64K ]>.
+Slave segment '/hls_inst/s_axi_control/Reg' is being assigned into address space '/s_axi_control' at <0x0000_0000 [ 64K ]>.
+Slave segment '/m_axi_img/Reg' is being assigned into address space '/hls_inst/Data_m_axi_img' at <0x44A0_0000 [ 64K ]>.
+Slave segment '/m_axi_res/Reg' is being assigned into address space '/hls_inst/Data_m_axi_res' at <0x44A0_0000 [ 64K ]>.
+Wrote  : </home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.srcs/sources_1/bd/bd_0/bd_0.bd> 
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.v
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/sim/bd_0.v
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hdl/bd_0_wrapper.v
+# set toprtl [make_wrapper -files [get_files ${bd_design_name}.bd] -top]
+# add_files -norecurse $toprtl
+# set top_inst_name [file root [file tail $toprtl]]
+# puts "Using BD top: $top_inst_name"
+Using BD top: bd_0_wrapper
+# set xdc_files [glob -nocomplain ./*.xdc]
+# if { [llength $xdc_files] } {
+#     add_files -fileset constrs_1 -norecurse $xdc_files
+# }
+# launch_runs synth_1 -scripts_only
+INFO: [BD 41-1662] The design 'bd_0.bd' is already validated. Therefore parameter propagation will not be re-run.
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.v
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/sim/bd_0.v
+Verilog Output written to : /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hdl/bd_0_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block hls_inst .
+Exporting to file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hw_handoff/bd_0.hwh
+Generated Hardware Definition File /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.hwdef
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: bd_0_hls_inst_0
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+# foreach run [get_runs -filter {IS_SYNTHESIS == 1}] {
+#   reset_run [get_runs $run]
+# }
+# set_property XPM_LIBRARIES {XPM_MEMORY XPM_FIFO} [current_project]
+# hls_vivado_reports_setup $report_options
+TIMESTAMP: HLS-REPORT: initialize report directories: 2026-11-27 15:07:31 -03
+# if { $has_synth || $has_impl } {
+#   # synth properties setting
+#   set_property -name {STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS} -value {-mode out_of_context} -objects [get_runs synth_1]
+#   set ip_inst [get_ips -quiet ${bd_design_name}*${bd_inst_name}*]
+#   if { ![llength $ip_inst] } {
+#       error "Cannot find HLS IP instance: ${bd_design_name}*${bd_inst_name}*"
+#   }
+#   set synth_run [get_runs -filter {IS_SYNTHESIS == 1} ${ip_inst}*]
+#   if { ![llength $synth_run] } {
+#       error "Cannot find synth run for HLS IP: ${ip_inst}*"
+#   }
+# 
+#   if { [llength $synth_design_args] } {
+#       set_property -name {STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS} -value $synth_design_args -objects $synth_run
+#   }
+# 
+#   if { [llength $synth_props] } {
+#     set_property -dict $synth_props $synth_run
+#   }
+# 
+#   # launch run synth
+#   launch_runs synth_1
+#   wait_on_run synth_1
+#   # synth reports
+#   hls_vivado_reports_synth synth_1 $report_options
+#   if { $synth_dcp ne "" } {
+#     file mkdir [file dirname $synth_dcp]
+#     set run_dcp [glob -nocomplain [get_property DIRECTORY $synth_run]/*.dcp]
+#     if { [llength $run_dcp] != 1 } { error "Cannot find single dcp file for run $synth_run" }
+#     file copy -force $run_dcp $synth_dcp
+#   }
+# }
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: bd_0_hls_inst_0
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Fri Nov 27 15:07:31 2026] Launched bd_0_hls_inst_0_synth_1...
+Run output will be captured here: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/runme.log
+[Fri Nov 27 15:07:31 2026] Launched synth_1...
+Run output will be captured here: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/runme.log
+[Fri Nov 27 15:07:31 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log bd_0_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bd_0_wrapper.tcl
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bd_0_wrapper.tcl -notrace
+INFO: Dispatch client connection id - 43607
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2023.2/data/ip'.
+Command: synth_design -top bd_0_wrapper -part xc7z020clg484-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 204647
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2042.016 ; gain = 395.742 ; free physical = 31309 ; free virtual = 55213
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bd_0_wrapper' [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hdl/bd_0_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'bd_0' [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.v:13]
+INFO: [Synth 8-6157] synthesizing module 'bd_0_hls_inst_0' [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/.Xil/Vivado-204568-ulisses-desktop/realtime/bd_0_hls_inst_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_0_hls_inst_0' (0#1) [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/.Xil/Vivado-204568-ulisses-desktop/realtime/bd_0_hls_inst_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bd_0' (0#1) [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'bd_0_wrapper' (0#1) [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hdl/bd_0_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2130.984 ; gain = 484.711 ; free physical = 31209 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2142.859 ; gain = 496.586 ; free physical = 31208 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2142.859 ; gain = 496.586 ; free physical = 31208 ; free virtual = 55114
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2142.859 ; gain = 0.000 ; free physical = 31208 ; free virtual = 55114
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0/bd_0_hls_inst_0_in_context.xdc] for cell 'bd_0_i/hls_inst'
+Finished Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0/bd_0_hls_inst_0_in_context.xdc] for cell 'bd_0_i/hls_inst'
+Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/ursa4_t3_top.xdc]
+Finished Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/ursa4_t3_top.xdc]
+Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2215.797 ; gain = 0.000 ; free physical = 31207 ; free virtual = 55113
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2215.832 ; gain = 0.000 ; free physical = 31207 ; free virtual = 55113
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31194 ; free virtual = 55100
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31194 ; free virtual = 55100
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for bd_0_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for bd_0_i/hls_inst. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31194 ; free virtual = 55100
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31191 ; free virtual = 55099
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31192 ; free virtual = 55100
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31189 ; free virtual = 55096
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31189 ; free virtual = 55096
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31190 ; free virtual = 55097
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------+----------+
+|      |BlackBox name   |Instances |
++------+----------------+----------+
+|1     |bd_0_hls_inst_0 |         1|
++------+----------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |bd_0_hls_inst |     1|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2215.832 ; gain = 496.586 ; free physical = 31207 ; free virtual = 55114
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2215.832 ; gain = 569.559 ; free physical = 31207 ; free virtual = 55114
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2215.832 ; gain = 0.000 ; free physical = 31207 ; free virtual = 55114
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2215.832 ; gain = 0.000 ; free physical = 31480 ; free virtual = 55387
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: cc1181e9
+INFO: [Common 17-83] Releasing license: Synthesis
+21 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 2215.832 ; gain = 880.090 ; free physical = 31480 ; free virtual = 55387
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1810.749; main = 1482.121; forked = 377.315
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3167.238; main = 2183.785; forked = 983.453
+INFO: [Common 17-1381] The checkpoint '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.runs/synth_1/bd_0_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file bd_0_wrapper_utilization_synth.rpt -pb bd_0_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 15:10:53 2026...
+[Fri Nov 27 15:11:04 2026] synth_1 finished
+wait_on_runs: Time (s): cpu = 00:03:04 ; elapsed = 00:03:33 . Memory (MB): peak = 1654.066 ; gain = 0.000 ; free physical = 32767 ; free virtual = 56665
+TIMESTAMP: HLS-REPORT: synthesis open_run: 2026-11-27 15:11:04 -03
+INFO: HLS-REPORT: Opening synthesis design database: open_run synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7z020clg484-1
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Project 1-454] Reading design checkpoint '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0.dcp' for cell 'bd_0_i/hls_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.3 . Memory (MB): peak = 1893.875 ; gain = 0.000 ; free physical = 32530 ; free virtual = 56437
+INFO: [Netlist 29-17] Analyzing 6400 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2023.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/ursa4_t3_top.xdc]
+Finished Parsing XDC File [/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/ursa4_t3_top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2031.199 ; gain = 0.000 ; free physical = 32353 ; free virtual = 56261
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2031.234 ; gain = 377.168 ; free physical = 32404 ; free virtual = 56312
+TIMESTAMP: HLS-REPORT: synthesis generate_reports_vivado: 2026-11-27 15:11:13 -03
+INFO: HLS-REPORT: Running report: report_utilization -file ./report/ursa4_t3_top_utilization_synth.rpt
+INFO: HLS-REPORT: Running report: report_utilization -hierarchical -hierarchical_depth 10 -file ./report/ursa4_t3_top_utilization_hierarchical_synth.rpt
+INFO: HLS-REPORT: Running report: report_timing_summary -file ./report/ursa4_t3_top_timing_synth.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "ap_clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:18 ; elapsed = 00:00:08 . Memory (MB): peak = 2823.336 ; gain = 792.102 ; free physical = 31743 ; free virtual = 55650
+INFO: HLS-REPORT: Running report: report_timing -max_paths 10 -file ./report/ursa4_t3_top_timing_paths_synth.rpt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+INFO: HLS-REPORT: Running report: report_design_analysis -file ./report/ursa4_t3_top_design_analysis_synth.rpt
+INFO: [Implflow 30-839]  
+INFO: HLS-REPORT: Running report: ::tclapp::xilinx::designutils::report_failfast -detailed_report synth -file ./report/ursa4_t3_top_failfast_synth.rpt
+ -I- design metrics completed in 2 seconds
+ -I- DONT_TOUCH metric completed in 0 seconds
+ -I- MARK_DEBUG metric completed in 0 seconds
+ -I- utilization metrics completed in 2 seconds
+ -I- control set metrics completed in 0 seconds
+ -I- methodology check metrics completed in 2 seconds
+ -I- average fanout metrics completed in 4 seconds (4 modules)
+ -I- Generated file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/report/synth.AVGFO.rpt
+ -I- non-FD high fanout nets completed in 2 seconds
+ -I- path budgeting metrics completed in 2 seconds
+#  +-----------------------------------------------------------------------------------------+
+#  | Design Summary                                                                          |
+#  | design_1                                                                                |
+#  | xc7z020clg484-1                                                                         |
+#  +-----------------------------------------------------------+-----------+--------+--------+
+#  | Criteria                                                  | Guideline | Actual | Status |
+#  +-----------------------------------------------------------+-----------+--------+--------+
+#  | LUT                                                       | 70%       | 70.28% | REVIEW |
+#  | FD                                                        | 50%       | 45.02% | OK     |
+#  | LUTRAM+SRL                                                | 25%       | 33.59% | REVIEW |
+#  | MUXF7                                                     | 15%       | 0.35%  | OK     |
+#  | LUT Combining                                             | 20%       | 5.44%  | OK     |
+#  | DSP                                                       | 80%       | 98.18% | REVIEW |
+#  | RAMB/FIFO                                                 | 80%       | 20.36% | OK     |
+#  | DSP+RAMB+URAM (Avg)                                       | 70%       | 59.27% | OK     |
+#  | BUFGCE* + BUFGCTRL                                        | 24        | 0      | OK     |
+#  | DONT_TOUCH (cells/nets)                                   | 0         | 0      | OK     |
+#  | MARK_DEBUG (nets)                                         | 0         | 0      | OK     |
+#  | Control Sets                                              | 998       | 356    | OK     |
+#  | Average Fanout for modules > 100k cells                   | 4         | 2.44   | OK     |
+#  | Max Average Fanout for modules > 100k cells               | 4         | 2.44   | OK     |
+#  | Non-FD high fanout nets > 10k loads                       | 0         | 0      | OK     |
+#  +-----------------------------------------------------------+-----------+--------+--------+
+#  | TIMING-6 (No common primary clock between related clocks) | 0         | 0      | OK     |
+#  | TIMING-7 (No common node between related clocks)          | 0         | 0      | OK     |
+#  | TIMING-8 (No common period between related clocks)        | 0         | 0      | OK     |
+#  | TIMING-14 (LUT on the clock tree)                         | 0         | 0      | OK     |
+#  | TIMING-35 (No common node in paths with the same clock)   | 0         | 0      | OK     |
+#  +-----------------------------------------------------------+-----------+--------+--------+
+#  | Number of paths above max LUT budgeting (0.575ns)         | 0         | 0      | OK     |
+#  | Number of paths above max Net budgeting (0.403ns)         | 0         | 0      | OK     |
+#  +-----------------------------------------------------------+-----------+--------+--------+
+ -I- Generated file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/report/ursa4_t3_top_failfast_synth.rpt
+ -I- Number of criteria to review: 3
+ -I- This report should be run before placing the design and uses conservative guidelines beyond which runtime and timing closure will likely be more challenging
+ -I- report_failfast completed in 14 seconds
+TIMESTAMP: HLS-REPORT: synthesis gen_data_dict_vivado: 2026-11-27 15:11:37 -03
+TIMESTAMP: HLS-REPORT: synth extract_util_hier: 2026-11-27 15:11:37 -03
+TIMESTAMP: HLS-REPORT: synth get_cell_hier_data: 2026-11-27 15:11:37 -03
+TIMESTAMP: HLS-REPORT: synth get_timing_paths: 2026-11-27 15:11:38 -03
+TIMESTAMP: HLS-REPORT: synth process timing paths: 2026-11-27 15:11:38 -03
+TIMESTAMP: HLS-REPORT: synth get_all_vv_rpt_files: 2026-11-27 15:11:38 -03
+TIMESTAMP: HLS-REPORT: synthesis write_reports_vivado: 2026-11-27 15:11:38 -03
+HLS EXTRACTION: synth area_totals:  0 53200 106400 220 280 0 0
+HLS EXTRACTION: synth area_current: 0 37391 47901 216 57 0 5844 0 0 0
+HLS EXTRACTION: synth resources_dict: AVAIL_LUT 53200 LUT 37391 AVAIL_FF 106400 FF 47901 AVAIL_DSP 220 DSP 216 AVAIL_BRAM 280 BRAM 57 AVAIL_URAM 0 URAM 0 LATCH 0 SRL 5844 AVAIL_CLB 0 CLB 0
+INFO: HLS-REPORT: generated /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/verilog/report/vivado_syn.xml
+INFO: HLS-REPORT: generated /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f200/hls/impl/report/verilog/ursa4_t3_top_export.rpt
+
+
+Implementation tool: Xilinx Vivado v.2023.2
+Project:             ursa4_l2_16x8_8x8_6x4_f200
+Solution:            hls
+Device target:       xc7z020-clg484-1
+Report date:         Fri Nov 27 15:11:38 -03 2026
+
+#=== Post-Synthesis Resource usage ===
+SLICE:            0
+LUT:          37391
+FF:           47901
+DSP:            216
+BRAM:            57
+URAM:             0
+LATCH:            0
+SRL:           5844
+CLB:              0
+
+#=== Final timing ===
+CP required:                     5.000
+CP achieved post-synthesis:      5.507
+Timing not met
+
+TIMESTAMP: HLS-REPORT: synthesis end: 2026-11-27 15:11:38 -03
+# if { $has_impl } {
+#   # launch run impl
+#   if { [llength $impl_props] } {
+#     set_property -dict $impl_props [get_runs impl_1]
+#   }
+#   launch_runs impl_1
+#   wait_on_run impl_1
+#   # impl reports
+#   hls_vivado_reports_impl impl_1 $report_options
+# }
+# hls_vivado_reports_finalize $report_options
+TIMESTAMP: HLS-REPORT: all reports complete: 2026-11-27 15:11:38 -03
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 15:11:38 2026...
+INFO: [HLS 200-802] Generated output file ursa4_l2_16x8_8x8_6x4_f200/ursa4_t3_top.zip
+INFO: [HLS 200-111] Finished Command export_design CPU user time: 278.32 seconds. CPU system time: 15.9 seconds. Elapsed time: 305.75 seconds; current allocated memory: 35.594 MB.
+INFO: [HLS 200-1510] Running: close_project 
+INFO: [HLS 200-112] Total CPU user time: 279.07 seconds. Total CPU system time: 16.13 seconds. Total elapsed time: 306.59 seconds; peak allocated memory: 276.652 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Fri Nov 27 15:11:49 2026...
+INFO: [vitis-run 60-791] Total elapsed time: 0h 5m 9s

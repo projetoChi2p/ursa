@@ -1,0 +1,567 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (lin64) Build 4029153 Fri Oct 13 20:13:54 MDT 2023
+| Date         : Fri Nov 27 14:41:31 2026
+| Host         : ulisses-desktop running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_timing -max_paths 10 -file ./report/ursa4_t3_top_timing_paths_synth.rpt
+| Design       : bd_0_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.469ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_15_reg_641_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_reg_687_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        5.290ns  (logic 2.407ns (45.501%)  route 2.883ns (54.499%))
+  Logic Levels:           7  (CARRY4=4 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_15_reg_641_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_15_reg_641_reg[1]/Q
+                         net (fo=5, unplaced)         0.769     2.260    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_17_reg_682_reg[15][1]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.579 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_3_i_fu_299_p2_carry_i_4/O
+                         net (fo=1, unplaced)         0.000     2.579    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152_n_275
+                         CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.576     3.155 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_3_i_fu_299_p2_carry/CO[3]
+                         net (fo=1, unplaced)         0.009     3.164    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_3_i_fu_299_p2_carry_n_9
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.281 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_3_i_fu_299_p2_carry__0/CO[3]
+                         net (fo=33, unplaced)        0.990     4.271    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_17_reg_682_reg[15]_0[0]
+                         LUT3 (Prop_lut3_I1_O)        0.116     4.387 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_17_reg_682[2]_i_1/O
+                         net (fo=3, unplaced)         0.467     4.854    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_1_365_i_fu_166_reg[15]_2[2]
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.978 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_4_i_fu_311_p2_carry_i_3/O
+                         net (fo=1, unplaced)         0.639     5.617    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152_n_314
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     6.137 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_311_p2_carry/CO[3]
+                         net (fo=1, unplaced)         0.009     6.146    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_311_p2_carry_n_9
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.263 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_311_p2_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     6.263    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_311_p2
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_reg_687_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_reg_687_reg[0]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_D)       -0.150     7.732    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_reg_687_reg[0]
+  -------------------------------------------------------------------
+                         required time                          7.732    
+                         arrival time                          -6.263    
+  -------------------------------------------------------------------
+                         slack                                  1.469    
+
+Slack (MET) :             1.469ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_5_reg_630_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_reg_670_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        5.290ns  (logic 2.407ns (45.501%)  route 2.883ns (54.499%))
+  Logic Levels:           7  (CARRY4=4 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_5_reg_630_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/best_5_reg_630_reg[1]/Q
+                         net (fo=5, unplaced)         0.769     2.260    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_7_reg_665_reg[15][1]
+                         LUT4 (Prop_lut4_I1_O)        0.319     2.579 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_3_i_fu_281_p2_carry_i_4/O
+                         net (fo=1, unplaced)         0.000     2.579    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152_n_163
+                         CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.576     3.155 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_3_i_fu_281_p2_carry/CO[3]
+                         net (fo=1, unplaced)         0.009     3.164    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_3_i_fu_281_p2_carry_n_9
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     3.281 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_3_i_fu_281_p2_carry__0/CO[3]
+                         net (fo=33, unplaced)        0.990     4.271    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_7_reg_665_reg[15]_0[0]
+                         LUT3 (Prop_lut3_I1_O)        0.116     4.387 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/best_7_reg_665[2]_i_1/O
+                         net (fo=3, unplaced)         0.467     4.854    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_353_i_fu_142_reg[15]_2[2]
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.978 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_4_i_fu_293_p2_carry_i_3/O
+                         net (fo=1, unplaced)         0.639     5.617    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152_n_202
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     6.137 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_293_p2_carry/CO[3]
+                         net (fo=1, unplaced)         0.009     6.146    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_293_p2_carry_n_9
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     6.263 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_293_p2_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     6.263    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_293_p2
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_reg_670_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_reg_670_reg[0]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_D)       -0.150     7.732    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_reg_670_reg[0]
+  -------------------------------------------------------------------
+                         required time                          7.732    
+                         arrival time                          -6.263    
+  -------------------------------------------------------------------
+                         slack                                  1.469    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[3]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[3]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[3]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[3]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[4]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[4]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[4]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[4]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[5]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[5]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[5]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[5]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[6]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[6]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[6]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[6]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+Slack (MET) :             1.750ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[7]/R
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@3.497ns period=6.993ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            6.993ns  (ap_clk rise@6.993ns - ap_clk rise@0.000ns)
+  Data Path Delay:        4.635ns  (logic 1.185ns (25.566%)  route 3.450ns (74.434%))
+  Logic Levels:           4  (LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 7.917 - 6.993 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.973     0.973    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[5]/Q
+                         net (fo=7, unplaced)         0.776     2.267    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/Q[5]
+                         LUT4 (Prop_lut4_I1_O)        0.295     2.562 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3/O
+                         net (fo=2, unplaced)         0.913     3.475    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3_n_9
+                         LUT6 (Prop_lut6_I1_O)        0.124     3.599 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_reg_entry_proc_U0_ap_ready_i_2/O
+                         net (fo=5, unplaced)         0.477     4.076    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_sync_load_stage4_U0_ap_ready
+                         LUT6 (Prop_lut6_I1_O)        0.124     4.200 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/ap_CS_fsm[1]_i_3__3/O
+                         net (fo=3, unplaced)         0.467     4.667    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/ap_sync_grp_t3_block_fu_188_ap_ready
+                         LUT5 (Prop_lut5_I3_O)        0.124     4.791 r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1/O
+                         net (fo=9, unplaced)         0.817     5.608    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0_n_54
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[7]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)     6.993     6.993 r  
+                                                      0.000     6.993 r  ap_clk (IN)
+                         net (fo=52353, unset)        0.924     7.917    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/ap_clk
+                         FDRE                                         r  bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[7]/C
+                         clock pessimism              0.000     7.917    
+                         clock uncertainty           -0.035     7.882    
+                         FDRE (Setup_fdre_C_R)       -0.524     7.358    bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[7]
+  -------------------------------------------------------------------
+                         required time                          7.358    
+                         arrival time                          -5.608    
+  -------------------------------------------------------------------
+                         slack                                  1.750    
+
+
+
+

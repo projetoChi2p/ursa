@@ -1,0 +1,991 @@
+<profile>
+<RunData>
+  <RUN_TYPE>synth</RUN_TYPE>
+  <VIVADO_VERSION>v.2023.2</VIVADO_VERSION>
+  <ROOT_MODULE_CELL>bd_0_i/hls_inst</ROOT_MODULE_CELL>
+</RunData>
+<TimingReport>
+  <TargetClockPeriod>7.519</TargetClockPeriod>
+  <AchievedClockPeriod>6.656</AchievedClockPeriod>
+  <CLOCK_NAME>ap_clk</CLOCK_NAME>
+  <CP_FINAL>6.656</CP_FINAL>
+  <CP_ROUTE>NA</CP_ROUTE>
+  <CP_SYNTH>6.656</CP_SYNTH>
+  <CP_TARGET>7.519</CP_TARGET>
+  <SLACK_FINAL>0.863</SLACK_FINAL>
+  <SLACK_ROUTE></SLACK_ROUTE>
+  <SLACK_SYNTH>0.863</SLACK_SYNTH>
+  <TIMING_MET>TRUE</TIMING_MET>
+  <TNS_FINAL>0.000</TNS_FINAL>
+  <TNS_ROUTE>NA</TNS_ROUTE>
+  <TNS_SYNTH>0.000</TNS_SYNTH>
+  <WNS_FINAL>0.863</WNS_FINAL>
+  <WNS_ROUTE>NA</WNS_ROUTE>
+  <WNS_SYNTH>0.863</WNS_SYNTH>
+</TimingReport>
+<AreaReport>
+  <Resources>
+    <BRAM>57</BRAM>
+    <CLB>0</CLB>
+    <DSP>216</DSP>
+    <FF>51297</FF>
+    <LATCH>0</LATCH>
+    <LUT>31932</LUT>
+    <SRL>857</SRL>
+    <URAM>0</URAM>
+  </Resources>
+  <AvailableResources>
+    <BRAM>280</BRAM>
+    <CLB>0</CLB>
+    <DSP>220</DSP>
+    <FF>106400</FF>
+    <LUT>53200</LUT>
+    <URAM>0</URAM>
+  </AvailableResources>
+</AreaReport>
+<RtlModules>
+  <RtlModule CELL="inst" DEPTH="0" FILE_NAME="bd_0_hls_inst_0.v" ORIG_REF_NAME="ursa4_t3_top" TOP_CELL="bd_0_i/hls_inst/inst">
+    <SubModules count="5">ap_s_axi_U control_s_axi_U grp_t3_block_fu_188 img_m_axi_U res_m_axi_U</SubModules>
+    <Resources BRAM="57" DSP="216" FF="51297" LUT="31932" LogicLUT="31075" RAMB18="23" RAMB36="17" SRL="857"/>
+    <LocalResources FF="104" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/ap_s_axi_U" BINDMODULE="ursa4_t3_top_ap_s_axi" DEPTH="1" FILE_NAME="ursa4_t3_top.v" ORIG_REF_NAME="ursa4_t3_top_ap_s_axi">
+    <Resources FF="62" LUT="59" LogicLUT="59"/>
+  </RtlModule>
+  <RtlModule CELL="inst/control_s_axi_U" BINDMODULE="ursa4_t3_top_control_s_axi" DEPTH="1" FILE_NAME="ursa4_t3_top.v" ORIG_REF_NAME="ursa4_t3_top_control_s_axi">
+    <Resources FF="106" LUT="73" LogicLUT="73"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188" DEPTH="1" FILE_NAME="ursa4_t3_top.v" ORIG_REF_NAME="ursa4_t3_top_t3_block">
+    <SubModules count="1">dataflow_in_loop_PASS_1_U0</SubModules>
+    <Resources BRAM="53" DSP="216" FF="49625" LUT="30721" LogicLUT="30099" RAMB18="23" RAMB36="15" SRL="622"/>
+    <LocalResources FF="18" LUT="12" LogicLUT="12"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0" DEPTH="2" FILE_NAME="ursa4_t3_top_t3_block.v" ORIG_REF_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1">
+    <SubModules count="12">conv_stage_16_8_16_4_32_16_2_212_5_U0 conv_stage_6_4_6_16_8_8_1_52_7_U0 conv_stage_8_8_16_16_16_8_2_172_6_U0 f0_U f1_U f2_U f3_U load_stage4_U0 p_c_channel_U pool_stage8_U0 res2_c_U slot_mask_val_c_channel_U</SubModules>
+    <Resources BRAM="53" DSP="216" FF="49607" LUT="30709" LogicLUT="30087" RAMB18="23" RAMB36="15" SRL="622"/>
+    <LocalResources FF="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5">
+    <SubModules count="145">grp_init_2_fu_7604 mul_25ns_7s_32_4_1_U2311 mul_25ns_8s_33_4_1_U2184 mul_25ns_8s_33_4_1_U2185 mul_25ns_8s_33_4_1_U2186 mul_25ns_8s_33_4_1_U2187 mul_25ns_8s_33_4_1_U2188 mul_25ns_8s_33_4_1_U2189 mul_25ns_8s_33_4_1_U2190 mul_25ns_8s_33_4_1_U2191 mul_25ns_8s_33_4_1_U2192 mul_25ns_8s_33_4_1_U2193 mul_25ns_8s_33_4_1_U2194 mul_25ns_8s_33_4_1_U2195 mul_25ns_8s_33_4_1_U2196 mul_25ns_8s_33_4_1_U2197 mul_25ns_8s_33_4_1_U2198 mul_25ns_8s_33_4_1_U2199 mul_25ns_8s_33_4_1_U2200 mul_25ns_8s_33_4_1_U2201 mul_25ns_8s_33_4_1_U2202 mul_25ns_8s_33_4_1_U2203 mul_25ns_8s_33_4_1_U2204 mul_25ns_8s_33_4_1_U2205 mul_25ns_8s_33_4_1_U2206 mul_25ns_8s_33_4_1_U2207 mul_25ns_8s_33_4_1_U2208 mul_25ns_8s_33_4_1_U2209 mul_25ns_8s_33_4_1_U2210 mul_25ns_8s_33_4_1_U2211 mul_25ns_8s_33_4_1_U2212 mul_25ns_8s_33_4_1_U2213 mul_25ns_8s_33_4_1_U2214 mul_25ns_8s_33_4_1_U2215 mul_25ns_8s_33_4_1_U2216 mul_25ns_8s_33_4_1_U2217 mul_25ns_8s_33_4_1_U2218 mul_25ns_8s_33_4_1_U2219 mul_25ns_8s_33_4_1_U2220 mul_25ns_8s_33_4_1_U2221 mul_25ns_8s_33_4_1_U2222 mul_25ns_8s_33_4_1_U2223 mul_25ns_8s_33_4_1_U2224 mul_25ns_8s_33_4_1_U2225 mul_25ns_8s_33_4_1_U2226 mul_25ns_8s_33_4_1_U2227 mul_25ns_8s_33_4_1_U2228 mul_25ns_8s_33_4_1_U2229 mul_25ns_8s_33_4_1_U2230 mul_25ns_8s_33_4_1_U2231 mul_25ns_8s_33_4_1_U2232 mul_25ns_8s_33_4_1_U2233 mul_25ns_8s_33_4_1_U2234 mul_25ns_8s_33_4_1_U2235 mul_25ns_8s_33_4_1_U2236 mul_25ns_8s_33_4_1_U2237 mul_25ns_8s_33_4_1_U2238 mul_25ns_8s_33_4_1_U2239 mul_25ns_8s_33_4_1_U2240 mul_25ns_8s_33_4_1_U2241 mul_25ns_8s_33_4_1_U2242 mul_25ns_8s_33_4_1_U2243 mul_25ns_8s_33_4_1_U2244 mul_25ns_8s_33_4_1_U2245 mul_25ns_8s_33_4_1_U2246 mul_25ns_8s_33_4_1_U2247 mul_25ns_8s_33_4_1_U2248 mul_25ns_8s_33_4_1_U2249 mul_25ns_8s_33_4_1_U2250 mul_25ns_8s_33_4_1_U2251 mul_25ns_8s_33_4_1_U2252 mul_25ns_8s_33_4_1_U2253 mul_25ns_8s_33_4_1_U2254 mul_25ns_8s_33_4_1_U2255 mul_25ns_8s_33_4_1_U2256 mul_25ns_8s_33_4_1_U2257 mul_25ns_8s_33_4_1_U2258 mul_25ns_8s_33_4_1_U2259 mul_25ns_8s_33_4_1_U2260 mul_25ns_8s_33_4_1_U2261 mul_25ns_8s_33_4_1_U2262 mul_25ns_8s_33_4_1_U2263 mul_25ns_8s_33_4_1_U2264 mul_25ns_8s_33_4_1_U2265 mul_25ns_8s_33_4_1_U2266 mul_25ns_8s_33_4_1_U2267 mul_25ns_8s_33_4_1_U2268 mul_25ns_8s_33_4_1_U2269 mul_25ns_8s_33_4_1_U2270 mul_25ns_8s_33_4_1_U2271 mul_25ns_8s_33_4_1_U2272 mul_25ns_8s_33_4_1_U2273 mul_25ns_8s_33_4_1_U2274 mul_25ns_8s_33_4_1_U2275 mul_25ns_8s_33_4_1_U2276 mul_25ns_8s_33_4_1_U2277 mul_25ns_8s_33_4_1_U2278 mul_25ns_8s_33_4_1_U2279 mul_25ns_8s_33_4_1_U2280 mul_25ns_8s_33_4_1_U2281 mul_25ns_8s_33_4_1_U2282 mul_25ns_8s_33_4_1_U2283 mul_25ns_8s_33_4_1_U2284 mul_25ns_8s_33_4_1_U2285 mul_25ns_8s_33_4_1_U2286 mul_25ns_8s_33_4_1_U2287 mul_25ns_8s_33_4_1_U2288 mul_25ns_8s_33_4_1_U2289 mul_25ns_8s_33_4_1_U2290 mul_25ns_8s_33_4_1_U2291 mul_25ns_8s_33_4_1_U2292 mul_25ns_8s_33_4_1_U2293 mul_25ns_8s_33_4_1_U2294 mul_25ns_8s_33_4_1_U2295 mul_25ns_8s_33_4_1_U2296 mul_25ns_8s_33_4_1_U2297 mul_25ns_8s_33_4_1_U2298 mul_25ns_8s_33_4_1_U2299 mul_25ns_8s_33_4_1_U2300 mul_25ns_8s_33_4_1_U2301 mul_25ns_8s_33_4_1_U2302 mul_25ns_8s_33_4_1_U2303 mul_25ns_8s_33_4_1_U2304 mul_25ns_8s_33_4_1_U2305 mul_25ns_8s_33_4_1_U2306 mul_25ns_8s_33_4_1_U2307 mul_25ns_8s_33_4_1_U2308 mul_25ns_8s_33_4_1_U2309 mul_25ns_8s_33_4_1_U2310 p_ZL5t3_w1_0_U p_ZL5t3_w1_10_U p_ZL5t3_w1_11_U p_ZL5t3_w1_12_U p_ZL5t3_w1_13_U p_ZL5t3_w1_14_U p_ZL5t3_w1_15_U p_ZL5t3_w1_1_U p_ZL5t3_w1_2_U p_ZL5t3_w1_3_U p_ZL5t3_w1_4_U p_ZL5t3_w1_5_U p_ZL5t3_w1_6_U p_ZL5t3_w1_7_U p_ZL5t3_w1_8_U p_ZL5t3_w1_9_U</SubModules>
+    <Resources DSP="128" FF="30417" LUT="17252" LogicLUT="16935" SRL="317"/>
+    <LocalResources FF="26057" LUT="16730" LogicLUT="16541" SRL="189"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_init_2">
+    <SubModules count="3">grp_init_2_Pipeline_VITIS_LOOP_78_1_fu_2182 grp_init_2_Pipeline_VITIS_LOOP_83_4_fu_3722 grp_init_2_Pipeline_VITIS_LOOP_86_6_fu_4238</SubModules>
+    <Resources FF="25" LUT="84" LogicLUT="84"/>
+    <LocalResources FF="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_78_1_fu_2182" DEPTH="5" FILE_NAME="ursa4_t3_top_init_2.v" ORIG_REF_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_78_1">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="7" LUT="67" LogicLUT="67"/>
+    <LocalResources FF="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_78_1_fu_2182/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_78_1.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="67" LogicLUT="67"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_83_4_fu_3722" DEPTH="5" FILE_NAME="ursa4_t3_top_init_2.v" ORIG_REF_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_83_4">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="7" LUT="12" LogicLUT="12"/>
+    <LocalResources FF="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_83_4_fu_3722/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_83_4.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="12" LogicLUT="12"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_86_6_fu_4238" DEPTH="5" FILE_NAME="ursa4_t3_top_init_2.v" ORIG_REF_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_86_6">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="6" LUT="5" LogicLUT="5"/>
+    <LocalResources FF="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/grp_init_2_fu_7604/grp_init_2_Pipeline_VITIS_LOOP_86_6_fu_4238/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_2_Pipeline_VITIS_LOOP_86_6.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_7s_32_4_1_U2311" BINDMODULE="ursa4_t3_top_mul_25ns_7s_32_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_7s_32_4_1">
+    <Resources DSP="1" FF="33" LUT="5" LogicLUT="4" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2184" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2185" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2186" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2187" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2188" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2189" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2190" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2191" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2192" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2193" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2194" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2195" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2196" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2197" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2198" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2199" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2200" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2201" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2202" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2203" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2204" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2205" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2206" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2207" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2208" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2209" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2210" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2211" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2212" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2213" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2214" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2215" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2216" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2217" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2218" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2219" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2220" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2221" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2222" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2223" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2224" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2225" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2226" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2227" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2228" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2229" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2230" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2231" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2232" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2233" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2234" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2235" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2236" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2237" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2238" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2239" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2240" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2241" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2242" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2243" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2244" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2245" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2246" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2247" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2248" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2249" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2250" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2251" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2252" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2253" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2254" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2255" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2256" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2257" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2258" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2259" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2260" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2261" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2262" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2263" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2264" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2265" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2266" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2267" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2268" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2269" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2270" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2271" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2272" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2273" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2274" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2275" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2276" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2277" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2278" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2279" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2280" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2281" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2282" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2283" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2284" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2285" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2286" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2287" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2288" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2289" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2290" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2291" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2292" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2293" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2294" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2295" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2296" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2297" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2298" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2299" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2300" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2301" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2302" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2303" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2304" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2305" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2306" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2307" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2308" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2309" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/mul_25ns_8s_33_4_1_U2310" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_0_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_0_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_0_ROM_AUTO_1R">
+    <Resources FF="7" LUT="14" LogicLUT="14"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_10_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_10_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_10_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_11_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_11_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_11_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_12_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_12_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_12_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_13_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_13_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_13_ROM_AUTO_1R">
+    <Resources FF="8" LUT="10" LogicLUT="10"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_14_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_14_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_14_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_15_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_15_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_15_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_1_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_1_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_1_ROM_AUTO_1R">
+    <Resources FF="7" LUT="7" LogicLUT="7"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_2_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_2_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_2_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_3_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_3_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_3_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_4_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_4_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_4_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_5_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_5_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_5_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_6_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_6_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_6_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_7_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_7_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_7_ROM_AUTO_1R">
+    <Resources FF="6" LUT="9" LogicLUT="9"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_8_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_8_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_8_ROM_AUTO_1R">
+    <Resources FF="7" LUT="11" LogicLUT="11"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_16_8_16_4_32_16_2_212_5_U0/p_ZL5t3_w1_9_U" BINDMODULE="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_9_ROM_AUTO_1R" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_9_ROM_AUTO_1R">
+    <Resources FF="6" LUT="9" LogicLUT="9"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7">
+    <SubModules count="25">grp_init_1_fu_1762 mul_25ns_8s_33_4_1_U3830 mul_25ns_8s_33_4_1_U3831 mul_25ns_8s_33_4_1_U3832 mul_25ns_8s_33_4_1_U3833 mul_25ns_8s_33_4_1_U3834 mul_25ns_8s_33_4_1_U3835 mul_25ns_8s_33_4_1_U3836 mul_25ns_8s_33_4_1_U3837 mul_25ns_8s_33_4_1_U3838 mul_25ns_8s_33_4_1_U3839 mul_25ns_8s_33_4_1_U3840 mul_25ns_8s_33_4_1_U3841 mul_25ns_8s_33_4_1_U3842 mul_25ns_8s_33_4_1_U3843 mul_25ns_8s_33_4_1_U3844 mul_25ns_8s_33_4_1_U3845 mul_25ns_8s_33_4_1_U3846 mul_25ns_8s_33_4_1_U3847 mul_25ns_8s_33_4_1_U3848 mul_25ns_8s_33_4_1_U3849 mul_25ns_8s_33_4_1_U3850 mul_25ns_8s_33_4_1_U3851 mul_25ns_8s_33_4_1_U3852 mul_25ns_8s_33_4_1_U3853</SubModules>
+    <Resources BRAM="6" DSP="24" FF="5993" LUT="3512" LogicLUT="3460" RAMB18="6" SRL="52"/>
+    <LocalResources BRAM="6" FF="5181" LUT="3443" LogicLUT="3415" RAMB18="6" SRL="28"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_init_1">
+    <SubModules count="3">grp_init_1_Pipeline_VITIS_LOOP_78_1_fu_398 grp_init_1_Pipeline_VITIS_LOOP_83_4_fu_690 grp_init_1_Pipeline_VITIS_LOOP_86_6_fu_766</SubModules>
+    <Resources FF="20" LUT="18" LogicLUT="18"/>
+    <LocalResources FF="5" LUT="1" LogicLUT="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_78_1_fu_398" DEPTH="5" FILE_NAME="ursa4_t3_top_init_1.v" ORIG_REF_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_78_1">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="5" LUT="5" LogicLUT="5"/>
+    <LocalResources FF="3" LUT="2" LogicLUT="2"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_78_1_fu_398/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_78_1.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="3" LogicLUT="3"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_83_4_fu_690" DEPTH="5" FILE_NAME="ursa4_t3_top_init_1.v" ORIG_REF_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_83_4">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="5" LUT="8" LogicLUT="8"/>
+    <LocalResources FF="3" LUT="2" LogicLUT="2"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_83_4_fu_690/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_83_4.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_86_6_fu_766" DEPTH="5" FILE_NAME="ursa4_t3_top_init_1.v" ORIG_REF_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_86_6">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="5" LUT="4" LogicLUT="4"/>
+    <LocalResources FF="3" LUT="2" LogicLUT="2"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/grp_init_1_fu_1762/grp_init_1_Pipeline_VITIS_LOOP_86_6_fu_766/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_1_Pipeline_VITIS_LOOP_86_6.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="2" LogicLUT="2"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3830" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="5" LogicLUT="4" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3831" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3832" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3833" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3834" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3835" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3836" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3837" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3838" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3839" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3840" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3841" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3842" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3843" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3844" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3845" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3846" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3847" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3848" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3849" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3850" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3851" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3852" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_6_4_6_16_8_8_1_52_7_U0/mul_25ns_8s_33_4_1_U3853" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6">
+    <SubModules count="65">grp_init_fu_3763 mul_25ns_8s_33_4_1_U3356 mul_25ns_8s_33_4_1_U3357 mul_25ns_8s_33_4_1_U3358 mul_25ns_8s_33_4_1_U3359 mul_25ns_8s_33_4_1_U3360 mul_25ns_8s_33_4_1_U3361 mul_25ns_8s_33_4_1_U3362 mul_25ns_8s_33_4_1_U3363 mul_25ns_8s_33_4_1_U3364 mul_25ns_8s_33_4_1_U3365 mul_25ns_8s_33_4_1_U3366 mul_25ns_8s_33_4_1_U3367 mul_25ns_8s_33_4_1_U3368 mul_25ns_8s_33_4_1_U3369 mul_25ns_8s_33_4_1_U3370 mul_25ns_8s_33_4_1_U3371 mul_25ns_8s_33_4_1_U3372 mul_25ns_8s_33_4_1_U3373 mul_25ns_8s_33_4_1_U3374 mul_25ns_8s_33_4_1_U3375 mul_25ns_8s_33_4_1_U3376 mul_25ns_8s_33_4_1_U3377 mul_25ns_8s_33_4_1_U3378 mul_25ns_8s_33_4_1_U3379 mul_25ns_8s_33_4_1_U3380 mul_25ns_8s_33_4_1_U3381 mul_25ns_8s_33_4_1_U3382 mul_25ns_8s_33_4_1_U3383 mul_25ns_8s_33_4_1_U3384 mul_25ns_8s_33_4_1_U3385 mul_25ns_8s_33_4_1_U3386 mul_25ns_8s_33_4_1_U3387 mul_25ns_8s_33_4_1_U3388 mul_25ns_8s_33_4_1_U3389 mul_25ns_8s_33_4_1_U3390 mul_25ns_8s_33_4_1_U3391 mul_25ns_8s_33_4_1_U3392 mul_25ns_8s_33_4_1_U3393 mul_25ns_8s_33_4_1_U3394 mul_25ns_8s_33_4_1_U3395 mul_25ns_8s_33_4_1_U3396 mul_25ns_8s_33_4_1_U3397 mul_25ns_8s_33_4_1_U3398 mul_25ns_8s_33_4_1_U3399 mul_25ns_8s_33_4_1_U3400 mul_25ns_8s_33_4_1_U3401 mul_25ns_8s_33_4_1_U3402 mul_25ns_8s_33_4_1_U3403 mul_25ns_8s_33_4_1_U3404 mul_25ns_8s_33_4_1_U3405 mul_25ns_8s_33_4_1_U3406 mul_25ns_8s_33_4_1_U3407 mul_25ns_8s_33_4_1_U3408 mul_25ns_8s_33_4_1_U3409 mul_25ns_8s_33_4_1_U3410 mul_25ns_8s_33_4_1_U3411 mul_25ns_8s_33_4_1_U3412 mul_25ns_8s_33_4_1_U3413 mul_25ns_8s_33_4_1_U3414 mul_25ns_8s_33_4_1_U3415 mul_25ns_8s_33_4_1_U3416 mul_25ns_8s_33_4_1_U3417 mul_25ns_8s_33_4_1_U3418 mul_25ns_8s_33_4_1_U3419</SubModules>
+    <Resources BRAM="16" DSP="64" FF="11960" LUT="8179" LogicLUT="8003" RAMB18="16" SRL="176"/>
+    <LocalResources BRAM="16" FF="9825" LUT="7982" LogicLUT="7870" RAMB18="16" SRL="112"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_init">
+    <SubModules count="3">grp_init_Pipeline_VITIS_LOOP_78_1_fu_1030 grp_init_Pipeline_VITIS_LOOP_83_4_fu_1802 grp_init_Pipeline_VITIS_LOOP_86_6_fu_1934</SubModules>
+    <Resources FF="23" LUT="47" LogicLUT="47"/>
+    <LocalResources FF="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_78_1_fu_1030" DEPTH="5" FILE_NAME="ursa4_t3_top_init.v" ORIG_REF_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_78_1">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="6" LUT="31" LogicLUT="31"/>
+    <LocalResources FF="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_78_1_fu_1030/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_78_1.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="31" LogicLUT="31"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_83_4_fu_1802" DEPTH="5" FILE_NAME="ursa4_t3_top_init.v" ORIG_REF_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_83_4">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="6" LUT="10" LogicLUT="10"/>
+    <LocalResources FF="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_83_4_fu_1802/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_83_4.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="10" LogicLUT="10"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_86_6_fu_1934" DEPTH="5" FILE_NAME="ursa4_t3_top_init.v" ORIG_REF_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_86_6">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="6" LUT="6" LogicLUT="6"/>
+    <LocalResources FF="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/grp_init_fu_3763/grp_init_Pipeline_VITIS_LOOP_86_6_fu_1934/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="6" FILE_NAME="ursa4_t3_top_init_Pipeline_VITIS_LOOP_86_6.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3356" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3357" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3358" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3359" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3360" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3361" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3362" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3363" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3364" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3365" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3366" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="3" LogicLUT="2" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3367" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3368" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3369" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3370" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3371" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3372" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3373" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3374" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3375" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3376" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3377" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3378" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3379" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3380" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3381" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3382" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3383" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3384" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3385" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3386" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3387" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3388" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3389" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3390" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3391" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3392" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3393" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3394" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3395" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3396" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3397" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3398" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3399" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3400" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3401" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3402" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3403" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3404" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3405" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3406" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3407" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3408" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3409" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3410" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3411" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3412" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3413" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3414" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3415" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3416" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3417" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3418" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="2" LogicLUT="1" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/conv_stage_8_8_16_16_16_8_2_172_6_U0/mul_25ns_8s_33_4_1_U3419" BINDMODULE="ursa4_t3_top_mul_25ns_8s_33_4_1" DEPTH="4" FILE_NAME="ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6.v" ORIG_REF_NAME="ursa4_t3_top_mul_25ns_8s_33_4_1">
+    <Resources DSP="1" FF="33" LUT="13" LogicLUT="12" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/f0_U" BINDMODULE="ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W">
+    <Resources BRAM="15" FF="6" LUT="261" LogicLUT="261" RAMB18="1" RAMB36="7"/>
+    <LocalResources FF="6" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/f1_U" BINDMODULE="ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W">
+    <Resources BRAM="8" FF="6" LUT="133" LogicLUT="133" RAMB36="4"/>
+    <LocalResources FF="6" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/f2_U" BINDMODULE="ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W">
+    <Resources BRAM="4" FF="6" LUT="134" LogicLUT="134" RAMB36="2"/>
+    <LocalResources FF="6" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/f3_U" BINDMODULE="ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W">
+    <Resources BRAM="4" FF="6" LUT="6" LogicLUT="6" RAMB36="2"/>
+    <LocalResources FF="6" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_load_stage4">
+    <SubModules count="1">flow_control_loop_pipe_U</SubModules>
+    <Resources FF="618" LUT="555" LogicLUT="528" SRL="27"/>
+    <LocalResources FF="617" LUT="526" LogicLUT="499" SRL="27"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="4" FILE_NAME="ursa4_t3_top_load_stage4.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe">
+    <Resources FF="1" LUT="29" LogicLUT="29"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/p_c_channel_U" BINDMODULE="ursa4_t3_top_fifo_w9_d5_S" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_fifo_w9_d5_S">
+    <Resources FF="6" LUT="16" LogicLUT="8" SRL="8"/>
+    <LocalResources FF="6" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_pool_stage8">
+    <SubModules count="2">grp_pool_stage8_Pipeline_PL_fu_152 grp_pool_stage8_Pipeline_WR_fu_170</SubModules>
+    <Resources FF="572" LUT="603" LogicLUT="598" SRL="5"/>
+    <LocalResources FF="130" LUT="47" LogicLUT="46" SRL="1"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152" DEPTH="4" FILE_NAME="ursa4_t3_top_pool_stage8.v" ORIG_REF_NAME="ursa4_t3_top_pool_stage8_Pipeline_PL">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="372" LUT="520" LogicLUT="516" SRL="4"/>
+    <LocalResources FF="370" LUT="502" LogicLUT="498" SRL="4"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="5" FILE_NAME="ursa4_t3_top_pool_stage8_Pipeline_PL.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="18" LogicLUT="18"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_WR_fu_170" DEPTH="4" FILE_NAME="ursa4_t3_top_pool_stage8.v" ORIG_REF_NAME="ursa4_t3_top_pool_stage8_Pipeline_WR">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+    <Resources FF="70" LUT="36" LogicLUT="36"/>
+    <LocalResources FF="68" LUT="5" LogicLUT="5"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_WR_fu_170/flow_control_loop_pipe_sequential_init_U" BINDMODULE="ursa4_t3_top_flow_control_loop_pipe" DEPTH="5" FILE_NAME="ursa4_t3_top_pool_stage8_Pipeline_WR.v" ORIG_REF_NAME="ursa4_t3_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="31" LogicLUT="31"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/res2_c_U" BINDMODULE="ursa4_t3_top_fifo_w32_d6_S" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_fifo_w32_d6_S">
+    <Resources FF="6" LUT="42" LogicLUT="13" SRL="29"/>
+    <LocalResources FF="6" LUT="10" LogicLUT="10"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/slot_mask_val_c_channel_U" BINDMODULE="ursa4_t3_top_fifo_w8_d5_S" DEPTH="3" FILE_NAME="ursa4_t3_top_dataflow_in_loop_PASS_1.v" ORIG_REF_NAME="ursa4_t3_top_fifo_w8_d5_S">
+    <Resources FF="6" LUT="16" LogicLUT="8" SRL="8"/>
+    <LocalResources FF="6" LUT="6" LogicLUT="6"/>
+  </RtlModule>
+  <RtlModule CELL="inst/img_m_axi_U" BINDMODULE="ursa4_t3_top_img_m_axi" DEPTH="1" FILE_NAME="ursa4_t3_top.v" ORIG_REF_NAME="ursa4_t3_top_img_m_axi">
+    <Resources BRAM="2" FF="652" LUT="462" LogicLUT="401" RAMB36="1" SRL="61"/>
+  </RtlModule>
+  <RtlModule CELL="inst/res_m_axi_U" BINDMODULE="ursa4_t3_top_res_m_axi" DEPTH="1" FILE_NAME="ursa4_t3_top.v" ORIG_REF_NAME="ursa4_t3_top_res_m_axi">
+    <Resources BRAM="2" FF="748" LUT="615" LogicLUT="442" RAMB36="1" SRL="173"/>
+  </RtlModule>
+</RtlModules>
+<TimingPaths>
+  <TPATH DATAPATH_DELAY="6.422" DATAPATH_LOGIC_DELAY="2.451" DATAPATH_NET_DELAY="3.971" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_5_i_reg_721_reg[0]/D" LOGIC_LEVELS="8" MAX_FANOUT="33" SLACK="0.863" STARTPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_1_365_i_fu_166_reg[3]/C">
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_1_365_i_fu_166_reg[3]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="395"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_4_i_fu_447_p2_carry_i_11" PRIMITIVE_TYPE="LUT.others.LUT3" LINE_NUMBER="869"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_4_i_fu_447_p2_carry_i_3" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="893"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_447_p2_carry" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_4_i_fu_447_p2_carry__0" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_5_i_fu_461_p2_carry_i_14" PRIMITIVE_TYPE="LUT.others.LUT5" LINE_NUMBER="871"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_1_5_i_fu_461_p2_carry_i_3" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="895"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_5_i_fu_461_p2_carry" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_5_i_fu_461_p2_carry__0" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_1_5_i_reg_721_reg[0]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="518"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="6.422" DATAPATH_LOGIC_DELAY="2.451" DATAPATH_NET_DELAY="3.971" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_5_i_reg_705_reg[0]/D" LOGIC_LEVELS="8" MAX_FANOUT="33" SLACK="0.863" STARTPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_353_i_fu_142_reg[3]/C">
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/conv4_i_353_i_fu_142_reg[3]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="435"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_4_i_fu_378_p2_carry_i_11" PRIMITIVE_TYPE="LUT.others.LUT3" LINE_NUMBER="877"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_4_i_fu_378_p2_carry_i_3" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="903"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_378_p2_carry" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_4_i_fu_378_p2_carry__0" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_5_i_fu_392_p2_carry_i_14" PRIMITIVE_TYPE="LUT.others.LUT5" LINE_NUMBER="879"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/grp_pool_stage8_Pipeline_PL_fu_152/cmp_i_5_i_fu_392_p2_carry_i_3" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="905"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_5_i_fu_392_p2_carry" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_5_i_fu_392_p2_carry__0" PRIMITIVE_TYPE="CARRY.others.CARRY4" LINE_NUMBER="830"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/cmp_i_5_i_reg_705_reg[0]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="520"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="5.468" DATAPATH_LOGIC_DELAY="1.309" DATAPATH_NET_DELAY="4.159" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]/R" LOGIC_LEVELS="5" MAX_FANOUT="9" SLACK="1.443" STARTPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]/C">
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="471"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3" PRIMITIVE_TYPE="LUT.others.LUT5" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_input_count[8]_i_4" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="359"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_output_count[8]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="132"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="170"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[0]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="432"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="5.468" DATAPATH_LOGIC_DELAY="1.309" DATAPATH_NET_DELAY="4.159" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]/R" LOGIC_LEVELS="5" MAX_FANOUT="9" SLACK="1.443" STARTPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]/C">
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="471"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3" PRIMITIVE_TYPE="LUT.others.LUT5" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_input_count[8]_i_4" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="359"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_output_count[8]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="132"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="170"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[1]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="432"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="5.468" DATAPATH_LOGIC_DELAY="1.309" DATAPATH_NET_DELAY="4.159" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]/R" LOGIC_LEVELS="5" MAX_FANOUT="9" SLACK="1.443" STARTPOINT_PIN="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]/C">
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/n_fu_96_reg[4]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="471"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_3" PRIMITIVE_TYPE="LUT.others.LUT5" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/icmp_ln14_reg_328[0]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="756"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_input_count[8]_i_4" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="359"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/load_stage4_U0/flow_control_loop_pipe_U/loop_dataflow_output_count[8]_i_5" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="132"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/dataflow_in_loop_PASS_1_U0/pool_stage8_U0/loop_dataflow_output_count[8]_i_1" PRIMITIVE_TYPE="LUT.others.LUT6" LINE_NUMBER="170"/>
+    <CELL  NAME="bd_0_i/hls_inst/inst/grp_t3_block_fu_188/loop_dataflow_output_count_reg[2]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" LINE_NUMBER="432"/>
+  </TPATH>
+</TimingPaths>
+<VivadoReportFiles>
+  <ReportFile TYPE="design_analysis" PATH="verilog/report/ursa4_t3_top_design_analysis_synth.rpt"/>
+  <ReportFile TYPE="failfast" PATH="verilog/report/ursa4_t3_top_failfast_synth.rpt"/>
+  <ReportFile TYPE="timing" PATH="verilog/report/ursa4_t3_top_timing_synth.rpt"/>
+  <ReportFile TYPE="timing_paths" PATH="verilog/report/ursa4_t3_top_timing_paths_synth.rpt"/>
+  <ReportFile TYPE="utilization" PATH="verilog/report/ursa4_t3_top_utilization_synth.rpt"/>
+  <ReportFile TYPE="utilization_hierarchical" PATH="verilog/report/ursa4_t3_top_utilization_hierarchical_synth.rpt"/>
+</VivadoReportFiles>
+</profile>

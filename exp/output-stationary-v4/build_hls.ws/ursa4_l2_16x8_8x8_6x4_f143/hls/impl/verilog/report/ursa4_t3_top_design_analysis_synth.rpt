@@ -1,0 +1,87 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (lin64) Build 4029153 Fri Oct 13 20:13:54 MDT 2023
+| Date         : Fri Nov 27 14:41:32 2026
+| Host         : ulisses-desktop running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_design_analysis -file ./report/ursa4_t3_top_design_analysis_synth.rpt
+| Design       : bd_0_wrapper
+| Device       : xc7z020
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-1
+2. Logic Level Distribution
+3. Placer Final Level Congestion Reporting
+4. SLR Net Crossing Reporting
+
+1. Setup Path Characteristics 1-1
+---------------------------------
+
++---------------------------+------------------------------------------------------------------------------+
+|      Characteristics      |                                    Path #1                                   |
++---------------------------+------------------------------------------------------------------------------+
+| Requirement               | 6.993                                                                        |
+| Path Delay                | 5.290                                                                        |
+| Logic Delay               | 2.407(46%)                                                                   |
+| Net Delay                 | 2.883(54%)                                                                   |
+| Clock Skew                | -0.049                                                                       |
+| Slack                     | 1.469                                                                        |
+| Clock Uncertainty         | 0.035                                                                        |
+| Clock Relationship        | Safely Timed                                                                 |
+| Clock Delay Group         | Same Clock                                                                   |
+| Logic Levels              | 7                                                                            |
+| Routes                    | NA                                                                           |
+| Logical Path              | FDRE/C-(5)-LUT4-(1)-CARRY4-CARRY4-LUT3-(3)-LUT6-(1)-CARRY4-(1)-CARRY4-FDRE/D |
+| Start Point Clock         | ap_clk                                                                       |
+| End Point Clock           | ap_clk                                                                       |
+| DSP Block                 | None                                                                         |
+| RAM Registers             | None-None                                                                    |
+| IO Crossings              | 0                                                                            |
+| Config Crossings          | 0                                                                            |
+| SLR Crossings             | 0                                                                            |
+| PBlocks                   | 0                                                                            |
+| High Fanout               | 5                                                                            |
+| Dont Touch                | 0                                                                            |
+| Mark Debug                | 0                                                                            |
+| Start Point Pin Primitive | FDRE/C                                                                       |
+| End Point Pin Primitive   | FDRE/D                                                                       |
+| Start Point Pin           | best_15_reg_641_reg[1]/C                                                     |
+| End Point Pin             | cmp_i_1_4_i_reg_687_reg[0]/D                                                 |
++---------------------------+------------------------------------------------------------------------------+
+* Bounding box calculated as % of dimensions for the target device (308, 299)
+
+
+2. Logic Level Distribution
+---------------------------
+
++-----------------+-------------+----+----+-----+-----+-----+----+-----+----+----+----+
+| End Point Clock | Requirement |  1 |  2 |  3  |  4  |  5  |  6 |  7  |  8 |  9 | 10 |
++-----------------+-------------+----+----+-----+-----+-----+----+-----+----+----+----+
+| ap_clk          | 6.993ns     | 15 | 30 | 256 | 315 | 149 | 64 | 127 | 30 | 10 |  4 |
++-----------------+-------------+----+----+-----+-----+-----+----+-----+----+----+----+
+* Columns represent the logic levels per end point clock
+** Distribution is for top worst 1000 paths
+
+
+3. Placer Final Level Congestion Reporting
+------------------------------------------
+
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Congestion | Window | Combined LUTs | Avg LUT Input | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* The design has not been placed, hence congestion data is not available. The command report_design_analysis -congestion should be run only after place_design has completed.
+
+
+4. SLR Net Crossing Reporting
+-----------------------------
+
++------------+-----------------------------+
+| Cell Names | Number of Nets crossing SLR |
++------------+-----------------------------+
+* The current part is not an SSI device
+
+

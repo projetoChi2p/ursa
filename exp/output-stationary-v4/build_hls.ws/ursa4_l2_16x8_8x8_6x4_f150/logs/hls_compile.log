@@ -1,0 +1,1118 @@
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/ursa4_l2_16x8_8x8_6x4_f150.hlscompile_summary, at Fri Nov 27 14:42:01 2026
+INFO: [v++ 82-31] Launching vitis_hls: vitis_hls -nolog -run csynth -work_dir /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150 -config /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg -cmdlineconfig /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/config.cmdline
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /opt/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/opt/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'ulisses' on host 'ulisses-desktop' (Linux_x86_64 version 7.0.0-44-generic) on Fri Nov 27 14:42:02 -03 2026
+INFO: [HLS 200-10] On os Ubuntu 26.04.1 LTS
+INFO: [HLS 200-10] In directory '/home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws'
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/config.cmdline
+INFO: [HLS 200-2005] Using work_dir /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150 
+INFO: [HLS 200-1510] Running: open_project /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150 -diskless 
+INFO: [HLS 200-1510] Running: open_solution hls 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: apply_ini /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg 
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(22)
+INFO: [HLS 200-1465] Applying ini 'tb.file=/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/tb/tb_t3.cpp' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/tb/tb_t3.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-DLANES=2 -DL1_R=16 -DL1_C=8 -DL2_R=8 -DL2_C=8 -DL3_R=6 -DL3_C=4 -I/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(23)
+INFO: [HLS 200-1465] Applying ini 'syn.top=ursa4_t3_top' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(5)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7z020clg484-1' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(2)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1465] Applying ini 'clock=6.667' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(15)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 6.667ns.
+INFO: [HLS 200-1465] Applying ini 'csim.argv=/home/ulisses/Projects/ursa/exp/output-stationary-v4/ref' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(24)
+INFO: [HLS 200-1465] Applying ini 'package.ip.display_name=URSA v4 T3 l2_16x8_8x8_6x4_f150' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(21)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.m_axi_addr64=0' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying ini 'syn.interface.m_axi_max_bitwidth=64' at /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls_config.cfg(18)
+INFO: [HLS 200-1510] Running: apply_ini /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/config.cmdline 
+INFO: [HLS 200-1909] Reading HLS ini file /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/config.cmdline
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.05 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 241.090 MB.
+INFO: [HLS 200-10] Analyzing design file '/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp' ... 
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:83:50)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:84:49)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:85:46)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 200-471] Dataflow form checks found 3 issue(s) in file /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp
+Resolution: For help on HLS 200-471 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-471.html
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 2.73 seconds. CPU system time: 0.54 seconds. Elapsed time: 3.26 seconds; current allocated memory: 244.148 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 14,067 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 26,967 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 18,647 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 18,040 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 17,349 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 74,048 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 26,920 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 26,920 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 26,850 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 28,989 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 27,831 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 21,186 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 20,684 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 19,714 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 23,704 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 23,881 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: /home/ulisses/Projects/ursa/exp/output-stationary-v4/build_hls.ws/ursa4_l2_16x8_8x8_6x4_f150/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-131] Inlining function 'packed_mul(ap_uint<8>, ap_uint<8>, ap_int<8>, ap_int<16>&, ap_int<16>&)' into 'SA4<16, 8>::step(ap_int<8> const*, ap_uint<16> const*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:119:17)
+INFO: [HLS 214-131] Inlining function 'SA4<16, 8>::step(ap_int<8> const*, ap_uint<16> const*)' into 'void conv_stage<16, 8, 16, 4, 32, 16, 2, 212>(signed char const (*) [(4) * (9)], ap_uint<((8) * (2)) * (32)> const*, ap_uint<((8) * (2)) * (16)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:252:16)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8> epilogue<212>(ap_int<20>)' into 'void conv_stage<16, 8, 16, 4, 32, 16, 2, 212>(signed char const (*) [(4) * (9)], ap_uint<((8) * (2)) * (32)> const*, ap_uint<((8) * (2)) * (16)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:204:52)
+INFO: [HLS 214-131] Inlining function 'packed_mul(ap_uint<8>, ap_uint<8>, ap_int<8>, ap_int<16>&, ap_int<16>&)' into 'SA4<8, 8>::step(ap_int<8> const*, ap_uint<16> const*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:119:17)
+INFO: [HLS 214-131] Inlining function 'SA4<8, 8>::step(ap_int<8> const*, ap_uint<16> const*)' into 'void conv_stage<8, 8, 16, 16, 16, 8, 2, 172>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (16)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:252:16)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8> epilogue<172>(ap_int<20>)' into 'void conv_stage<8, 8, 16, 16, 16, 8, 2, 172>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (16)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:204:52)
+INFO: [HLS 214-131] Inlining function 'packed_mul(ap_uint<8>, ap_uint<8>, ap_int<8>, ap_int<16>&, ap_int<16>&)' into 'SA4<6, 4>::step(ap_int<8> const*, ap_uint<16> const*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:119:17)
+INFO: [HLS 214-131] Inlining function 'SA4<6, 4>::step(ap_int<8> const*, ap_uint<16> const*)' into 'void conv_stage<6, 4, 6, 16, 8, 8, 1, 52>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (8)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:252:16)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8> epilogue<52>(ap_int<20>)' into 'void conv_stage<6, 4, 6, 16, 8, 8, 1, 52>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (8)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:204:52)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:158:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:157:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:156:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:155:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:154:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:153:9)
+INFO: [HLS 214-377] Adding 'sa' into disaggregation list because there's array-partition pragma applied on the struct field (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:152:9)
+INFO: [HLS 214-210] Disaggregating variable 'sa' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_51_6' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:51:26)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_55_7' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:55:34)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_35_3' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:35:26)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_38_4' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:38:30)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_42_5' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:42:30)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_187_4' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_187_5' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:77)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_191_6' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:191:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_195_7' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:39)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_195_8' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:85)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_202_9' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_202_10' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:78)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_206_11' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:206:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_209_12' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:209:36)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_222_13' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:222:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_225_14' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:225:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_233_15' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:233:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_235_16' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:235:21)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_241_17' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:241:32)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_243_18' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:21)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_243_19' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:72)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_100_1' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:100:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_103_2' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_105_3' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:105:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_108_4' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_110_5' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_110_6' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:73)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_115_7' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_115_8' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:78)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_117_9' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:117:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_256_20' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:36)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_256_21' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:83)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_256_22' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:130)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_91_1' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:26)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_91_2' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:71)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_91_3' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:116)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_51_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:51:26) in function 'pool_stage' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_55_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:55:34) in function 'pool_stage' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_35_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:35:26) in function 'pool_stage' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_42_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:42:30) in function 'pool_stage' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_38_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:38:30) in function 'pool_stage' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_27_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:27:64) in function 'pool_stage' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:23:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:31) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:77) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_191_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:191:31) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:39) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:85) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:31) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_10' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:78) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_206_11' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:206:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_209_12' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:209:36) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_222_13' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:222:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_225_14' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:225:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_233_15' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:233:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_235_16' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:235:21) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_241_17' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:241:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_18' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:21) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_19' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:72) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_100_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:100:27) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_105_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:105:27) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:27) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:73) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:27) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:78) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_117_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:117:20) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_20' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:36) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_21' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:83) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_22' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:130) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_165_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:165:20) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:26) in function 'SA4<6, 4>::clear_acc' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:71) in function 'SA4<6, 4>::clear_acc' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:116) in function 'SA4<6, 4>::clear_acc' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_86_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86:71) in function 'SA4<6, 4>::init' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_83_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83:71) in function 'SA4<6, 4>::init' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_78_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78:71) in function 'SA4<6, 4>::init' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:31) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:77) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_191_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:191:31) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:39) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:85) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:31) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_10' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:78) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_206_11' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:206:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_209_12' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:209:36) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_222_13' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:222:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_225_14' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:225:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_233_15' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:233:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_235_16' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:235:21) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_241_17' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:241:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_18' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:21) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_19' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:72) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_100_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:100:27) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 5 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_105_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:105:27) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 5 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:27) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:73) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:27) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:78) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_117_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:117:20) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_20' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:36) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_21' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:83) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_22' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:130) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_165_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:165:20) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:26) in function 'SA4<8, 8>::clear_acc' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:71) in function 'SA4<8, 8>::clear_acc' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:116) in function 'SA4<8, 8>::clear_acc' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_86_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86:71) in function 'SA4<8, 8>::init' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_83_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83:71) in function 'SA4<8, 8>::init' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_78_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78:71) in function 'SA4<8, 8>::init' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:31) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_187_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:187:77) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_191_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:191:31) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:39) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_195_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:195:85) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:31) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_202_10' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:202:78) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_206_11' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:206:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_209_12' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:209:36) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_222_13' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:222:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_225_14' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:225:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_233_15' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:233:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_235_16' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:235:21) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_241_17' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:241:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_18' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:21) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_19' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:243:72) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_100_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:100:27) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 14 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 13 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 12 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 11 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 10 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 9 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 7 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 5 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_103_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:103:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_105_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:105:27) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 6 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 5 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 4 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 3 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_108_4' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:108:58) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:27) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_110_6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:110:73) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:27) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_115_8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:115:78) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_117_9' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:117:20) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 1 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_20' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:36) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_21' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:83) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_22' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:256:130) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_165_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:165:20) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:26) in function 'SA4<16, 8>::clear_acc' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:71) in function 'SA4<16, 8>::clear_acc' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_91_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:91:116) in function 'SA4<16, 8>::clear_acc' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:90:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_86_7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86:71) in function 'SA4<16, 8>::init' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_83_5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83:71) in function 'SA4<16, 8>::init' completely with a factor of 16 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_78_2' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78:71) in function 'SA4<16, 8>::init' completely with a factor of 8 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-178] Inlining function 'SA4<6, 4>::clear_acc()' into 'void conv_stage<6, 4, 6, 16, 8, 8, 1, 52>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (8)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:147:0)
+INFO: [HLS 214-248] Applying array_partition to 'sa.li': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.ri': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.tw': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.bw': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.acc': Complete partitioning on dimension 1. Complete partitioning on dimension 2. Complete partitioning on dimension 3. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.dA': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'sa.dB': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:151:15)
+INFO: [HLS 214-248] Applying array_partition to 'shadow': Complete partitioning on dimension 1. Complete partitioning on dimension 2. Complete partitioning on dimension 3. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:161:11)
+INFO: [HLS 214-248] Applying array_partition to 'rowbuf': Complete partitioning on dimension 1. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:162:27)
+INFO: [HLS 214-248] Applying array_partition to 'sum': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:25:17)
+INFO: [HLS 214-364] Automatically inlining function 'SA4<16, 8>::clear_acc()' to improve effectiveness of pipeline pragma in function 'void conv_stage<16, 8, 16, 4, 32, 16, 2, 212>(signed char const (*) [(4) * (9)], ap_uint<((8) * (2)) * (32)> const*, ap_uint<((8) * (2)) * (16)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:260:20)
+INFO: [HLS 214-364] Automatically inlining function 'SA4<8, 8>::clear_acc()' to improve effectiveness of pipeline pragma in function 'void conv_stage<8, 8, 16, 16, 16, 8, 2, 172>(signed char const (*) [(16) * (9)], ap_uint<((8) * (2)) * (16)> const*, ap_uint<((8) * (2)) * (8)>*)' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:260:20)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_27_1> at /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:27:19 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_78_1> at /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78:26 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_83_4> at /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83:26 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_86_6> at /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86:26 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_168_3> at /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:168:73 
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_81_3' is marked as complete unroll implied by the pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:81:30)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_81_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:81:30) in function 'SA4<6, 4>::init' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_81_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:81:30) in function 'SA4<8, 8>::init' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_81_3' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:81:30) in function 'SA4<16, 8>::init' completely with a factor of 2 (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:77:0)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 't3_w1' due to pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:178:9)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=cyclic factor=2 dim=1' for array 't3_w2' due to pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:178:9)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 't3_w3' due to pipeline pragma (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:178:9)
+INFO: [HLS 214-248] Applying array_partition to '_ZL5t3_w3': Complete partitioning on dimension 1. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h:41:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL5t3_w2': Cyclic partitioning with factor 2 on dimension 1. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h:23:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL5t3_w1': Complete partitioning on dimension 1. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/t3_weights.h:5:0)
+INFO: [HLS 214-115] Multiple burst reads of length 1024 and bit width 64 in loop 'LD'(/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:14:9) has been inferred on bundle 'img'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:14:9)
+INFO: [HLS 214-115] Multiple burst writes of length 4 and bit width 64 in loop 'WR'(/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48:9) has been inferred on bundle 'res'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48:9)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 33.37 seconds. CPU system time: 0.88 seconds. Elapsed time: 36.75 seconds; current allocated memory: 265.387 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 265.387 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 6.56 seconds. CPU system time: 0.02 seconds. Elapsed time: 6.58 seconds; current allocated memory: 293.797 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 1.88 seconds. CPU system time: 0.02 seconds. Elapsed time: 1.9 seconds; current allocated memory: 322.438 MB.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.0' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.20751' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.38770' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.56789' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.74808' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.92827' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.110846' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.128865' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.146884' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.164903' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.182922' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.200941' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.218960' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.236979' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.254998' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.2721017' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.0' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.12617' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.22628' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.32639' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.42650' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.52661' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.62672' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.72683' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.82694' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.92705' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.102716' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.112727' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.122738' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.132749' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.142760' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.152771' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.0' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.10389' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.18398' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.26407' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.34416' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.42425' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.50434' automatically.
+INFO: [XFORM 203-102] Partitioning array 'rowacc.sroa.58443' automatically.
+INFO: [XFORM 203-102] Partitioning array '_ZL5t3_w2_1' in dimension 1 automatically.
+INFO: [XFORM 203-102] Partitioning array '_ZL5t3_w2_0' in dimension 1 automatically.
+INFO: [XFORM 203-712] Applying dataflow to function 'dataflow_in_loop_PASS.1' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:78:17), detected/extracted 6 process function(s): 
+	 'entry_proc'
+	 'load_stage4'
+	 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5'
+	 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6'
+	 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7'
+	 'pool_stage8'.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:49:9) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48:9) in function 'pool_stage8'... converting 9 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:193:6) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:215:32) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6'... converting 57 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:228:34) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:255:17) in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6'... converting 79 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:193:12) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:215:32) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7'... converting 65 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175:16) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:177:9) in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7'... converting 55 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:193:12) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:215:32) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5'... converting 149 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:228:34) to (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:255:17) in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5'... converting 97 basic blocks.
+INFO: [XFORM 203-11] Balancing expressions in function 'pool_stage8' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:24:9)...14 expression(s) balanced.
+INFO: [XFORM 203-11] Balancing expressions in function 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:50:89)...48 expression(s) balanced.
+INFO: [XFORM 203-11] Balancing expressions in function 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:50:9)...24 expression(s) balanced.
+INFO: [XFORM 203-11] Balancing expressions in function 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5' (/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:50:89)...48 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 14.26 seconds. CPU system time: 0.08 seconds. Elapsed time: 14.35 seconds; current allocated memory: 382.547 MB.
+WARNING: [HLS 200-1449] Process dataflow_in_loop_PASS.1 has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 11.23 seconds. CPU system time: 0.13 seconds. Elapsed time: 11.36 seconds; current allocated memory: 688.254 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'ursa4_t3_top' ...
+WARNING: [SYN 201-103] Legalizing function name 'init.2_Pipeline_VITIS_LOOP_78_1' to 'init_2_Pipeline_VITIS_LOOP_78_1'.
+WARNING: [SYN 201-103] Legalizing function name 'init.2_Pipeline_VITIS_LOOP_83_4' to 'init_2_Pipeline_VITIS_LOOP_83_4'.
+WARNING: [SYN 201-103] Legalizing function name 'init.2_Pipeline_VITIS_LOOP_86_6' to 'init_2_Pipeline_VITIS_LOOP_86_6'.
+WARNING: [SYN 201-103] Legalizing function name 'init.2' to 'init_2'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_stage<16, 8, 16, 4, 32, 16, 2, 212>5' to 'conv_stage_16_8_16_4_32_16_2_212_5'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_stage<8, 8, 16, 16, 16, 8, 2, 172>6' to 'conv_stage_8_8_16_16_16_8_2_172_6'.
+WARNING: [SYN 201-103] Legalizing function name 'init.1_Pipeline_VITIS_LOOP_78_1' to 'init_1_Pipeline_VITIS_LOOP_78_1'.
+WARNING: [SYN 201-103] Legalizing function name 'init.1_Pipeline_VITIS_LOOP_83_4' to 'init_1_Pipeline_VITIS_LOOP_83_4'.
+WARNING: [SYN 201-103] Legalizing function name 'init.1_Pipeline_VITIS_LOOP_86_6' to 'init_1_Pipeline_VITIS_LOOP_86_6'.
+WARNING: [SYN 201-103] Legalizing function name 'init.1' to 'init_1'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_stage<6, 4, 6, 16, 8, 8, 1, 52>7' to 'conv_stage_6_4_6_16_8_8_1_52_7'.
+WARNING: [SYN 201-103] Legalizing function name 'dataflow_in_loop_PASS.1' to 'dataflow_in_loop_PASS_1'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 6.42 seconds. CPU system time: 0.06 seconds. Elapsed time: 6.48 seconds; current allocated memory: 695.781 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 695.812 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'load_stage4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'LD'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 11, loop 'LD'
+WARNING: [HLS 200-871] Estimated clock period (4.985 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'load_stage4' consists of the following:
+	wire read operation ('p_read') on port 'p' [9]  (2.433 ns)
+	'and' operation 8 bit ('and_ln12', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:12->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [23]  (0.000 ns)
+	'add' operation 32 bit ('add_ln14_1', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:14->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [26]  (2.552 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 697.031 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 697.031 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_2_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_78_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_78_1'
+WARNING: [HLS 200-871] Estimated clock period (4.956 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_2_Pipeline_VITIS_LOOP_78_1' consists of the following:
+	'store' operation 0 bit ('i_write_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) of constant 0 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [770]  (1.588 ns)
+	'load' operation 5 bit ('i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [773]  (0.000 ns)
+	'add' operation 5 bit ('add_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) [775]  (1.780 ns)
+	'store' operation 0 bit ('i_write_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) of variable 'add_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [1584]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1.25 seconds. CPU system time: 0.01 seconds. Elapsed time: 1.26 seconds; current allocated memory: 701.047 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.09 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.1 seconds; current allocated memory: 702.891 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_2_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_83_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_83_4'
+WARNING: [HLS 200-871] Estimated clock period (4.956 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_2_Pipeline_VITIS_LOOP_83_4' consists of the following:
+	'store' operation 0 bit ('i_1_write_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) of constant 0 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [258]  (1.588 ns)
+	'load' operation 5 bit ('i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [261]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) [262]  (1.780 ns)
+	'store' operation 0 bit ('i_1_write_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) of variable 'add_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [560]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.22 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.24 seconds; current allocated memory: 704.898 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 705.648 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_2_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_86_6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_86_6'
+WARNING: [HLS 200-871] Estimated clock period (4.911 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_2_Pipeline_VITIS_LOOP_86_6' consists of the following:
+	'store' operation 0 bit ('j_write_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) of constant 0 on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [66]  (1.588 ns)
+	'load' operation 4 bit ('j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [69]  (0.000 ns)
+	'add' operation 4 bit ('add_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) [71]  (1.735 ns)
+	'store' operation 0 bit ('j_write_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) of variable 'add_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [160]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.07 seconds; current allocated memory: 707.035 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 707.035 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 707.035 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 709.996 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_stage_16_8_16_4_32_16_2_212_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'CK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 13, loop 'CK'
+WARNING: [HLS 200-871] Estimated clock period (6.679 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_stage_16_8_16_4_32_16_2_212_5' consists of the following:
+	'load' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [3202]  (0.000 ns)
+	'add' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [5529]  (1.915 ns)
+	multiplexor before 'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [5548]  (1.588 ns)
+	'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [5548]  (0.000 ns)
+	multiplexor before 'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [11719]  (1.588 ns)
+	'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [11719]  (0.000 ns)
+	'store' operation 0 bit ('drain_write_ln175', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175) of variable 'drain' on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [11720]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 13.25 seconds. CPU system time: 0.1 seconds. Elapsed time: 13.35 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 103.72 seconds. CPU system time: 0.06 seconds. Elapsed time: 103.78 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_78_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_78_1'
+WARNING: [HLS 200-871] Estimated clock period (4.911 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_Pipeline_VITIS_LOOP_78_1' consists of the following:
+	'store' operation 0 bit ('i_write_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) of constant 0 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [386]  (1.588 ns)
+	'load' operation 4 bit ('i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [389]  (0.000 ns)
+	'add' operation 4 bit ('add_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) [391]  (1.735 ns)
+	'store' operation 0 bit ('i_write_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78) of variable 'add_ln78', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:78 [800]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.96 seconds. CPU system time: 0.06 seconds. Elapsed time: 1.02 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_83_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_83_4'
+WARNING: [HLS 200-871] Estimated clock period (4.911 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_Pipeline_VITIS_LOOP_83_4' consists of the following:
+	'store' operation 0 bit ('i_1_write_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) of constant 0 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [66]  (1.588 ns)
+	'load' operation 4 bit ('i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [69]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) [70]  (1.735 ns)
+	'store' operation 0 bit ('i_1_write_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83) of variable 'add_ln83', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:83 [160]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.08 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_86_6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_86_6'
+WARNING: [HLS 200-871] Estimated clock period (4.911 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'init_Pipeline_VITIS_LOOP_86_6' consists of the following:
+	'store' operation 0 bit ('j_write_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) of constant 0 on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [66]  (1.588 ns)
+	'load' operation 4 bit ('j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [69]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) [70]  (1.735 ns)
+	'store' operation 0 bit ('j_write_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86) of variable 'add_ln86', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 on local variable 'j', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:86 [160]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_stage_8_8_16_16_16_8_2_172_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'CK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 10, loop 'CK'
+WARNING: [HLS 200-871] Estimated clock period (6.679 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_stage_8_8_16_16_16_8_2_172_6' consists of the following:
+	'load' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [1485]  (0.000 ns)
+	'add' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [2068]  (1.915 ns)
+	multiplexor before 'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [2071]  (1.588 ns)
+	'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [2071]  (0.000 ns)
+	multiplexor before 'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [4704]  (1.588 ns)
+	'phi' operation 8 bit ('drain') with incoming values : ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) [4704]  (0.000 ns)
+	'store' operation 0 bit ('drain_write_ln175', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175) of variable 'drain' on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [4705]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 2.06 seconds. CPU system time: 0 seconds. Elapsed time: 2.07 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 6.56 seconds. CPU system time: 0.01 seconds. Elapsed time: 6.58 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_1_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_78_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_78_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.36 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.37 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_1_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_83_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_83_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_1_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_86_6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_86_6'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'init_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_stage_6_4_6_16_8_8_1_52_7' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'CK'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 13, loop 'CK'
+WARNING: [HLS 200-871] Estimated clock period (6.578 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'conv_stage_6_4_6_16_8_8_1_52_7' consists of the following:
+	'load' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216) on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [771]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln184', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:184) [780]  (1.915 ns)
+	'store' operation 0 bit ('drain_write_ln175', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175) of variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:216 on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [1381]  (1.707 ns)
+	'load' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:255) on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [1547]  (0.000 ns)
+	'select' operation 8 bit ('drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:255) [2233]  (1.248 ns)
+	'store' operation 0 bit ('drain_write_ln175', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175) of variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:255 on local variable 'drain', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4.h:175 [2234]  (1.707 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.9 seconds. CPU system time: 0 seconds. Elapsed time: 0.92 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.24 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.25 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pool_stage8_Pipeline_PL' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'PL'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'PL'
+WARNING: [HLS 200-871] Estimated clock period (5.001 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'pool_stage8_Pipeline_PL' consists of the following:
+	'store' operation 0 bit ('i_write_ln31', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) of constant 0 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 [39]  (1.588 ns)
+	'load' operation 6 bit ('i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 [42]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln31', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [43]  (1.825 ns)
+	'store' operation 0 bit ('i_write_ln31', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) of variable 'add_ln31', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 on local variable 'i', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:31->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 [186]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.19 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.21 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pool_stage8_Pipeline_WR' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'WR'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'WR'
+WARNING: [HLS 200-871] Estimated clock period (6.031 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'pool_stage8_Pipeline_WR' consists of the following:
+	'store' operation 0 bit ('n_write_ln48', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) of constant 0 on local variable 'n', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 [37]  (1.588 ns)
+	'load' operation 3 bit ('n') on local variable 'n', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:48->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81 [40]  (0.000 ns)
+	'and' operation 1 bit ('sel_tmp2') [56]  (0.000 ns)
+	'select' operation 64 bit ('w', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:63->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [57]  (1.481 ns)
+	'select' operation 64 bit ('w', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:63->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [64]  (1.481 ns)
+	'select' operation 64 bit ('w', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:63->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:86->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) [65]  (1.481 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pool_stage8' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dataflow_in_loop_PASS_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+WARNING: [HLS 200-871] Estimated clock period (4.985 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'dataflow_in_loop_PASS_1' consists of the following:
+	wire read operation ('p_read') on port 'p' [46]  (0.000 ns)
+	'call' operation 17 bit ('tmp', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:82->/home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) to 'load_stage4' [61]  (4.985 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO slot_mask_val_c_channel (from load_stage4_U0 to pool_stage8_U0) to 5 to improve performance and/or avoid deadlocks.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO p_c_channel (from load_stage4_U0 to pool_stage8_U0) to 5 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 't3_block' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+WARNING: [HLS 200-871] Estimated clock period (4.985 ns) exceeds the target (target clock period: 6.667 ns, clock uncertainty: 1.800 ns, effective delay budget: 4.867 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 't3_block' consists of the following:
+	'call' operation 0 bit ('_ln81', /home/ulisses/Projects/ursa/exp/output-stationary-v4/hls/src/ursa4_top.cpp:81) to 'dataflow_in_loop_PASS.1' [59]  (4.985 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.15 seconds. CPU system time: 0 seconds. Elapsed time: 0.16 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ursa4_t3_top' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.15 seconds. CPU system time: 0 seconds. Elapsed time: 0.14 seconds; current allocated memory: 869.863 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'entry_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.15 seconds. CPU system time: 0 seconds. Elapsed time: 0.16 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'load_stage4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'load_stage4' pipeline 'LD' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'load_stage4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_2_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_2_Pipeline_VITIS_LOOP_78_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.14 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.15 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_2_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_2_Pipeline_VITIS_LOOP_83_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.26 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.3 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_2_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_2_Pipeline_VITIS_LOOP_86_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.12 seconds; current allocated memory: 869.863 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.18 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.19 seconds; current allocated memory: 885.281 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_stage_16_8_16_4_32_16_2_212_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-104] Estimated max fanout for 'conv_stage_16_8_16_4_32_16_2_212_5' is 10247 from HDL expression: (1'b0 == ap_block_pp0_stage0_11001)
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_7s_32_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_8s_33_4_1': 127 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_stage_16_8_16_4_32_16_2_212_5'.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_16_8_16_4_32_16_2_212_5_p_ZL5t3_w1_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1.48 seconds. CPU system time: 0.07 seconds. Elapsed time: 1.55 seconds; current allocated memory: 967.004 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_Pipeline_VITIS_LOOP_78_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2.49 seconds. CPU system time: 0.36 seconds. Elapsed time: 2.86 seconds; current allocated memory: 1.099 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_Pipeline_VITIS_LOOP_83_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.16 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.19 seconds; current allocated memory: 1.107 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_Pipeline_VITIS_LOOP_86_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 1.118 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.12 seconds; current allocated memory: 1.120 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_stage_8_8_16_16_16_8_2_172_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_8s_33_4_1': 64 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_stage_8_8_16_16_16_8_2_172_6'.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_0_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_8_8_16_16_16_8_2_172_6_p_ZL5t3_w2_1_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.6 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.65 seconds; current allocated memory: 1.147 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_1_Pipeline_VITIS_LOOP_78_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_1_Pipeline_VITIS_LOOP_78_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.95 seconds. CPU system time: 0.18 seconds. Elapsed time: 1.13 seconds; current allocated memory: 1.214 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_1_Pipeline_VITIS_LOOP_83_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_1_Pipeline_VITIS_LOOP_83_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.11 seconds; current allocated memory: 1.226 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_1_Pipeline_VITIS_LOOP_86_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_1_Pipeline_VITIS_LOOP_86_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.08 seconds; current allocated memory: 1.226 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'init_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'init_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 1.234 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_stage_6_4_6_16_8_8_1_52_7' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_8s_33_4_1': 24 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_stage_6_4_6_16_8_8_1_52_7'.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'ursa4_t3_top_conv_stage_6_4_6_16_8_8_1_52_7_p_ZL5t3_w3_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.3 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.31 seconds; current allocated memory: 1.240 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pool_stage8_Pipeline_PL' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pool_stage8_Pipeline_PL' pipeline 'PL' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pool_stage8_Pipeline_PL'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.58 seconds. CPU system time: 0.09 seconds. Elapsed time: 0.67 seconds; current allocated memory: 1.289 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pool_stage8_Pipeline_WR' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pool_stage8_Pipeline_WR' pipeline 'WR' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'pool_stage8_Pipeline_WR/m_axi_res_BREADY' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pool_stage8_Pipeline_WR'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.15 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.18 seconds; current allocated memory: 1.297 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pool_stage8' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pool_stage8'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.1 seconds; current allocated memory: 1.301 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dataflow_in_loop_PASS_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [HLS 200-656] Deadlocks can occur since process load_stage4 is instantiated in a dataflow region with ap_ctrl_none or without start propagation and contains an auto-rewind pipeline.
+Resolution: For help on HLS 200-656 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-656.html
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WDATA' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WSTRB' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WLAST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_WUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_img_BREADY' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_ARUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dataflow_in_loop_PASS_1/m_axi_res_RREADY' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dataflow_in_loop_PASS_1'.
+INFO: [HLS 200-741] Implementing PIPO ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'ursa4_t3_top_dataflow_in_loop_PASS_1_f3_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'ursa4_t3_top_dataflow_in_loop_PASS_1_f2_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'ursa4_t3_top_dataflow_in_loop_PASS_1_f1_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'ursa4_t3_top_dataflow_in_loop_PASS_1_f0_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'res2_c_U(ursa4_t3_top_fifo_w32_d6_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'slot_mask_val_c_channel_U(ursa4_t3_top_fifo_w8_d5_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'p_c_channel_U(ursa4_t3_top_fifo_w9_d5_S)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.24 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.27 seconds; current allocated memory: 1.303 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 't3_block' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [HLS 200-656] Deadlocks can occur since process load_stage4 is instantiated in a dataflow region with ap_ctrl_none or without start propagation and contains an auto-rewind pipeline.
+Resolution: For help on HLS 200-656 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-656.html
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WDATA' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WSTRB' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WLAST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_WUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_img_BREADY' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_ARUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 't3_block/m_axi_res_RREADY' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 't3_block'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.35 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.38 seconds; current allocated memory: 1.306 GB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ursa4_t3_top' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/img' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/res' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/img_offset' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/res_offset' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/n_blocks' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'ursa4_t3_top/slot_mask' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'ursa4_t3_top' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'n_blocks', 'slot_mask' and 'return' to AXI-Lite port ap.
+INFO: [RTGEN 206-100] Bundling port 'img_offset' and 'res_offset' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ursa4_t3_top'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.28 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.29 seconds; current allocated memory: 1.308 GB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.6 seconds. CPU system time: 0.08 seconds. Elapsed time: 0.68 seconds; current allocated memory: 1.310 GB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 4.42 seconds. CPU system time: 0.04 seconds. Elapsed time: 4.47 seconds; current allocated memory: 1.328 GB.
+INFO: [VHDL 208-304] Generating VHDL RTL for ursa4_t3_top.
+INFO: [VLOG 209-307] Generating Verilog RTL for ursa4_t3_top.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 121.37 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 221.96 seconds. CPU system time: 3.43 seconds. Elapsed time: 227.92 seconds; current allocated memory: 1.093 GB.
+INFO: [HLS 200-1510] Running: export_design -flow none -format ip_catalog 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2023.2/data/ip'.
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 14:46:22 2026...
+INFO: [HLS 200-802] Generated output file ursa4_l2_16x8_8x8_6x4_f150/ursa4_t3_top.zip
+INFO: [HLS 200-111] Finished Command export_design CPU user time: 31.57 seconds. CPU system time: 0.72 seconds. Elapsed time: 41.54 seconds; current allocated memory: 17.977 MB.
+INFO: [HLS 200-1510] Running: close_project 
+INFO: [HLS 200-112] Total CPU user time: 254.63 seconds. Total CPU system time: 4.44 seconds. Total elapsed time: 270.72 seconds; peak allocated memory: 1.346 GB.
+INFO: [Common 17-206] Exiting vitis_hls at Fri Nov 27 14:46:32 2026...
+INFO: [v++ 60-791] Total elapsed time: 0h 4m 34s
