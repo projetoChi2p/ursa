@@ -1,0 +1,1 @@
+/home/ulisses/Projects/ursa/exp/output-stationary-v4/fw/src/t3_golden.h

@@ -299,8 +299,12 @@ typedef ap_uint<64>       t3_res_t;     // beat of the result port
 // Result memory (port res): two 64-bit words per image, image s*LANES + l:
 //   word 0: [7:0] label, [31:16] [47:32] [63:48] pooling sums of classes 0, 1, 2
 //   word 1: [15:0] [31:16] [47:32] pooling sums of classes 3, 4, 5
-// Pass p uses slot p & slot_mask, so a few stored passes can be replayed for
-// any number of inferences without the processor in the loop.
-void ursa4_t3_top(const t3_img_t *img, t3_res_t *res, ap_uint<32> n_pass, ap_uint<8> slot_mask);
+// A call runs n_blocks blocks of T3_BLOCK passes; pass p of a block uses slot
+// p & slot_mask, so a few stored passes can be replayed for any number of
+// inferences without the processor in the loop.
+#ifndef T3_BLOCK
+    #define T3_BLOCK 256
+#endif
+void ursa4_t3_top(const t3_img_t *img, t3_res_t *res, ap_uint<16> n_blocks, ap_uint<8> slot_mask);
 
 #endif

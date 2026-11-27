@@ -68,19 +68,12 @@ static void pool_stage(const t3_f3_t f3[6 * 8], t3_res_t *res, int p, ap_uint<8>
     }
 }
 
-void ursa4_t3_top(const t3_img_t *img, t3_res_t *res, ap_uint<32> n_pass, ap_uint<8> slot_mask)
-{
-    #pragma HLS INTERFACE mode=m_axi port=img bundle=img offset=slave depth=32768 \
-            num_read_outstanding=8 max_read_burst_length=64
-    #pragma HLS INTERFACE mode=m_axi port=res bundle=res offset=slave depth=128 \
-            num_write_outstanding=8 max_write_burst_length=16
-    #pragma HLS INTERFACE mode=s_axilite port=n_pass    bundle=ap
-    #pragma HLS INTERFACE mode=s_axilite port=slot_mask bundle=ap
-    #pragma HLS INTERFACE mode=s_axilite port=return    bundle=ap
-
-    const int n = (int)n_pass;
-    // DATAFLOW in the loop body: the five processes overlap across passes.
-    PASS: for (int p = 0; p < n; p++) {
+// One block of T3_BLOCK passes. The DATAFLOW loop has a constant bound: with
+// the variable bound of the first version, the worst path of the IP was the
+// loop-bound logic HLS adds to a dataflow loop (ap_bound, 32-bit compare:
+// 8.98 ns at both the 100 and the 123 MHz builds), not the arrays.
+static void t3_block(const t3_img_t *img, t3_res_t *res, ap_uint<8> slot_mask) {
+    PASS: for (int p = 0; p < T3_BLOCK; p++) {
         #pragma HLS DATAFLOW
         t3_f0_t f0[T3_IMG_WORDS];
         t3_f1_t f1[16 * 16];
@@ -91,5 +84,22 @@ void ursa4_t3_top(const t3_img_t *img, t3_res_t *res, ap_uint<32> n_pass, ap_uin
         conv_stage<L2_R, L2_C, 16, 16, 16,  8, 2, T3_CLAMP2>(t3_w2, f1, f2);
         conv_stage<L3_R, L3_C,  6, 16,  8,  8, 1, T3_CLAMP3>(t3_w3, f2, f3);
         pool_stage(f3, res, p, slot_mask);
+    }
+}
+
+// n_blocks blocks of T3_BLOCK passes: n_blocks * T3_BLOCK * LANES inferences.
+// The pipeline empties between blocks (about three passes per block).
+void ursa4_t3_top(const t3_img_t *img, t3_res_t *res, ap_uint<16> n_blocks, ap_uint<8> slot_mask)
+{
+    #pragma HLS INTERFACE mode=m_axi port=img bundle=img offset=slave depth=32768 \
+            num_read_outstanding=8 max_read_burst_length=64
+    #pragma HLS INTERFACE mode=m_axi port=res bundle=res offset=slave depth=128 \
+            num_write_outstanding=8 max_write_burst_length=16
+    #pragma HLS INTERFACE mode=s_axilite port=n_blocks  bundle=ap
+    #pragma HLS INTERFACE mode=s_axilite port=slot_mask bundle=ap
+    #pragma HLS INTERFACE mode=s_axilite port=return    bundle=ap
+
+    BLOCKS: for (ap_uint<16> b = 0; b < n_blocks; b++) {
+        t3_block(img, res, slot_mask);
     }
 }

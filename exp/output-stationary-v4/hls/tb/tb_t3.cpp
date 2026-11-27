@@ -27,7 +27,8 @@ int main(int argc, char** argv) {
             img[B / 8].range(8 * (B % 8) + 7, 8 * (B % 8)) = x0[ci * 1024 + y * 32 + x];
         }
     }
-    ursa4_t3_top(img, res, passes, SLOTS - 1);
+    if (passes > SLOTS || passes > T3_BLOCK) { printf("testbench needs SLOTS and T3_BLOCK >= %d\n", passes); return 2; }
+    ursa4_t3_top(img, res, 1, SLOTS - 1);          // one block: every stored pass at least once
     int bad = 0;
     for (int n = 0; n < 18; n++) {
         const t3_res_t w0 = res[2 * n], w1 = res[2 * n + 1];

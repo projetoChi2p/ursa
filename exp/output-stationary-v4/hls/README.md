@@ -23,8 +23,8 @@ Sem Vitis (so simulacao C):
 - `img` (m_axi, 64 bits): byte `((slot*128 + ci*32 + y)*32 + x)*LANES + faixa` = pixel (ci, y, x) da imagem da faixa.
 - `res` (m_axi, 64 bits): duas palavras por imagem (`slot*LANES + faixa`): palavra 0 = rotulo em [7:0] e somas do
   pooling das classes 0, 1, 2 em [31:16], [47:32], [63:48]; palavra 1 = classes 3, 4, 5 em [15:0], [31:16], [47:32].
-- `n_pass`, `slot_mask` (AXI-Lite): a passada p usa o slot `p & slot_mask`; com poucas passadas gravadas
-  roda-se qualquer numero de inferencias sem o processador no caminho.
+- `n_blocks`, `slot_mask` (AXI-Lite): uma chamada roda `n_blocks` blocos de `T3_BLOCK` (256) passadas, ou seja
+  `n_blocks * 256 * LANES` inferencias; a passada p do bloco usa o slot `p & slot_mask`.
 
 ## Estado
 
@@ -34,3 +34,7 @@ Primeira sintese (27/11/26, LANES=2, 100 MHz): 216 DSPs, II=1 nos tres lacos CK,
 ciclos, mas 148 mil LUTs estimadas (278 %). Segunda versao: epilogo so na linha em drenagem (C*LANES instancias
 em vez de R*C*LANES), epilogo de 15 bits com saturacao, portas img e res de 64 bits (o adaptador de 512 bits
 custava 58 BRAMs). LANES=4 em HLS puro usa dois multiplicadores por PE (432 DSPs): sintetizar com LANES=2.
+
+Primeiro bitstream (27/11/26, 123 MHz, um clock): WNS -0,404 ns, com o pior caminho nos conversores de largura
+do interconnect da GP0; no IP sozinho o pior caminho era o `ap_bound` do laco DATAFLOW de limite variavel.
+Terceira versao: laco DATAFLOW de limite constante (`T3_BLOCK`) e block design com dois clocks.

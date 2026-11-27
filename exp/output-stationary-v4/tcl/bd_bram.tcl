@@ -1,14 +1,16 @@
 ################################################################
 # URSA v4 - block design, BRAM layout (ZedBoard, xc7z020clg484-1)
 #
-# Derived from the v3 tcl/bd_bram.tcl (27/11/26). The PS configuration, the
-# reset and the GP0 interconnect are the ones of v3. What changes:
+# Derived from the v3 tcl/bd_bram.tcl (27/11/26); the PS configuration is the
+# one of v3 plus FCLK1. What changes:
 #   - the IP is xilinx.com:hls:ursa4_t3_top:1.0 (the whole T3 pipeline)
 #   - two memories instead of three: images in, results out; the weights are
 #     ROMs inside the IP and the feature maps never leave it
+#   - two clocks: FCLK0 for the IP (set by 03_do_bitstream.sh), FCLK1 = 50 MHz
+#     for the processor side; each memory is a true dual port BRAM
 #
 # ADDRESS MAP (the IP masters see the BRAMs at the same addresses as the Arm)
-#   s_axi_ap       0x40000000   8K    start/done, n_pass, slot_mask
+#   s_axi_ap       0x40000000   8K    start/done, n_blocks, slot_mask
 #   s_axi_control  0x40010000   8K    img_offset, res_offset
 #   BRAM img       0x40100000   64K   8 pass slots at LANES=2, 4 at LANES=4
 #   BRAM res       0x40110000   4K    two 64-bit words per image
@@ -256,7 +258,9 @@ proc create_root_design { parentCell } {
     CONFIG.PCW_EN_UART1 {0} \
     CONFIG.PCW_EN_USB0 {0} \
     CONFIG.PCW_FPGA0_PERIPHERAL_FREQMHZ {100.000000} \
-    CONFIG.PCW_FPGA1_PERIPHERAL_FREQMHZ {150.000000} \
+    CONFIG.PCW_FPGA1_PERIPHERAL_FREQMHZ {50.000000} \
+    CONFIG.PCW_EN_CLK1_PORT {1} \
+    CONFIG.PCW_FPGA_FCLK1_ENABLE {1} \
     CONFIG.PCW_FPGA2_PERIPHERAL_FREQMHZ {50.000000} \
     CONFIG.PCW_FPGA_FCLK0_ENABLE {1} \
     CONFIG.PCW_GPIO_MIO_GPIO_ENABLE {1} \
@@ -468,18 +472,24 @@ proc create_root_design { parentCell } {
   ] $processing_system7_0
 
 
-  # Create instance: proc_sys_reset_0, and set properties
-  set proc_sys_reset_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_0 ]
+  # ── Two clock domains ─────────────────────────────────────────────────────
+  # FCLK0 (fast): the URSA IP and the two BRAM controllers it masters.
+  # FCLK1 (50 MHz): everything the processor drives (GP0, the interconnect and
+  #                 its own BRAM controllers).
+  # First v4 bitstream (27/11/26, one clock at 123 MHz): the worst path was in
+  # the width converters of the GP0 interconnect, not in the accelerator. Each
+  # memory is now a true dual port BRAM: port A for the IP, port B for the Arm.
+  # The only crossings are the two AXI-Lite ports of the IP, converted inside
+  # axi_interconnect_0.
 
-  # Create instance: axi_interconnect_0, and set properties
+  set proc_sys_reset_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_0 ]
+  set proc_sys_reset_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_1 ]
+
   set axi_interconnect_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_interconnect:2.1 axi_interconnect_0 ]
   set_property CONFIG.NUM_MI {4} $axi_interconnect_0
 
-
-  # Create instance: ursa4_0, and set properties
   set ursa4_0 [ create_bd_cell -type ip -vlnv xilinx.com:hls:ursa4_t3_top:1.0 ursa4_0 ]
 
-  # Port widths, read from the instantiated IP (64 bits in both ports).
   proc ursa_port_width { cell port } {
      set w [get_property CONFIG.DATA_WIDTH [get_bd_intf_pins ${cell}/${port}]]
      if { $w eq "" } {
@@ -492,78 +502,63 @@ proc create_root_design { parentCell } {
      }
      return $w
   }
-
   set w_img [ursa_port_width ursa4_0 m_axi_img]
   set w_res [ursa_port_width ursa4_0 m_axi_res]
   set img_range 0x00010000
   set res_range 0x00001000
+  common::send_gid_msg -ssname BD::TCL -id 2098 -severity "INFO" "URSA v4 port widths: img=${w_img} res=${w_res}."
 
-  common::send_gid_msg -ssname BD::TCL -id 2098 -severity "INFO" \
-     "URSA v4 port widths: img=${w_img} res=${w_res}."
+  # BRAM controllers: 0 and 1 on the IP side (port A), 2 and 3 on the Arm side
+  # (port B). Both sides of a memory use the same data width.
+  foreach {n w} [list 0 $w_img 1 $w_res 2 $w_img 3 $w_res] {
+     set c [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_bram_ctrl:4.1 axi_bram_ctrl_${n} ]
+     set_property -dict [list CONFIG.SINGLE_PORT_BRAM {1} CONFIG.DATA_WIDTH $w] $c
+  }
+  foreach n {0 1} {
+     set m [ create_bd_cell -type ip -vlnv xilinx.com:ip:blk_mem_gen:8.4 blk_mem_gen_${n} ]
+     set_property CONFIG.Memory_Type {True_Dual_Port_RAM} $m
+  }
 
-  # Create instance: axi_interconnect_1, and set properties
-  set axi_interconnect_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_interconnect:2.1 axi_interconnect_1 ]
-  set_property -dict [list \
-    CONFIG.NUM_MI {1} \
-    CONFIG.NUM_SI {2} \
-  ] $axi_interconnect_1
-
-
-  # Create instance: axi_interconnect_2, and set properties
-  set axi_interconnect_2 [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_interconnect:2.1 axi_interconnect_2 ]
-  set_property -dict [list \
-    CONFIG.NUM_MI {1} \
-    CONFIG.NUM_SI {2} \
-  ] $axi_interconnect_2
-
-
-  # Create instance: axi_bram_ctrl_0, and set properties
-  set axi_bram_ctrl_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_bram_ctrl:4.1 axi_bram_ctrl_0 ]
-  set_property -dict [list \
-    CONFIG.SINGLE_PORT_BRAM {1} \
-    CONFIG.DATA_WIDTH $w_img \
-  ] $axi_bram_ctrl_0
-
-
-  # Create instance: axi_bram_ctrl_1, and set properties
-  set axi_bram_ctrl_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:axi_bram_ctrl:4.1 axi_bram_ctrl_1 ]
-  set_property -dict [list \
-    CONFIG.SINGLE_PORT_BRAM {1} \
-    CONFIG.DATA_WIDTH $w_res \
-  ] $axi_bram_ctrl_1
-
-
-  # Create instance: blk_mem_gen_0, and set properties
-  set blk_mem_gen_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:blk_mem_gen:8.4 blk_mem_gen_0 ]
-
-  # Create instance: blk_mem_gen_1, and set properties
-  set blk_mem_gen_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:blk_mem_gen:8.4 blk_mem_gen_1 ]
-
-  # Create interface connections
-  connect_bd_intf_net -intf_net axi_bram_ctrl_0_BRAM_PORTA [get_bd_intf_pins axi_bram_ctrl_0/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_0/BRAM_PORTA]
-  connect_bd_intf_net -intf_net axi_bram_ctrl_1_BRAM_PORTA [get_bd_intf_pins axi_bram_ctrl_1/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_1/BRAM_PORTA]
-  connect_bd_intf_net -intf_net axi_interconnect_0_M00_AXI [get_bd_intf_pins axi_interconnect_0/M00_AXI] [get_bd_intf_pins ursa4_0/s_axi_ap]
-  connect_bd_intf_net -intf_net axi_interconnect_0_M01_AXI [get_bd_intf_pins axi_interconnect_0/M01_AXI] [get_bd_intf_pins ursa4_0/s_axi_control]
-  connect_bd_intf_net -intf_net axi_interconnect_0_M02_AXI [get_bd_intf_pins axi_interconnect_0/M02_AXI] [get_bd_intf_pins axi_interconnect_1/S00_AXI]
-  connect_bd_intf_net -intf_net axi_interconnect_0_M03_AXI [get_bd_intf_pins axi_interconnect_0/M03_AXI] [get_bd_intf_pins axi_interconnect_2/S00_AXI]
-  connect_bd_intf_net -intf_net axi_interconnect_1_M00_AXI [get_bd_intf_pins axi_interconnect_1/M00_AXI] [get_bd_intf_pins axi_bram_ctrl_0/S_AXI]
-  connect_bd_intf_net -intf_net axi_interconnect_2_M00_AXI [get_bd_intf_pins axi_interconnect_2/M00_AXI] [get_bd_intf_pins axi_bram_ctrl_1/S_AXI]
-  connect_bd_intf_net -intf_net ursa4_0_m_axi_img [get_bd_intf_pins ursa4_0/m_axi_img] [get_bd_intf_pins axi_interconnect_1/S01_AXI]
-  connect_bd_intf_net -intf_net ursa4_0_m_axi_res [get_bd_intf_pins ursa4_0/m_axi_res] [get_bd_intf_pins axi_interconnect_2/S01_AXI]
+  # Interface connections
+  connect_bd_intf_net [get_bd_intf_pins axi_bram_ctrl_0/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_0/BRAM_PORTA]
+  connect_bd_intf_net [get_bd_intf_pins axi_bram_ctrl_2/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_0/BRAM_PORTB]
+  connect_bd_intf_net [get_bd_intf_pins axi_bram_ctrl_1/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_1/BRAM_PORTA]
+  connect_bd_intf_net [get_bd_intf_pins axi_bram_ctrl_3/BRAM_PORTA] [get_bd_intf_pins blk_mem_gen_1/BRAM_PORTB]
+  connect_bd_intf_net [get_bd_intf_pins ursa4_0/m_axi_img] [get_bd_intf_pins axi_bram_ctrl_0/S_AXI]
+  connect_bd_intf_net [get_bd_intf_pins ursa4_0/m_axi_res] [get_bd_intf_pins axi_bram_ctrl_1/S_AXI]
+  connect_bd_intf_net [get_bd_intf_pins processing_system7_0/M_AXI_GP0] [get_bd_intf_pins axi_interconnect_0/S00_AXI]
+  connect_bd_intf_net [get_bd_intf_pins axi_interconnect_0/M00_AXI] [get_bd_intf_pins ursa4_0/s_axi_ap]
+  connect_bd_intf_net [get_bd_intf_pins axi_interconnect_0/M01_AXI] [get_bd_intf_pins ursa4_0/s_axi_control]
+  connect_bd_intf_net [get_bd_intf_pins axi_interconnect_0/M02_AXI] [get_bd_intf_pins axi_bram_ctrl_2/S_AXI]
+  connect_bd_intf_net [get_bd_intf_pins axi_interconnect_0/M03_AXI] [get_bd_intf_pins axi_bram_ctrl_3/S_AXI]
   connect_bd_intf_net -intf_net processing_system7_0_DDR [get_bd_intf_ports DDR] [get_bd_intf_pins processing_system7_0/DDR]
   connect_bd_intf_net -intf_net processing_system7_0_FIXED_IO [get_bd_intf_ports FIXED_IO] [get_bd_intf_pins processing_system7_0/FIXED_IO]
-  connect_bd_intf_net -intf_net processing_system7_0_M_AXI_GP0 [get_bd_intf_pins processing_system7_0/M_AXI_GP0] [get_bd_intf_pins axi_interconnect_0/S00_AXI]
 
-  # Create port connections
-  connect_bd_net -net proc_sys_reset_0_peripheral_aresetn [get_bd_pins proc_sys_reset_0/peripheral_aresetn] [get_bd_pins axi_bram_ctrl_0/s_axi_aresetn] [get_bd_pins axi_interconnect_1/M00_ARESETN] [get_bd_pins axi_bram_ctrl_1/s_axi_aresetn] [get_bd_pins axi_interconnect_2/M00_ARESETN] [get_bd_pins axi_interconnect_0/ARESETN] [get_bd_pins axi_interconnect_0/M00_ARESETN] [get_bd_pins ursa4_0/ap_rst_n] [get_bd_pins axi_interconnect_0/M01_ARESETN] [get_bd_pins axi_interconnect_0/M02_ARESETN] [get_bd_pins axi_interconnect_1/S00_ARESETN] [get_bd_pins axi_interconnect_0/M03_ARESETN] [get_bd_pins axi_interconnect_2/S00_ARESETN] [get_bd_pins axi_interconnect_0/S00_ARESETN] [get_bd_pins axi_interconnect_1/ARESETN] [get_bd_pins axi_interconnect_1/S01_ARESETN] [get_bd_pins axi_interconnect_2/ARESETN] [get_bd_pins axi_interconnect_2/S01_ARESETN]
-  connect_bd_net -net processing_system7_0_FCLK_CLK0 [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins proc_sys_reset_0/slowest_sync_clk] [get_bd_pins axi_bram_ctrl_0/s_axi_aclk] [get_bd_pins axi_interconnect_1/M00_ACLK] [get_bd_pins axi_bram_ctrl_1/s_axi_aclk] [get_bd_pins axi_interconnect_2/M00_ACLK] [get_bd_pins axi_interconnect_0/ACLK] [get_bd_pins axi_interconnect_0/M00_ACLK] [get_bd_pins ursa4_0/ap_clk] [get_bd_pins axi_interconnect_0/M01_ACLK] [get_bd_pins axi_interconnect_0/M02_ACLK] [get_bd_pins axi_interconnect_1/S00_ACLK] [get_bd_pins axi_interconnect_0/M03_ACLK] [get_bd_pins axi_interconnect_2/S00_ACLK] [get_bd_pins axi_interconnect_0/S00_ACLK] [get_bd_pins processing_system7_0/M_AXI_GP0_ACLK] [get_bd_pins axi_interconnect_1/ACLK] [get_bd_pins axi_interconnect_1/S01_ACLK] [get_bd_pins axi_interconnect_2/ACLK] [get_bd_pins axi_interconnect_2/S01_ACLK]
-  connect_bd_net -net processing_system7_0_FCLK_RESET0_N [get_bd_pins processing_system7_0/FCLK_RESET0_N] [get_bd_pins proc_sys_reset_0/ext_reset_in]
+  # Fast domain (FCLK0)
+  connect_bd_net -net clk_fast [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins proc_sys_reset_0/slowest_sync_clk] \
+     [get_bd_pins ursa4_0/ap_clk] [get_bd_pins axi_bram_ctrl_0/s_axi_aclk] [get_bd_pins axi_bram_ctrl_1/s_axi_aclk] \
+     [get_bd_pins axi_interconnect_0/M00_ACLK] [get_bd_pins axi_interconnect_0/M01_ACLK]
+  connect_bd_net -net rstn_fast [get_bd_pins proc_sys_reset_0/peripheral_aresetn] \
+     [get_bd_pins ursa4_0/ap_rst_n] [get_bd_pins axi_bram_ctrl_0/s_axi_aresetn] [get_bd_pins axi_bram_ctrl_1/s_axi_aresetn] \
+     [get_bd_pins axi_interconnect_0/M00_ARESETN] [get_bd_pins axi_interconnect_0/M01_ARESETN]
 
-  # Create address segments (see the address map at the top)
+  # Processor domain (FCLK1)
+  connect_bd_net -net clk_ps [get_bd_pins processing_system7_0/FCLK_CLK1] [get_bd_pins proc_sys_reset_1/slowest_sync_clk] \
+     [get_bd_pins processing_system7_0/M_AXI_GP0_ACLK] [get_bd_pins axi_interconnect_0/ACLK] [get_bd_pins axi_interconnect_0/S00_ACLK] \
+     [get_bd_pins axi_interconnect_0/M02_ACLK] [get_bd_pins axi_interconnect_0/M03_ACLK] \
+     [get_bd_pins axi_bram_ctrl_2/s_axi_aclk] [get_bd_pins axi_bram_ctrl_3/s_axi_aclk]
+  connect_bd_net -net rstn_ps [get_bd_pins proc_sys_reset_1/peripheral_aresetn] \
+     [get_bd_pins axi_interconnect_0/ARESETN] [get_bd_pins axi_interconnect_0/S00_ARESETN] \
+     [get_bd_pins axi_interconnect_0/M02_ARESETN] [get_bd_pins axi_interconnect_0/M03_ARESETN] \
+     [get_bd_pins axi_bram_ctrl_2/s_axi_aresetn] [get_bd_pins axi_bram_ctrl_3/s_axi_aresetn]
+  connect_bd_net [get_bd_pins processing_system7_0/FCLK_RESET0_N] [get_bd_pins proc_sys_reset_0/ext_reset_in] [get_bd_pins proc_sys_reset_1/ext_reset_in]
+
+  # Address segments (see the address map at the top). The IP masters see each
+  # BRAM at the address the Arm uses, so the driver passes one address for both.
   assign_bd_address -offset 0x40000000 -range 0x00002000 -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs ursa4_0/s_axi_ap/Reg] -force
-  assign_bd_address -offset 0x40010000 -range 0x00002000 -with_name SEG_ursa4_0_Reg_1 -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs ursa4_0/s_axi_control/Reg] -force
-  assign_bd_address -offset 0x40100000 -range ${img_range} -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs axi_bram_ctrl_0/S_AXI/Mem0] -force
-  assign_bd_address -offset 0x40110000 -range ${res_range} -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs axi_bram_ctrl_1/S_AXI/Mem0] -force
+  assign_bd_address -offset 0x40010000 -range 0x00002000 -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs ursa4_0/s_axi_control/Reg] -force
+  assign_bd_address -offset 0x40100000 -range ${img_range} -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs axi_bram_ctrl_2/S_AXI/Mem0] -force
+  assign_bd_address -offset 0x40110000 -range ${res_range} -target_address_space [get_bd_addr_spaces processing_system7_0/Data] [get_bd_addr_segs axi_bram_ctrl_3/S_AXI/Mem0] -force
   assign_bd_address -offset 0x40100000 -range ${img_range} -target_address_space [get_bd_addr_spaces ursa4_0/Data_m_axi_img] [get_bd_addr_segs axi_bram_ctrl_0/S_AXI/Mem0] -force
   assign_bd_address -offset 0x40110000 -range ${res_range} -target_address_space [get_bd_addr_spaces ursa4_0/Data_m_axi_res] [get_bd_addr_segs axi_bram_ctrl_1/S_AXI/Mem0] -force
 

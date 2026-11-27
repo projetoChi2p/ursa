@@ -1,0 +1,1 @@
+/home/ulisses/Projects/ursa/exp/output-stationary-v4/../output-stationary-v3/vitis_component/cnn-sat-6/src/UserConfig.cmake
